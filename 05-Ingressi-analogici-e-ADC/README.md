@@ -29,7 +29,19 @@ Entrambi i potenziometri sono alimentati tra **3V3 e GND**; il cursore va all'in
 3. [Campionamento, rumore e media](03-Campionamento-rumore-e-media.md)
 4. [Soglia regolabile e isteresi](04-Soglia-regolabile-e-isteresi.md)
 
-Ogni guida comprende teoria, esempi commentati nei due linguaggi, autovalutazione con soluzioni ed esercizi progressivi.
+Ogni guida comprende teoria, schemi e figure, esempi commentati nei due linguaggi, autovalutazione con soluzioni ed esercizi progressivi. Le figure si trovano nella cartella [`img/`](img/).
+
+![Collegamento completo del capitolo: due potenziometri e un LED](img/05-04-collegamento-soglia-isteresi.svg)
+
+*Il circuito completo del capitolo: P1 (segnale) su GPIO 34, P2 (soglia) su GPIO 35, LED con resistenza da 220 Ω su GPIO 18.*
+
+## Esercitazioni guidate
+
+Ogni esercitazione è divisa in fasi con checkpoint e comprende tabelle da compilare, consegna e griglia di valutazione. Elenco completo nella cartella [esercizi](esercizi/README.md).
+
+1. [Caratterizzare l'ADC dell'ESP32](esercizi/01-Esercitazione-guidata-ADC/README.md): misuri il rumore, costruisci per punti la curva codice–tensione con il multimetro e confronti la lettura calibrata in mV con lo strumento.
+2. [Indicatore di livello a tre LED](esercizi/02-Esercitazione-guidata-barra-di-LED/README.md): il potenziometro accende uno, due o tre LED; dalle soglie semplici, che sfarfallano ai bordi, alle soglie con isteresi.
+3. [Velocità di lampeggio regolata dal potenziometro](esercizi/03-Esercitazione-guidata-lampeggio-variabile/README.md): dalla versione con `delay()`, che reagisce in ritardo, a quella con `millis()`; frequenza percepita e primo passo verso il PWM.
 
 ## Esempi completi
 
