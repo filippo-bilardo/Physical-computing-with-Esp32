@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Buffer circolare della media mobile">
+<title>Buffer circolare della media mobile</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker></defs>
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="40.0" y="30.0" font-size="14" text-anchor="start" fill="#191919" font-weight="bold">Buffer circolare di N = 8 campioni</text>
+<rect x="60.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#eef6ff" stroke="#257de0" stroke-width="1.2"/>
+<text x="96.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">2010</text>
+<text x="96.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[0]</text>
+<rect x="140.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#eef6ff" stroke="#257de0" stroke-width="1.2"/>
+<text x="176.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">1985</text>
+<text x="176.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[1]</text>
+<rect x="220.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#eef6ff" stroke="#257de0" stroke-width="1.2"/>
+<text x="256.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">2003</text>
+<text x="256.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[2]</text>
+<rect x="300.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#fde7dc" stroke="#f47230" stroke-width="2"/>
+<text x="336.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">1996</text>
+<text x="336.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[3]</text>
+<rect x="380.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#eef6ff" stroke="#257de0" stroke-width="1.2"/>
+<text x="416.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">2021</text>
+<text x="416.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[4]</text>
+<rect x="460.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#eef6ff" stroke="#257de0" stroke-width="1.2"/>
+<text x="496.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">1990</text>
+<text x="496.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[5]</text>
+<rect x="540.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#eef6ff" stroke="#257de0" stroke-width="1.2"/>
+<text x="576.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">2007</text>
+<text x="576.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[6]</text>
+<rect x="620.0" y="70.0" width="72.0" height="50.0" rx="6" fill="#eef6ff" stroke="#257de0" stroke-width="1.2"/>
+<text x="656.0" y="101.0" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">1978</text>
+<text x="656.0" y="140.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">[7]</text>
+<line x1="336.0" y1="190.0" x2="336.0" y2="150.0" stroke="#191919" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="336.0" y="208.0" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal">slot: qui esce il campione più vecchio (1996)</text>
+<text x="336.0" y="226.0" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal">ed entra il nuovo</text>
+<text x="40.0" y="268.0" font-size="13" text-anchor="start" fill="#191919" font-weight="normal">sum = sum + nuovo − window[slot];   window[slot] = nuovo;   slot = (slot + 1) % N;   media = sum / N</text>
+<text x="40.0" y="290.0" font-size="12" text-anchor="start" fill="#666666" font-weight="normal">Due operazioni per campione, qualunque sia N: non serve risommare tutto il buffer.</text>
+</svg>

@@ -2,321 +2,224 @@
 
 ## Obiettivi e prerequisiti
 
-Prerequisiti: guide 01–03 e stato booleano dell'esercitazione 04. Imparerai a confrontare due ingressi analogici e a mantenere uno stato all'interno di una banda di isteresi.
+**Prerequisiti:** guide [01](01-Potenziometro-e-ADC.md)–[03](03-Campionamento-rumore-e-filtri.md); macchine a stati del capitolo 04.
+
+Al termine di questa guida saprai:
+
+- trasformare una grandezza analogica in una decisione sì/no con una soglia;
+- spiegare perché una soglia sola fa "sfarfallare" l'uscita in presenza di rumore;
+- realizzare l'isteresi con due limiti e una variabile di stato;
+- rendere la soglia regolabile con un secondo potenziometro senza uscire dalla scala;
+- aggiungere un tempo di conferma, per ignorare i picchi brevi.
 
 ## Teoria e collegamento con l'architettura
 
-### Il primo potenziometro simula un sensore
+### Dalla misura alla decisione
 
-Nell'[esempio completo](esempi/04_01-Soglia-regolabile-con-isteresi/README.md) un potenziometro sul GPIO 34 produce il segnale da controllare. Il secondo, sul GPIO 35, regola il centro della soglia. Il LED sul GPIO 18 indica l'allarme; la sua resistenza da 220 Ω resta necessaria.
+Molti dispositivi trasformano una misura in un comando acceso/spento: il termostato accende la caldaia sotto i 20 °C, il crepuscolare accende la luce quando fa buio, una pompa si ferma quando il serbatoio è pieno. La regola più semplice è una **soglia**:
 
-![Collegamento di due potenziometri e di un LED con resistenza alla DOIT ESP32 DEVKIT V1](img/05-04-collegamento-soglia-isteresi.svg)
+```cpp
+alarmOn = (code >= threshold);
+```
 
-*Figura 1 – P1 (segnale) su GPIO 34, P2 (soglia) su GPIO 35, LED rosso con resistenza da 220 Ω su GPIO 18. I due potenziometri condividono 3V3 e GND.*
+Funziona finché il segnale è lontano dalla soglia. Quando ci passa vicino, però, il rumore lo spinge sopra e sotto molte volte di seguito: l'uscita **sfarfalla**, cioè si accende e si spegne rapidamente. Un LED tremola, un relè vibra, un motore parte e si ferma, e i contatti si consumano.
 
-Il confronto è fatto in **codici ADC**, non in volt, gradi o altre unità fisiche. I due canali vengono letti uno dopo l'altro, non simultaneamente. Per una misura strumentale servirebbe anche caratterizzare la risposta dei singoli canali.
+![Segnale rumoroso vicino alla soglia: con una soglia sola l'uscita cambia 15 volte, con l'isteresi una](img/05-04-sfarfallio-e-isteresi.svg)
 
-### Perché una sola soglia può far commutare continuamente
+*Figura 1 – lo stesso segnale rumoroso confrontato con una soglia e con l'isteresi (dati simulati).*
 
-La regola semplice `allarme = segnale >= soglia` cambia stato a ogni passaggio attorno allo stesso valore. Con una soglia di 2000, una sequenza 1999, 2001, 1998, 2002 può alternare il LED senza una variazione significativa del fenomeno osservato.
+Nella simulazione della figura il segnale sale lentamente da 1900 a 2200 con un rumore di ±70 codici. Con la sola soglia a 2048 l'uscita cambia 15 volte; con l'isteresi una volta sola.
 
-L'**isteresi** usa due limiti: uno alto per accendere e uno basso per spegnere. Fra i limiti si mantiene lo stato precedente. Non è una media e non attende che il segnale resti stabile per un certo tempo: è un filtro della decisione basato su una banda e sulla memoria dello stato.
+### Isteresi: due limiti e una memoria
 
-![Confronto fra soglia singola e isteresi su un segnale rumoroso](img/05-04-soglia-singola-e-isteresi.svg)
+L'**isteresi** usa due limiti al posto di uno:
 
-*Figura 2 – lo stesso segnale con rumore di ±60 codici. Con una soglia singola il LED commuta più volte mentre il segnale attraversa la soglia; con l'isteresi commuta una volta in salita e una in discesa.*
+- si **accende** quando il segnale raggiunge il limite **alto**, `soglia + H`;
+- si **spegne** quando il segnale scende al limite **basso**, `soglia − H`;
+- **in mezzo non cambia nulla:** l'uscita ricorda lo stato precedente.
 
-| Stato attuale | Condizione sul campione | Nuovo stato |
-| --- | --- | --- |
-| Spento | `segnale >= alta` | Acceso |
-| Spento | `segnale < alta` | Spento |
-| Acceso | `segnale <= bassa` | Spento |
-| Acceso | `segnale > bassa` | Acceso |
+```cpp
+if (!alarmOn && code >= threshold + H) {
+  alarmOn = true;
+} else if (alarmOn && code <= threshold - H) {
+  alarmOn = false;
+}
+```
 
-La stessa regola come macchina a due stati:
+La variabile `alarmOn` è la **memoria** del sistema: è una macchina a due stati, come quelle del capitolo 04.
+
+![Ciclo di isteresi: salendo si accende a soglia + H, scendendo si spegne a soglia − H](img/05-04-ciclo-di-isteresi.svg)
+
+*Figura 2 – il ciclo di isteresi: il percorso in salita e quello in discesa sono diversi.*
 
 ```mermaid
 stateDiagram-v2
-    [*] --> SPENTO
-    SPENTO --> ACCESO: segnale ≥ alta
-    ACCESO --> SPENTO: segnale ≤ bassa
-    SPENTO --> SPENTO: segnale < alta
-    ACCESO --> ACCESO: segnale > bassa
+    [*] --> Spento
+    Spento --> Acceso: codice ≥ soglia + H
+    Acceso --> Spento: codice ≤ soglia − H
 ```
 
-Con centro 2000 e **semibanda H = 100 codici**, il limite basso è 1900 e quello alto è 2100. La banda totale è larga 200 codici. Non sono 200 mV: la trasformazione in tensione richiederebbe il modello di misura.
+Lo stesso principio esiste in elettronica, nel **trigger di Schmitt**: un comparatore con due soglie usato, per esempio, per ripulire i fronti di un segnale digitale lento o disturbato.
 
-```text
-Segnale:       1800  2050  2100  2050  1900
-Stato LED:        0     0     1     1     0
-```
+### Scegliere H
 
-![Ciclo di isteresi: accensione a 2100 e spegnimento a 1900](img/05-04-ciclo-di-isteresi.svg)
+La semibanda H va scelta guardando il rumore:
 
-*Figura 3 – il percorso in salita (verde) e quello in discesa (blu) sono diversi. Nella banda gialla il LED conserva lo stato in cui si trovava.*
+- **H troppo piccolo:** la banda `2H` è più stretta delle oscillazioni e lo sfarfallio torna.
+- **H troppo grande:** il sistema diventa poco sensibile e bisogna girare molto la manopola per farlo commutare.
 
-### Mantenere raggiungibili entrambi i limiti
+**Regola pratica:** la banda `2H` deve essere più ampia dell'escursione picco-picco del rumore, con un margine. Se a manopola ferma il codice oscilla fra 2010 e 2090 (escursione 80), H = 60–100 è una buona scelta. Puoi misurare il rumore come nell'esercizio 4 della [guida 03](03-Campionamento-rumore-e-filtri.md).
 
-Se il potenziometro regolasse il centro da 0 a 4095, aggiungere e sottrarre 100 potrebbe portare i limiti fuori dalla scala disponibile. Negli esempi trasformiamo quindi la regolazione grezza in un centro compreso fra 100 e 3995:
+Filtro e isteresi collaborano: il filtro riduce il rumore, quindi permette un H più piccolo e un sistema più sensibile.
 
-```text
-centro = H + regolazione × (4095 − 2 × H) / 4095
-bassa  = centro − H
-alta   = centro + H
-```
+### Soglia regolabile con un secondo potenziometro
 
-La divisione è intera per difetto. Con regolazione 0, centro 100 e limiti 0/200; con regolazione 4095, centro 3995 e limiti 3895/4095. Entrambi i passaggi restano raggiungibili nella scala dei codici. Nell'esempio modifica H soltanto nell'intervallo **1–2047**.
+Nei dispositivi reali la soglia si imposta con una manopola, come la sensibilità di un crepuscolare. Con un secondo potenziometro P2 su GPIO 35 il programma legge due grandezze: il **segnale** da P1 e la **regolazione** da P2.
 
-![Centro, limite alto e limite basso in funzione della regolazione di P2](img/05-04-limiti-e-regolazione.svg)
+![Due potenziometri su D34 e D35 e un LED di allarme su D18](img/05-04-collegamento-due-potenziometri.svg)
 
-*Figura 4 – al variare della regolazione la banda si sposta lungo la scala senza mai uscire dall'intervallo 0–4095. I punti corrispondono ai valori della tabella dell'esempio.*
+*Figura 3 – P1 su D34 è il segnale, P2 su D35 regola la soglia, il LED su D18 segnala l'allarme.*
 
-La soglia visualizzata è il centro trasformato, non il valore grezzo del secondo potenziometro. Muovere quel potenziometro può cambiare lo stato del LED anche se il segnale resta fermo: è il comportamento voluto di una soglia regolabile.
+L'idea più semplice, `threshold = setting`, ha un difetto. Con P2 al massimo la soglia vale 4095 e il limite alto `4095 + H` non è raggiungibile: l'allarme non scatterebbe mai. Con P2 al minimo il limite basso diventa negativo e l'allarme non si spegnerebbe più.
 
-### Come scegliere la semibanda H
-
-La banda di isteresi deve essere **più larga del rumore**: se a segnale fermo le letture oscillano di un'escursione `E = massimo − minimo`, serve almeno `2H > E`. In caso contrario il rumore può ancora attraversare entrambi i limiti. Una banda troppo larga, però, rende il comando “pigro”: per tornare indietro il segnale deve percorrere `2H` codici.
-
-Esempio: a segnale fermo misuri un'escursione di 40 codici (fase 3 dell'[esercitazione guidata](esercizi/01-Esercitazione-guidata-ADC/README.md)).
-
-```text
-condizione minima:   2H > 40      →  H > 20
-con margine × 2:     H = 40       →  banda totale 80 codici
-```
-
-Il margine tiene conto del fatto che l'escursione di pochi blocchi sottostima i picchi rari. Se il segnale controllato oscilla lentamente per motivi propri, come una temperatura che varia attorno alla soglia, quell'oscillazione va aggiunta al rumore nella scelta di H.
-
-### Isteresi in hardware: il trigger di Schmitt
-
-Lo stesso principio esiste in elettronica. Un **trigger di Schmitt** è un comparatore con retroazione positiva: la soglia di commutazione in salita è più alta di quella in discesa. Integrati come il 74HC14 lo usano per “ripulire” segnali digitali lenti o rumorosi. Nel nostro progetto l'isteresi è **software**: le due soglie sono numeri nel programma e possono essere regolate senza cambiare componenti.
-
-L'isteresi si incontra anche negli oggetti di uso quotidiano. Un termostato può accendere il riscaldamento sotto 19,5 °C e spegnerlo sopra 20,5 °C. Qui la logica è **invertita** rispetto al nostro allarme, perché il comando si attiva quando il segnale scende, ma la banda di 1 °C ha lo stesso scopo: evitare accensioni e spegnimenti continui attorno a 20 °C.
-
-### Varianti della regola
-
-**Limiti indipendenti.** Non è obbligatorio partire da centro e semibanda: si possono fissare direttamente le due soglie, anche in percentuale.
+La soluzione è comprimere la regolazione nell'intervallo da H a 4095 − H:
 
 ```cpp
-if (!alarmOn && percent >= 75) {
-  alarmOn = true;
-} else if (alarmOn && percent <= 70) {
-  alarmOn = false;
-}
+threshold = H + (long)setting * (4095 - 2 * H) / 4095;
 ```
 
-**Logica invertita.** Per un allarme di livello basso si scambiano i ruoli: si accende con `segnale <= bassa` e si spegne con `segnale >= alta`.
+![Soglia, limite alto e limite basso in funzione di P2: restano sempre fra 0 e 4095](img/05-04-soglia-regolabile.svg)
 
-**Tempo di permanenza.** L'isteresi filtra la decisione nello **spazio dei valori**. Un tempo di permanenza la filtra nel **tempo**: il cambio avviene solo se la nuova condizione resta vera per K campioni consecutivi. Le due tecniche si possono combinare.
+*Figura 4 – con la formula compressa entrambi i limiti restano dentro la scala dell'ADC.*
+
+Verifica agli estremi, con H = 100:
+
+| P2 | soglia | limite basso | limite alto |
+| --- | --- | --- | --- |
+| 0 | 100 | 0 | 200 |
+| 2048 | 2047 | 1947 | 2147 |
+| 4095 | 3995 | 3895 | 4095 |
+
+### Tempo di conferma
+
+L'isteresi elimina lo sfarfallio dovuto al rumore piccolo. Non basta contro un **picco** isolato, per esempio un disturbo che porta il segnale oltre il limite per un solo campione. In questi casi si chiede che la condizione duri un tempo minimo, come nel debounce del capitolo 03:
 
 ```cpp
-const int CONFIRM = 5;  // 5 campioni consecutivi, circa 100 ms con T = 20 ms
-int confirmCount = 0;
-
-// Dopo la lettura di signal e il calcolo di lower e upper:
-const bool wantOn = alarmOn ? (signal > lower) : (signal >= upper);
-if (wantOn != alarmOn) {
-  confirmCount++;
-  if (confirmCount >= CONFIRM) {
-    alarmOn = wantOn;
-    confirmCount = 0;
+if (code >= ALARM_ON) {
+  if (!above) {             // la condizione inizia ora
+    above = true;
+    aboveSince = now;
   }
 } else {
-  confirmCount = 0;  // La condizione non e' stata confermata: si ricomincia.
+  above = false;            // la condizione si interrompe: si ricomincia
 }
+bool confirmed = above && (now - aboveSince >= CONFIRM_MS);
 ```
 
-```python
-CONFIRM = 5
-confirm_count = 0
-
-# Dopo la lettura di signal e il calcolo di lower e upper:
-want_on = (signal > lower) if alarm_on else (signal >= upper)
-if want_on != alarm_on:
-    confirm_count += 1
-    if confirm_count >= CONFIRM:
-        alarm_on = want_on
-        confirm_count = 0
-else:
-    confirm_count = 0
-```
-
-**Media prima del confronto.** Come nell'attività conclusiva del capitolo, la decisione può usare la media di un blocco invece del singolo campione. La media riduce il rumore e permette una banda più stretta, al prezzo del ritardo studiato nella guida 03.
-
-### Stampare gli eventi invece dello stato
-
-Per collaudare un comparatore è più utile registrare **quando** cambia lo stato che stamparlo continuamente. Basta confrontare lo stato nuovo con quello precedente:
-
-```cpp
-if (alarmOn != previousAlarm) {
-  switches++;
-  Serial.print(alarmOn ? "ACCESO" : "SPENTO");
-  Serial.print(" a ");
-  Serial.print(now);
-  Serial.print(" ms, commutazioni: ");
-  Serial.println(switches);
-  previousAlarm = alarmOn;
-}
-```
-
-```python
-if alarm_on != previous_alarm:
-    switches += 1
-    print('ACCESO' if alarm_on else 'SPENTO', 'a', now, 'ms, commutazioni:', switches)
-    previous_alarm = alarm_on
-```
-
-Contare le commutazioni rende **misurabile** l'effetto dell'isteresi. Con le stesse manovre lente attorno alla soglia, la soglia singola produce più commutazioni dell'isteresi, come nella figura 2.
-
-### Perché i limiti restano sempre nella scala
-
-La trasformazione del centro si può verificare con i due casi estremi:
-
-```text
-regolazione = 0     →  centro = H                                →  bassa = 0,          alta = 2H
-regolazione = 4095  →  centro = H + 4095 × (4095 − 2H) / 4095 = 4095 − H  →  bassa = 4095 − 2H, alta = 4095
-```
-
-Fra i due estremi il centro cresce con la regolazione e la divisione intera può solo arrotondare per difetto, quindi `alta` non supera mai 4095 e `bassa` non scende sotto 0. Il limite `H ≤ 2047` garantisce che `4095 − 2H` resti almeno 1: con H più grande la banda occuperebbe l'intera scala e il centro non potrebbe più muoversi.
-
-### Dai codici alle unità fisiche
-
-Il confronto in codici è semplice e veloce, ma una soglia espressa in codici cambia significato se cambiano attenuazione, risoluzione o scheda. Quando la soglia ha un significato fisico, per esempio “allarme sopra 2,0 V”, ci sono due strade:
-
-- confrontare valori già convertiti in millivolt con `analogReadMilliVolts()` o `read_uv()`, esprimendo anche H in millivolt;
-- convertire una volta sola la soglia fisica in codici con la calibrazione a due punti della [guida 02](02-Risoluzione-attenuazione-e-misura.md) e confrontare i codici.
-
-In entrambi i casi la soglia eredita l'incertezza della conversione: nella relazione dichiarala insieme al valore.
+Questa tecnica, con tre stati, è il cuore dell'[esercizio 04](esercizi/04-Allarme-a-tre-stati/README.md).
 
 ## Esempi commentati
 
-In C++, dopo le due letture e il calcolo dei limiti:
+L'[esempio 04_01](esempi/04_01-Soglia-con-isteresi/README.md) campiona i due potenziometri ogni 20 ms, aggiorna il LED e ogni 500 ms stampa:
 
-```cpp
-if (!alarmOn && signal >= upper) {
-  alarmOn = true;
-} else if (alarmOn && signal <= lower) {
-  alarmOn = false;
-}
-digitalWrite(18, alarmOn ? HIGH : LOW);
+```text
+segnale,soglia,bassa,alta,allarme
+2200,2047,1947,2147,1
 ```
 
-In MicroPython:
+Separare **calcolo** e **stampa** permette di aggiornare il LED con un ritmo rapido senza riempire il monitor seriale. Le colonne `bassa` e `alta` rendono visibile la banda: puoi verificare a colpo d'occhio se il segnale è dentro o fuori.
+
+In MicroPython la struttura è identica:
 
 ```python
-if not alarm_on and signal >= upper:
+threshold = H + setting * (4095 - 2 * H) // 4095
+if not alarm_on and signal_code >= threshold + H:
     alarm_on = True
-elif alarm_on and signal <= lower:
+elif alarm_on and signal_code <= threshold - H:
     alarm_on = False
 led.value(1 if alarm_on else 0)
 ```
 
-I due casi sono alternativi. Dentro la banda non si assegna un nuovo valore all'allarme; la RAM conserva quello precedente. È una macchina a due stati. Il riavvio parte spento; alla prima lettura, dopo circa 20 ms, un segnale già oltre il limite alto lo accende, mentre un segnale nella banda mantiene lo stato iniziale.
-
-Il ciclo acquisisce i due ingressi ogni 20 ms nominali e stampa un riepilogo ogni 200 ms, senza acquisizioni aggiuntive per la stampa. Il LED può quindi cambiare prima che compaia la successiva riga seriale. Un impulso interamente fra due campioni può non essere rilevato.
+In Wokwi puoi riprodurre lo sfarfallio: imposta `H = 1` e porta P1 vicino alla soglia. Il simulatore non ha rumore, quindi il LED cambierà solo quando sposti la manopola di poco avanti e indietro; sulla scheda reale, con `H = 1`, il tremolio si vede anche a manopola ferma.
 
 ## Buone pratiche e debug
 
-- Leggi i limiti stampati, invece di usare la sola posizione della manopola per prevedere il cambio.
-- Confronta i valori nella stessa scala: non usare 32768 come soglia di codici a 12 bit.
-- Il rumore più grande della banda può ancora produrre commutazioni. Isteresi, media e debounce risolvono problemi diversi.
-- Se il segnale rimane nella banda dopo il riavvio, LED spento è il comportamento definito.
-- Per confrontare con il caso senza isteresi, sostituisci la decisione con un solo confronto al centro; non impostare H a zero lasciando invariati i due confronti inclusivi.
-
-## Riepilogo
-
-- Una soglia singola commuta a ogni attraversamento, anche a causa del rumore.
-- L'isteresi usa due limiti e la **memoria dello stato**: nella banda nulla cambia.
-- Scegli `2H` maggiore dell'escursione del rumore, con margine; una banda troppo larga rende il comando poco sensibile.
-- Isteresi (sui valori), tempo di permanenza (sul tempo) e media (sul rumore) risolvono problemi diversi e si possono combinare.
-- I confronti sono in codici: per soglie fisiche servono una conversione dichiarata e la sua incertezza.
+- **Stampa i limiti, non solo la soglia:** è il modo più rapido per capire perché il LED non cambia.
+- **Verifica gli estremi:** porta P2 al minimo e al massimo e controlla che l'allarme si possa ancora accendere e spegnere.
+- **Una sola assegnazione dello stato per campione:** usa `if ... else if` in modo che nello stesso campione non si accenda e si spenga.
+- **Il LED non si spegne mai?** Il limite basso è sotto lo 0 o il segnale non scende abbastanza: controlla H e la formula della soglia.
+- **Il LED tremola ancora?** H è più piccolo del rumore: aumentalo o filtra il segnale.
+- **Unità coerenti:** segnale, soglia e H devono essere tutti codici, oppure tutti millivolt. Non mescolarli.
 
 ## Autovalutazione
 
-1. **L'allarme è acceso e il segnale si trova strettamente fra i due limiti. Che cosa accade?**
+1. **Perché una soglia sola fa sfarfallare l'uscita?**
 
-   - A. Si spegne sempre.
-   - B. Mantiene lo stato acceso.
-   - C. Lampeggia a 50 Hz.
-   - D. Si riavvia il programma.
+   - A. Perché l'ADC è troppo lento.
+   - B. Perché, vicino alla soglia, il rumore porta il segnale sopra e sotto molte volte.
+   - C. Perché il LED non regge le commutazioni.
+   - D. Perché la soglia cambia da sola.
 
-2. **Con H = 100 codici, la banda totale è larga:**
+2. **Soglia 2048, H = 100, allarme spento. Il segnale vale 2120. Che cosa succede?**
 
-   - A. 100 V.
-   - B. 100 codici.
-   - C. 200 codici.
-   - D. 4095 codici in ogni caso.
+   - A. L'allarme si accende.
+   - B. L'allarme resta spento.
+   - C. L'allarme lampeggia.
+   - D. Dipende dal campione precedente.
 
-3. **Perché il centro è limitato a 100–3995?**
+3. **Stessa soglia, allarme acceso, il segnale scende a 1990. Che cosa succede?**
 
-   - A. Per mantenere i due limiti dentro 0–4095.
-   - B. Per cambiare l'alimentazione del potenziometro.
-   - C. Per ottenere un ADC a 16 bit.
-   - D. Per eliminare la resistenza del LED.
+   - A. L'allarme si spegne.
+   - B. L'allarme resta acceso.
+   - C. L'allarme si spegne e si riaccende.
+   - D. Il programma segnala un errore.
 
-4. **A segnale fermo misuri un'escursione di 60 codici. Quale semibanda è il minimo indispensabile?**
+4. **Perché la formula della soglia regolabile usa `4095 - 2 * H`?**
 
-   - A. H = 10.
-   - B. H = 20.
-   - C. H maggiore di 30.
-   - D. H = 2047 in ogni caso.
+   - A. Per rendere la soglia più precisa.
+   - B. Perché entrambi i limiti, alto e basso, restino fra 0 e 4095.
+   - C. Per compensare la non linearità dell'ADC.
+   - D. Per raddoppiare la sensibilità.
 
-5. **Un termostato accende il riscaldamento sotto 19,5 °C e lo spegne sopra 20,5 °C. Il riscaldamento è acceso e la temperatura vale 20,0 °C. Che cosa succede?**
+5. **A manopola ferma il codice oscilla fra 1980 e 2040. Quale H è più adatto?**
 
-   - A. Si spegne subito.
-   - B. Resta acceso.
-   - C. Lampeggia.
-   - D. Si accende un secondo riscaldamento.
+   - A. 5.
+   - B. 20.
+   - C. 50.
+   - D. 1000.
 
-6. **Qual è la differenza fra isteresi e tempo di permanenza?**
+6. **A che cosa serve il tempo di conferma?**
 
-   - A. Nessuna: sono sinonimi.
-   - B. L'isteresi separa le soglie nei valori; la permanenza richiede che la condizione duri un certo tempo.
-   - C. L'isteresi funziona solo in hardware.
-   - D. La permanenza elimina la necessità di campionare.
+   - A. A rallentare il campionamento.
+   - B. A ignorare un superamento che dura meno del tempo minimo.
+   - C. A sostituire l'isteresi.
+   - D. A calibrare l'ADC.
 
 ## Esercizi pratici
 
-1. **Consegna:** fissa la soglia, sali oltre il limite alto e poi torna nella banda senza superare quello basso.
-
-   **Risultato atteso:** il LED si accende e resta acceso nella banda; si spegne soltanto raggiungendo o scendendo sotto il limite basso.
-
-2. **Consegna:** riavvia con il segnale nella banda, poi con segnale sopra il limite alto.
-
-   **Risultato atteso:** nel primo caso resta spento; nel secondo si accende alla prima acquisizione utile.
-
-3. **Consegna:** confronta H = 20, 100 e 200, regolando nuovamente il centro dopo ogni modifica.
-
-   **Risultato atteso:** bande rispettivamente di 40, 200 e 400 codici. Aumenta l'escursione necessaria per tornare allo stato precedente; non stai filtrando temporalmente il segnale.
-
-4. **Consegna:** aggiungi all'esempio la stampa degli eventi con il contatore delle commutazioni. Esegui le stesse manovre lente attorno alla soglia con l'isteresi e poi con un solo confronto al centro.
-
-   **Risultato atteso:** sulla scheda reale, più commutazioni con la soglia singola. In Wokwi il segnale ideale può dare lo stesso numero nei due casi: documentalo.
-
-5. **Consegna:** sostituisci centro e semibanda con limiti indipendenti in percentuale: accensione a 75 % o più, spegnimento a 70 % o meno.
-
-   **Risultato atteso:** con la percentuale troncata della guida 02 il LED si accende da 3072 codici e si spegne a 2907 o meno: una banda di circa 165 codici, non centrata sul 72,5 %. La regolazione di P2 non serve più.
-
-6. **Consegna:** aggiungi un tempo di permanenza di 5 campioni (circa 100 ms) e prova un impulso rapido della manopola oltre il limite alto.
-
-   **Risultato atteso:** un superamento più breve di circa 100 ms non accende il LED; un superamento mantenuto sì. Misura il ritardo introdotto.
+1. **Senza isteresi.** Imposta `H = 1` e, sulla scheda reale, porta il segnale vicino alla soglia. Descrivi il comportamento del LED. Poi trova il valore minimo di H che elimina il tremolio.
+2. **Allarme inverso.** Modifica l'esempio perché l'allarme si accenda quando il segnale scende sotto la soglia, come una spia di "livello basso". Scrivi le due nuove condizioni.
+3. **Stampa degli eventi.** Fai in modo che il programma stampi una riga solo quando l'allarme cambia stato, con il tempo in millisecondi e il codice del segnale.
+4. **Conferma.** Aggiungi all'esempio un tempo di conferma di 500 ms per l'accensione. Verifica in Wokwi che un passaggio rapido della manopola oltre il limite non accenda il LED.
 
 ## Soluzioni dell'autovalutazione
 
-1. **B.** Nella banda la decisione dipende dalla memoria dello stato.
-2. **C.** La semibanda si estende da entrambi i lati del centro.
-3. **A.** Gli estremi restano raggiungibili con i campioni della scala comune.
-4. **C.** Serve `2H > 60`, quindi H > 30; nella pratica si aggiunge un margine.
-5. **B.** 20,0 °C è dentro la banda: lo stato precedente (acceso) si mantiene.
-6. **B.** Le due tecniche agiscono su grandezze diverse e possono essere combinate.
+1. **B.** Il problema non è il LED né l'ADC, ma il rumore attorno al punto di commutazione.
+2. **B.** Per accendersi serve raggiungere 2148; 2120 è dentro la banda e lo stato non cambia.
+3. **B.** Per spegnersi serve scendere a 1948; 1990 è ancora dentro la banda.
+4. **B.** La soglia resta fra H e 4095 − H, quindi `soglia ± H` non esce mai dalla scala.
+5. **C.** L'escursione è 60; con H = 50 la banda è di 100 codici, più ampia del rumore. 5 e 20 sono troppo piccoli, 1000 rende il sistema insensibile.
+6. **B.** Il tempo di conferma filtra i picchi brevi; l'isteresi resta necessaria per il rumore attorno alla soglia.
 
 ## Riferimenti
 
-- [Trigger di Schmitt (Wikipedia)](https://it.wikipedia.org/wiki/Trigger_di_Schmitt).
-- [Arduino-ESP32: ADC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html) e [MicroPython ESP32: ADC](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion).
+- [Trigger di Schmitt, voce di Wikipedia](https://it.wikipedia.org/wiki/Trigger_di_Schmitt)
+- [Isteresi, voce di Wikipedia](https://it.wikipedia.org/wiki/Isteresi)
+- [Arduino-ESP32, API ADC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html)
 
 ## Navigazione del corso
 
 - [📑 Indice generale](../README.md)
 - [📂 Indice dell'esercitazione](README.md)
-- [⬅️ Guida precedente](03-Campionamento-rumore-e-media.md)
-- [➡️ Guida successiva: uscite analogiche, PWM e DAC](../06-Output-analogici-e-DAC/01-Uscite-analogiche-PWM-e-DAC.md)
+- [⬅️ Guida precedente](03-Campionamento-rumore-e-filtri.md)
+- [➡️ Guida successiva](05-Dal-potenziometro-alle-uscite.md)

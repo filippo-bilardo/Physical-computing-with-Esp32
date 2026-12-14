@@ -2,299 +2,274 @@
 
 ## Obiettivi e prerequisiti
 
-Prerequisiti: guida 01, proporzioni e divisione intera. Distinguerai quantità di codici, intervallo di tensione, accuratezza e calibrazione; convertirai il codice in una percentuale dichiarandone il significato.
+**Prerequisiti:** [guida 01](01-Potenziometro-e-ADC.md): potenziometro, pin ADC1 e lettura del codice.
+
+Al termine di questa guida saprai:
+
+- calcolare la risoluzione di un ADC e il valore di un LSB;
+- spiegare a che cosa serve l'attenuazione e perché 11 dB è la scelta del corso;
+- convertire un codice in percentuale e in millivolt usando solo numeri interi;
+- distinguere la conversione ideale da quella calibrata;
+- tarare la lettura con due misure del multimetro.
 
 ## Teoria e collegamento con l'architettura
 
-### Risoluzione: quanti codici posso rappresentare?
+### Risoluzione e LSB
 
-Con N bit si rappresentano `2^N` codici, da 0 a `2^N − 1`. Un ADC a 12 bit dispone quindi di 4096 codici, da 0 a 4095. Un'uscita software larga 16 bit non dimostra che l'hardware distingua 65536 livelli fisici.
+Un ADC a **n bit** produce 2ⁿ codici diversi. L'ESP32 lavora a 12 bit: 2¹² = 4096 codici, numerati da 0 a 4095.
 
-![Gradini di quantizzazione di un ADC ideale a 3 bit](img/05-02-quantizzazione.svg)
+Il passo fra un codice e il successivo si chiama **LSB** (*Least Significant Bit*, bit meno significativo). Se il fondo scala fosse esattamente 3,3 V:
 
-*Figura 1 – quantizzazione di un ADC ideale a 3 bit. A ogni gradino corrisponde un intervallo di tensioni che produce lo stesso codice; con 12 bit i gradini sono 4096 e molto più stretti.*
-
-| Grandezza | Esempio | Significato |
-| --- | --- | --- |
-| Risoluzione hardware impostata | 12 bit | Quantizzazione della conversione |
-| Scala comune del corso | 0–4095 | Codice usato nei confronti |
-| Risultato `read_u16()` | 0–65535 | Rappresentazione riscalata dell'API |
-| Percentuale del codice | 0–100 | Trasformazione numerica per l'interfaccia |
-| Tensione | mV o V | Grandezza fisica da misurare o calibrare |
-
-Le stesse grandezze, nell'ordine in cui il programma le produce:
-
-```mermaid
-flowchart LR
-    A["Tensione al cursore<br/>(V)"] --> B["ADC a 12 bit<br/>attenuazione 11 dB"]
-    B --> C["C++: analogRead()<br/>0…4095"]
-    B --> D["MicroPython: read_u16()<br/>0…65535"]
-    D -->|"// 16"| E["Scala comune<br/>0…4095"]
-    C --> E
-    E -->|"× 100 // 4095"| F["Percentuale del codice<br/>0…100"]
-    A -.->|"analogReadMilliVolts() / read_uv()"| G["Tensione calibrata<br/>mV, con limiti di validità"]
+```text
+1 LSB = 3300 mV / 4096 ≈ 0,8 mV
 ```
 
-Per un convertitore **ideale** con intervallo di 3,3 V, un passo a 12 bit sarebbe circa `3,3 / 4096 ≈ 0,806 mV`. È un esempio teorico di quantizzazione, non una specifica di accuratezza dell'ESP32. Rumore, non linearità e variazioni del riferimento possono incidere più di un singolo codice.
+Ogni tensione compresa in un gradino largo 0,8 mV dà lo stesso codice. L'operazione si chiama **quantizzazione**, e la differenza fra la tensione vera e quella rappresentata dal codice è l'**errore di quantizzazione**: al massimo 1 LSB con il troncamento, ½ LSB con l'arrotondamento.
 
-### Attenuazione: quale intervallo posso acquisire?
+![Gradini di un ADC a 3 bit confrontati con la retta ideale, con l'ampiezza di 1 LSB](img/05-02-quantizzazione.svg)
 
-L'attenuazione riduce il segnale visto dallo stadio di conversione. Negli esempi selezioniamo 11 dB: `ADC_11db` in Arduino-ESP32 e `ADC.ATTN_11DB` in MicroPython. Le due opzioni indicano la configurazione, non un fattore da applicare come semplice moltiplicazione ai codici.
+*Figura 1 – quantizzazione con un ADC a 3 bit: la tensione continua diventa una scala a gradini.*
 
-L'intervallo utilizzabile dipende da chip, firmware e condizioni di misura; non coincide automaticamente con 0–3,3 V. Vicino agli estremi possono comparire zone poco lineari e saturazione. Le documentazioni Arduino e MicroPython riportano intervalli caratterizzati diversi: usa il riferimento della toolchain effettiva e verifica il comportamento reale. Non assumere `4095 = 3,3 V` e non usare `raw * 3.3 / 4095` come voltmetro calibrato.
+**Risoluzione** e **accuratezza** sono cose diverse. La risoluzione dice quanto è piccolo il gradino; l'accuratezza dice quanto il codice letto è vicino alla tensione vera. L'ESP32 ha gradini da 0,8 mV, ma i suoi errori, descritti più avanti, sono di decine di millivolt. Avere 12 bit non significa misurare al millivolt.
 
-L'alimentazione a 3V3 mantiene il potenziometro entro il livello previsto dal circuito, ma non garantisce che l'ADC misuri linearmente tutta la corsa. Un codice fermo al massimo mentre il multimetro mostra ancora variazioni è un indizio di saturazione.
+### Attenuazione
 
-![Caratteristica qualitativa codice-tensione con zone poco lineari e saturazione](img/05-02-caratteristica-adc.svg)
+Lo stadio di conversione dell'ESP32 lavora con un riferimento interno di circa 1,1 V. Per misurare tensioni più alte, il segnale passa prima da un **attenuatore** programmabile che lo riduce di un fattore noto. L'attenuazione si esprime in decibel (dB): più dB, più il segnale viene ridotto e più ampio è l'intervallo misurabile.
 
-*Figura 2 – andamento qualitativo, non in scala, del codice in funzione della tensione. Vicino agli estremi la risposta si scosta dalla retta; oltre la saturazione la tensione cresce ma il codice resta 4095.*
+![Intervalli di tensione misurabili per le quattro attenuazioni dell'ESP32](img/05-02-attenuazioni.svg)
 
-### Le quattro attenuazioni
+*Figura 2 – intervalli raccomandati per ciascuna attenuazione dell'ESP32.*
 
-L'ESP32 classico offre quattro livelli di attenuazione. Più l'attenuazione è alta, più l'intervallo di tensione acquisibile è ampio; ma gli stessi 4096 codici si distribuiscono su più millivolt, e agli estremi la risposta tende a essere meno accurata.
-
-| Arduino-ESP32 | MicroPython | Intervallo indicato dalla documentazione MicroPython | Intervallo indicato dalla documentazione Arduino-ESP32 |
+| Attenuazione | Arduino-ESP32 | MicroPython | Intervallo raccomandato |
 | --- | --- | --- | --- |
-| `ADC_0db` | `ADC.ATTN_0DB` | 100 – 950 mV | 100 – 950 mV |
-| `ADC_2_5db` | `ADC.ATTN_2_5DB` | 100 – 1250 mV | 100 – 1250 mV |
-| `ADC_6db` | `ADC.ATTN_6DB` | 150 – 1750 mV | 150 – 1750 mV |
-| `ADC_11db` | `ADC.ATTN_11DB` | 150 – 2450 mV | 150 – 3100 mV |
+| 0 dB | `ADC_0db` | `ADC.ATTN_0DB` | 100 – 950 mV |
+| 2,5 dB | `ADC_2_5db` | `ADC.ATTN_2_5DB` | 100 – 1250 mV |
+| 6 dB | `ADC_6db` | `ADC.ATTN_6DB` | 150 – 1750 mV |
+| 11 dB | `ADC_11db` | `ADC.ATTN_11DB` | 150 – 2450 mV, misurabile fino a circa 3100 mV |
 
-I valori sono quelli riportati nelle pagine di riferimento al momento della stesura. Ricontrollali sulla versione della documentazione che corrisponde al firmware o al core installato. La differenza nell'ultima riga non è un refuso: le due documentazioni indicano intervalli “caratterizzati” diversi, cioè le zone in cui il costruttore considera la misura affidabile.
+Il potenziometro produce tensioni da 0 a 3,3 V, quindi serve 11 dB, l'unica attenuazione che copre quasi tutta la corsa.
 
-**Regola pratica:** scegli l'attenuazione **più bassa** il cui intervallo contiene tutto il segnale. Un sensore che non supera 0,8 V usa meglio i codici con 0 dB; un potenziometro alimentato a 3,3 V richiede 11 dB e una verifica della saturazione vicino al massimo.
+- In **Arduino-ESP32** 11 dB è già il valore predefinito: gli esempi del corso non lo impostano.
+- In **MicroPython** lo indichiamo sempre nel costruttore, `ADC(Pin(34), atten=ADC.ATTN_11DB)`, perché il predefinito dipende dal firmware.
 
-### Risoluzione, accuratezza e precisione
+**Regola pratica:** scegli l'attenuazione più bassa il cui intervallo contiene tutto il segnale. Un sensore che non supera 0,8 V userebbe meglio i codici con 0 dB.
 
-Sono tre proprietà diverse, che spesso vengono confuse:
+### La caratteristica reale dell'ESP32
 
-| Termine | Domanda a cui risponde | Esempio |
-| --- | --- | --- |
-| **Risoluzione** | Qual è la più piccola variazione rappresentabile? | 12 bit: 4096 codici |
-| **Accuratezza** | Quanto il risultato si avvicina al valore vero? | Il multimetro misura 1,500 V, l'ADC calibrato indica 1,530 V: errore +30 mV |
-| **Precisione** (ripetibilità) | Quanto si somigliano letture ripetute della stessa grandezza? | A manopola ferma, escursione di 20 codici |
+In teoria il codice cresce in modo perfettamente proporzionale alla tensione. L'ADC dell'ESP32 si discosta da questa retta in tre modi:
 
-Un ADC può essere molto risolto e poco accurato. Può anche essere ripetibile (ripete sempre lo stesso valore) ma sbagliato di un offset costante.
+- **Zona morta in basso.** Sotto circa 100–150 mV il codice resta a 0.
+- **Saturazione in alto.** Sopra circa 3,1 V il codice resta a 4095.
+- **Non linearità.** In mezzo la curva non è una retta perfetta: lo scostamento può arrivare a qualche decina di millivolt.
 
-### Le sorgenti di errore
+![Caratteristica ideale e reale dell'ADC, con zona morta e saturazione](img/05-02-caratteristica-reale.svg)
 
-Anche un convertitore ideale introduce l'**errore di quantizzazione**: ogni gradino raccoglie un intervallo di tensioni, quindi il codice rappresenta il valore vero con un'incertezza di circa ±½ LSB (*Least Significant Bit*, il passo di un codice). Un convertitore reale aggiunge altri errori:
+*Figura 3 – andamento indicativo: la forma esatta cambia da chip a chip.*
 
-![Errore di offset, di guadagno e non linearità](img/05-02-tipi-di-errore.svg)
+Ci sono poi errori di **offset**, uno spostamento costante della curva, e di **guadagno**, una pendenza diversa da quella ideale. Ogni chip ESP32 ha i propri. In fabbrica Espressif misura alcuni parametri e li scrive nella memoria eFuse del chip: le funzioni calibrate li usano per correggere la lettura.
 
-*Figura 3 – tre errori tipici, esagerati per renderli visibili. Il tratteggio è la risposta ideale, la linea continua quella reale.*
+### Tre modi di esprimere lo stesso campione
 
-- **Offset:** la retta è spostata; l'errore è circa uguale in tutta la scala e si corregge sottraendo una costante.
-- **Guadagno:** la pendenza è diversa; l'errore cresce lungo la scala e si corregge con un fattore moltiplicativo.
-- **Non linearità:** la risposta non è una retta. Si misura con le grandezze INL (*Integral Non-Linearity*) e DNL (*Differential Non-Linearity*) e non si corregge con due soli parametri.
-- **Rumore:** variazioni casuali fra letture successive; si riduce con la media (guida 03) ma non sposta il valore medio.
+Lo stesso codice si può presentare in tre modi.
 
-La calibrazione di fabbrica dell'ESP32, memorizzata negli eFuse del chip e usata da `analogReadMilliVolts()` e `read_uv()`, compensa soprattutto offset e guadagno. Le zone non lineari vicino agli estremi restano.
-
-### Calibrazione a due punti
-
-Se nel tratto lineare misuri con il multimetro due coppie (codice, tensione), puoi costruire la tua retta di conversione:
-
-```text
-V = V1 + (codice − C1) × (V2 − V1) / (C2 − C1)
-```
-
-Esempio con **dati ipotetici**: il codice 560 corrisponde a 500 mV e il codice 2420 a 2000 mV. Per il codice 1500:
-
-```text
-V = 500 + (1500 − 560) × (2000 − 500) / (2420 − 560) = 500 + 940 × 1500 / 1860 ≈ 500 + 758 = 1258 mV
-```
+**1. Percentuale della scala.** Utile per una manopola, perché non pretende di essere una misura:
 
 ```cpp
-// Dati ipotetici di taratura: sostituiscili con le tue misure.
-const long C1 = 560,  MV1 = 500;   // punto basso: codice, millivolt
-const long C2 = 2420, MV2 = 2000;  // punto alto: codice, millivolt
+long percent = (long)code * 100 / 4095;      // 0..100
+```
 
-long codeToMillivolts(long code) {
-  return MV1 + (code - C1) * (MV2 - MV1) / (C2 - C1);
-}
+**2. Millivolt ideali.** È una proporzione che presuppone che 4095 corrisponda a 3300 mV e che la curva sia una retta:
+
+```cpp
+long idealMv = (long)code * 3300 / 4095;     // ipotesi: retta ideale
+```
+
+**3. Millivolt calibrati.** La piattaforma applica la calibrazione di fabbrica:
+
+```cpp
+uint32_t mv = analogReadMilliVolts(34);      // Arduino-ESP32
 ```
 
 ```python
-C1, MV1 = 560, 500    # Dati ipotetici di taratura.
-C2, MV2 = 2420, 2000
-
-def code_to_millivolts(code):
-    return MV1 + (code - C1) * (MV2 - MV1) // (C2 - C1)
+mv = pot.read_uv() // 1000                   # MicroPython: microvolt → millivolt
 ```
 
-La retta vale **solo fra i due punti** di taratura, nel tratto in cui hai verificato la linearità. Fuori da quel tratto i risultati non sono garantiti. Fra l'altro, con `codice < C1` le due versioni possono differire di 1 mV, perché la divisione intera arrotonda verso zero in C++ e verso il basso in Python. Scegli i punti lontani dagli estremi della scala ma distanti fra loro, e dichiara nella relazione da dove provengono.
+`analogReadMilliVolts()` e `read_uv()` eseguono una **nuova conversione**: non trasformano il codice letto un istante prima. Sono più vicine alla tensione vera dei millivolt ideali, ma non sono uno strumento di misura certificato.
 
-### Troncare o arrotondare
+### Aritmetica intera
 
-`raw * 100 / 4095` tronca: 2047 diventa 49 %, anche se il valore esatto è 49,99 %. Per arrotondare al più vicino con soli interi si aggiunge metà del divisore prima di dividere:
+Gli esempi usano solo numeri interi, per tre motivi:
+
+- **sono esatti e ripetibili:** lo stesso codice dà sempre lo stesso risultato in C++ e in MicroPython;
+- **sono veloci** anche su microcontrollori senza unità in virgola mobile;
+- **evitano false precisioni:** stampare 1649,8901 mV quando l'errore è di decine di millivolt sarebbe fuorviante.
+
+Due accorgimenti rendono il calcolo corretto:
+
+- **Moltiplica prima, dividi dopo.** `code / 4095 * 100` vale quasi sempre 0, perché la divisione intera tronca. `code * 100 / 4095` è corretto.
+- **Usa un tipo abbastanza grande.** `4095 * 3300` vale 13 513 500. Sull'ESP32 un `int` ha 32 bit e basta, ma scrivere `(long)code` rende il codice portabile anche su schede con `int` a 16 bit. In MicroPython gli interi non hanno limite.
+
+La divisione intera **tronca** verso zero. Per **arrotondare** si aggiunge metà del divisore prima di dividere:
 
 ```cpp
-const int percent = (raw * 100L + 2047) / 4095;  // arrotondamento al più vicino
+long percentRounded = ((long)code * 100 + 2047) / 4095;   // 2047 ≈ 4095 / 2
 ```
 
-```python
-percent = (raw * 100 + 2047) // 4095
+In MicroPython si usa `//` per la divisione intera: `/` darebbe un numero decimale.
+
+### Misurare con il multimetro
+
+Per sapere quanto è accurata la lettura serve un riferimento esterno: un multimetro digitale.
+
+![Multimetro collegato fra il cursore del potenziometro e GND](img/05-02-misura-con-multimetro.svg)
+
+*Figura 4 – il multimetro misura la stessa tensione che arriva al pin D34.*
+
+1. Imposta il multimetro su **V in continua** (simbolo V⎓), portata 20 V o automatica.
+2. Puntale **nero** su GND, puntale **rosso** sul cursore, cioè sul filo che va a D34.
+3. Leggi il multimetro e, nello stesso momento, il valore stampato dal programma.
+
+Il multimetro ha una resistenza interna di circa 10 MΩ: non disturba un partitore da 10 kΩ.
+
+### Taratura a due punti
+
+Se la curva reale è quasi una retta, bastano **due misure** per correggerla: due coppie (codice letto, tensione del multimetro). La retta che passa per i due punti converte qualsiasi codice compreso fra essi:
+
+```text
+mV = MV1 + (codice − C1) · (MV2 − MV1) / (C2 − C1)
 ```
 
-| Codice | Troncamento | Arrotondamento |
-| --- | --- | --- |
-| 1023 | 24 % | 25 % |
-| 2047 | 49 % | 50 % |
-| 3071 | 74 % | 75 % |
-| 4095 | 100 % | 100 % |
+![Retta di taratura per due punti, con la zona verificata e un esempio di lettura](img/05-02-taratura-a-due-punti.svg)
 
-Nessuna delle due è “più vera”: l'importante è dichiarare quale si usa e applicarla in modo uguale nei due linguaggi.
+*Figura 5 – taratura a due punti con valori ipotetici: un codice 1500 corrisponde a 1258 mV.*
 
-### Quante cifre stampare
+Con i punti della figura, C1 = 560 → MV1 = 500 mV e C2 = 2420 → MV2 = 2000 mV:
 
-Una misura va presentata con un numero di cifre coerente con la sua incertezza. Se il confronto con il multimetro mostra errori di qualche decina di millivolt, scrivere `1,6513 V` suggerisce una precisione che non esiste: `1,65 V` è più onesto. Lo stesso vale per la percentuale: un intero basta.
+```text
+mV = 500 + (1500 − 560) · (2000 − 500) / (2420 − 560)
+   = 500 + 940 · 1500 / 1860
+   = 500 + 758 = 1258 mV
+```
+
+Alcune regole per una buona taratura:
+
+- **Scegli punti lontani** fra loro e fuori dalle zone morta e di saturazione, per esempio intorno a 0,5 V e 2,0 V.
+- **Usa la media di molti campioni** per il codice, non una lettura singola (vedi [guida 03](03-Campionamento-rumore-e-filtri.md)).
+- **Fidati solo dell'intervallo tarato.** Fuori dai due punti la retta è un'estrapolazione, non verificata.
+- **Le costanti valgono per una scheda.** Se cambi ESP32 devi ripetere la taratura.
+
+L'[esercizio 01](esercizi/01-Voltmetro-con-taratura/README.md) ti guida a costruire un voltmetro tarato.
 
 ## Esempi commentati
 
-Nell'[esempio di scala percentuale](esempi/02_01-Scala-percentuale/README.md):
+L'[esempio 02_01](esempi/02_01-Codice-percentuale-e-millivolt/README.md) stampa ogni 500 ms una riga con quattro colonne. Le prime tre dipendono solo dal codice; l'ultima, indicata qui con `…`, dipende dalla scheda:
+
+```text
+codice,percentuale,mV_ideali,mV_calibrati
+2047,49,1649,…
+```
+
+Il cuore del programma C++:
 
 ```cpp
-const int percent = raw * 100L / 4095;
+const int code = analogRead(POT_PIN);
+const long percent = (long)code * 100 / 4095;
+const long idealMv = (long)code * 3300 / 4095;
+const uint32_t calibratedMv = analogReadMilliVolts(POT_PIN);
 ```
+
+E in MicroPython:
 
 ```python
-percent = raw * 100 // 4095
+code = pot.read_u16() >> 4
+percent = code * 100 // 4095
+ideal_mv = code * 3300 // 4095
+print(code, percent, ideal_mv, calibrated_mv(), sep=',')
 ```
 
-La moltiplicazione precede la divisione. I valori non negativi vengono troncati per difetto nei due linguaggi: 0 produce 0%, 2048 produce 50%, 4095 produce 100%. `100L` rende esplicito il calcolo con un intero lungo in C++; i valori di questo esempio restano entro i limiti dell'ESP32.
+La funzione `calibrated_mv()` restituisce −1 se il firmware è troppo vecchio per avere `read_uv()`: il programma non si blocca e il valore impossibile segnala il problema.
 
-La percentuale descrive **la scala digitale**, non necessariamente la posizione fisica della manopola o la percentuale di 3,3 V. Anche uno schermo che mostra “100%” potrebbe ricevere un ADC già saturo.
+Sulla scheda reale le ultime due colonne differiscono: di quanto dipende dal chip. Confrontale con il multimetro per capire quale delle due è più vicina alla tensione vera. In Wokwi l'ADC è ideale, quindi i due valori in millivolt coincidono o quasi.
 
-### Passare a una misura di tensione
+## Buone pratiche e debug
 
-Per una prova aggiuntiva su hardware, Arduino-ESP32 offre `analogReadMilliVolts(34)`; MicroPython ESP32 offre `adc.read_uv()` e la divisione per 1000 per ottenere mV. Queste API applicano la calibrazione supportata dalla piattaforma: mantengono limiti di validità e non sostituiscono un multimetro di riferimento.
-
-```cpp
-// Prova opzionale separata, con attenuazione gia' configurata.
-uint32_t millivolts = analogReadMilliVolts(34);
-```
-
-```python
-millivolts = adc.read_uv() // 1000
-```
-
-Sono conversioni ulteriori rispetto alla precedente lettura grezza: non attribuire necessariamente i due risultati allo stesso istante. Queste chiamate non sono richieste dai programmi Wokwi forniti; se il firmware non le supporta, registra il limite senza sostituirle con una formula presentata come calibrata.
-
-## Prova con multimetro e debug
-
-Misura la tensione **fra cursore e GND**, usando la portata volt continua. Il puntale non deve cortocircuitare terminali vicini. Non impostare il multimetro in misura di corrente per questa prova.
-
-![Multimetro in volt continua collegato fra cursore e GND](img/05-02-misura-multimetro.svg)
-
-*Figura 4 – puntale rosso (V) sul cursore, puntale nero (COM) su GND, selettore in volt continua. Il valore sul display è solo un esempio.*
-
-| Posizione indicativa | Tensione misurata al cursore (V) | Codice 0–4095 | Percentuale del codice | Note |
-| --- | --- | --- | --- | --- |
-| Minimo | Da misurare | — | — | — |
-| Circa 1/4 | Da misurare | — | — | — |
-| Circa metà | Da misurare | — | — | — |
-| Circa 3/4 | Da misurare | — | — | — |
-| Massimo | Da misurare | — | — | — |
-
-Se due tensioni diverse danno lo stesso codice alto, controlla saturazione e attenuazione prima di aumentare i bit. Conserva nella relazione modello della scheda, firmware, configurazione e risoluzione dello strumento.
-
-## Riepilogo
-
-- N bit danno `2^N` codici; il passo ideale è `fondo scala / 2^N`, ma non coincide con l'accuratezza.
-- L'attenuazione sceglie l'intervallo acquisibile: usa la più bassa che contiene il segnale e verifica la saturazione.
-- Offset e guadagno si correggono con una calibrazione; la non linearità e il rumore richiedono altre strategie.
-- Una calibrazione a due punti vale solo nel tratto fra i punti misurati.
-- Dichiara sempre unità, troncamento o arrotondamento, configurazione e strumento di riferimento.
+- **Non chiamare "tensione" un codice.** Nelle stampe e nelle variabili usa nomi chiari: `code`, `percent`, `idealMv`, `calibratedMv`.
+- **Dichiara le ipotesi.** "mV ideali" significa che il calcolo presuppone un fondo scala di 3300 mV.
+- **Annota scheda e firmware** accanto alle misure: un'altra ESP32 può dare valori diversi.
+- **Percentuale sempre a 0 o 100?** Hai probabilmente diviso prima di moltiplicare.
+- **Numeri negativi o enormi in C++?** Controlla l'overflow e i tipi delle variabili.
+- **Millivolt calibrati a −1 in MicroPython?** Il firmware non ha `read_uv()`: aggiornalo.
 
 ## Autovalutazione
 
-1. **Quanti codici contiene una scala a 12 bit?**
+1. **Quanti codici produce un ADC a 10 bit?**
 
-   - A. 12.
-   - B. 4095.
-   - C. 4096.
-   - D. 65536.
+   - A. 10.
+   - B. 1000.
+   - C. 1024.
+   - D. 4096.
 
-2. **`read_u16()` implica un ADC fisico a 16 bit?**
+2. **Perché gli esempi C++ non impostano l'attenuazione?**
 
-   - A. Sì, su qualsiasi scheda.
-   - B. No: la scala restituita dall'API può essere una riscalatura.
-   - C. Sì, purché si stampi un numero decimale.
-   - D. Solo se il potenziometro è da 10 kΩ.
+   - A. Perché l'ESP32 non ha attenuatore.
+   - B. Perché 11 dB è già il valore predefinito di Arduino-ESP32.
+   - C. Perché l'attenuazione si imposta solo in MicroPython.
+   - D. Perché il potenziometro non ne ha bisogno.
 
-3. **Il codice è 2048. La percentuale intera dell'esempio vale:**
+3. **Quale espressione C++ calcola correttamente la percentuale?**
 
-   - A. 50%, riferita alla scala del codice.
-   - B. 50 V.
-   - C. Una misura garantita di 1,65 V.
-   - D. 2048%.
+   - A. `code / 4095 * 100`
+   - B. `(long)code * 100 / 4095`
+   - C. `code * 4095 / 100`
+   - D. `100 / code * 4095`
 
-4. **Un sensore produce fra 0,2 V e 0,8 V. Quale attenuazione scegli in prima battuta?**
+4. **Un sensore produce al massimo 0,8 V. Quale attenuazione usa meglio i codici?**
 
-   - A. 11 dB, perché è sempre la più sicura.
-   - B. 0 dB, l'intervallo più piccolo che contiene il segnale.
-   - C. Nessuna: l'attenuazione si sceglie solo per i segnali a 5 V.
-   - D. 6 dB, perché è a metà.
+   - A. 0 dB.
+   - B. 6 dB.
+   - C. 11 dB.
+   - D. È indifferente.
 
-5. **In tutta la scala l'ADC restituisce circa 40 codici in più del previsto. Di che errore si tratta?**
+5. **Con i punti della figura 5, quanti millivolt corrispondono al codice 2420?**
 
-   - A. Di guadagno.
-   - B. Di non linearità.
-   - C. Di offset.
-   - D. Di quantizzazione.
+   - A. 1500.
+   - B. 1950.
+   - C. 2000.
+   - D. 2420.
 
-6. **Un ADC restituisce sempre lo stesso codice per la stessa tensione, ma sbagliato di 50 mV. È:**
+6. **Un ADC ha 12 bit. Si può concludere che misura con un errore inferiore al millivolt?**
 
-   - A. preciso ma non accurato.
-   - B. accurato ma non preciso.
-   - C. né preciso né accurato.
-   - D. più risolto di un ADC a 16 bit.
+   - A. Sì, perché 1 LSB vale circa 0,8 mV.
+   - B. No: la risoluzione non dice nulla sugli errori di offset, guadagno e linearità.
+   - C. Sì, ma solo con attenuazione 0 dB.
+   - D. Sì, se si usa `analogReadMilliVolts()`.
 
 ## Esercizi pratici
 
-1. **Consegna:** calcola a mano la percentuale per 1024, 2047 e 3072.
-
-   **Risultato atteso:** 25%, 49% e 75%; si tronca e non si arrotonda al più vicino.
-
-2. **Consegna:** compila la tabella con il multimetro su scheda reale.
-
-   **Risultato atteso:** cinque coppie di misure, senza inventare una corrispondenza ideale. Annota eventuale saturazione.
-
-3. **Consegna:** confronta, dove disponibile, la lettura calibrata in mV con il multimetro in tre punti intermedi.
-
-   **Risultato atteso:** differenze documentate con unità e condizioni; nessuna garanzia di uguaglianza perfetta. Non usare i soli estremi per valutare la calibrazione.
-
-4. **Consegna:** con i dati ipotetici della calibrazione a due punti calcola i millivolt per i codici 560, 1000 e 2420.
-
-   **Risultato atteso:** 500 mV, 854 mV (`500 + 440 × 1500 // 1860`) e 2000 mV.
-
-5. **Consegna (scheda reale):** con la tabella dell'[esercitazione guidata](esercizi/01-Esercitazione-guidata-ADC/README.md) scegli due punti nel tratto lineare, costruisci la tua calibrazione e calcola l'errore negli altri punti.
-
-   **Risultato atteso:** errori piccoli nel tratto fra i due punti e maggiori agli estremi; tabella con unità e strumento usato.
-
-6. **Consegna:** modifica l'esempio di scala percentuale per arrotondare invece di troncare e verifica i codici 1023, 2047 e 3071 in entrambi i linguaggi.
-
-   **Risultato atteso:** 25 %, 50 % e 75 %, uguali in C++ e MicroPython; 0 e 4095 restano 0 % e 100 %.
+1. **Arrotondamento.** Modifica l'esempio 02_01 perché la percentuale sia arrotondata invece che troncata. Verifica che il codice 2047 dia 50 invece di 49.
+2. **Confronto con il multimetro.** Sulla scheda reale, per cinque posizioni della manopola, annota i millivolt ideali, i millivolt calibrati e la lettura del multimetro. Calcola per ogni riga i due errori e indica quale colonna è più affidabile.
+3. **Zona morta.** Porta lentamente la manopola dall'estremo GND verso l'alto e annota la tensione del multimetro quando il codice smette di essere 0. Ripeti all'estremo opposto per 4095.
+4. **Taratura su carta.** Con le misure dell'esercizio 2 scegli due punti, scrivi la retta di taratura e calcola la tensione stimata per le altre tre posizioni. Confronta con il multimetro.
 
 ## Soluzioni dell'autovalutazione
 
-1. **C.** Il valore massimo è 4095 perché la numerazione comincia da zero.
-2. **B.** La rappresentazione dell'API non aumenta da sola la risoluzione fisica.
-3. **A.** L'espressione calcola una percentuale del codice, non una tensione.
-4. **B.** L'intervallo più stretto concentra i codici sulla zona utile; verifica poi la misura reale.
-5. **C.** Un errore circa costante su tutta la scala è un offset.
-6. **A.** La ripetibilità (precisione) non garantisce la vicinanza al valore vero (accuratezza).
+1. **C.** 2¹⁰ = 1024 codici, da 0 a 1023.
+2. **B.** In Arduino-ESP32 ogni pin ADC parte con 11 dB.
+3. **B.** Prima si moltiplica, poi si divide; con `(long)` il prodotto non rischia l'overflow.
+4. **A.** 0 dB copre fino a circa 950 mV e usa tutti i codici per l'intervallo utile.
+5. **C.** 2420 è proprio il secondo punto di taratura, a cui corrispondono 2000 mV.
+6. **B.** La risoluzione è la dimensione del gradino; l'accuratezza dipende dagli errori del convertitore.
 
 ## Riferimenti
 
-- [Espressif: risoluzione, attenuazione e lettura calibrata](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html).
-- [MicroPython ESP32: configurazione e read_uv()](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion).
-- [ESP-IDF: calibrazione dell'ADC e schemi di calibrazione dell'ESP32](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/adc_calibration.html).
+- [Espressif, ESP-IDF: ADC oneshot e attenuazioni per ESP32](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/adc_oneshot.html)
+- [Espressif, ESP-IDF: calibrazione dell'ADC](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/adc_calibration.html)
+- [Arduino-ESP32: `analogReadMilliVolts()` e attenuazioni](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html)
+- [MicroPython: classe `machine.ADC`](https://docs.micropython.org/en/latest/library/machine.ADC.html)
 
 ## Navigazione del corso
 
 - [📑 Indice generale](../README.md)
 - [📂 Indice dell'esercitazione](README.md)
 - [⬅️ Guida precedente](01-Potenziometro-e-ADC.md)
-- [➡️ Guida successiva](03-Campionamento-rumore-e-media.md)
+- [➡️ Guida successiva](03-Campionamento-rumore-e-filtri.md)

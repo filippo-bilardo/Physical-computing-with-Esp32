@@ -108,5 +108,5 @@ Scegli una sola risposta per domanda.
 
 - [📑 Indice generale](../README.md)
 - [📂 Indice dell’esercitazione](README.md)
-- [⬅️ Guida precedente](../05-Ingressi-analogici-e-ADC/04-Soglia-regolabile-e-isteresi.md)
+- [⬅️ Guida precedente](../05-Ingressi-analogici-e-ADC/05-Dal-potenziometro-alle-uscite.md)
 - [➡️ Guida successiva](02-DAC-e-regolazione-della-tensione.md)

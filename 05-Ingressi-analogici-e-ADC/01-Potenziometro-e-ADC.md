@@ -1,225 +1,258 @@
-# Potenziometro e conversione analogico-digitale
+# Potenziometro e ADC
 
 ## Obiettivi e prerequisiti
 
-Prerequisiti: tensione, GND, GPIO e temporizzazioni dell'esercitazione 04. Imparerai a collegare un potenziometro, distinguere ingresso digitale e analogico e leggere un primo codice ADC.
+**Prerequisiti:** esercitazioni 01–04: GPIO in uscita e in ingresso, monitor seriale, temporizzazione con `millis()` e `ticks_ms()`.
+
+Al termine di questa guida saprai:
+
+- distinguere un segnale analogico da uno digitale;
+- spiegare come un potenziometro trasforma una rotazione in una tensione;
+- scegliere sulla scheda ESP32 DEVKIT V1 un pin adatto alla conversione analogico-digitale;
+- descrivere in modo semplice come l'ADC trasforma una tensione in un numero;
+- leggere un potenziometro in C++ e in MicroPython, in Wokwi e sulla scheda reale.
 
 ## Teoria e collegamento con l'architettura
 
-### Dal livello logico a un valore numerico
+### Segnali analogici e digitali
 
-Un ingresso digitale risponde alla domanda “il livello è LOW oppure HIGH?”. Per conoscere quanto vale una tensione serve un **ADC**, convertitore analogico-digitale. Il circuito acquisisce la tensione del canale selezionato e la rappresenta con uno dei codici disponibili; la CPU legge il risultato e il programma lo elabora.
+Finora i GPIO hanno lavorato con due soli livelli: `LOW` e `HIGH`. Un pulsante è premuto o rilasciato, un LED è acceso o spento. Molte grandezze fisiche, invece, variano con continuità: la posizione di una manopola, la luce in una stanza, la temperatura di un liquido. Un sensore le traduce in una **tensione** che può assumere qualsiasi valore entro un intervallo.
 
-![Catena di acquisizione dal potenziometro al monitor seriale](img/05-01-catena-acquisizione.svg)
+![Confronto fra un segnale analogico che varia con continuità e un segnale digitale a due livelli](img/05-01-segnale-analogico-e-digitale.svg)
 
-*Figura 1 – dalla tensione al cursore al numero stampato: ogni blocco trasforma l'informazione, ma solo l'ADC passa dal mondo analogico a quello digitale.*
+*Figura 1 – un segnale analogico può valere qualsiasi tensione fra 0 e 3,3 V; un segnale digitale ne usa solo due.*
 
-La conversione non restituisce direttamente una temperatura o una percentuale: produce un numero legato a tensione, configurazione e caratteristiche del convertitore. La RAM conserva campioni e risultati; il codice del programma risiede nella Flash. Gli esempi richiedono una conversione alla volta, tramite polling: non usano DMA o interrupt applicativi.
+Il microcontrollore elabora soltanto numeri. Per usare una grandezza analogica serve quindi un **convertitore analogico-digitale** (ADC, *Analog-to-Digital Converter*): un circuito interno all'ESP32 che misura la tensione presente su un pin e restituisce un numero intero proporzionale.
 
-### Il potenziometro come partitore
+### La catena di acquisizione
 
-Un potenziometro lineare da 10 kΩ ha due estremi collegati a una pista resistiva e un cursore mobile. Fra gli estremi misuri circa 10 kΩ indipendentemente dalla posizione; fra cursore e ciascun estremo misuri una parte di quella resistenza.
+Leggere una manopola significa attraversare una catena di passaggi. Ogni anello può introdurre errori, e conoscerli aiuta a capire dove cercare un problema.
 
-![Potenziometro reale e partitore di tensione equivalente](img/05-01-potenziometro-partitore.svg)
+![Catena di acquisizione: manopola, potenziometro, tensione, ADC, codice, programma](img/05-01-catena-di-acquisizione.svg)
 
-*Figura 2 – il cursore divide la pista resistiva in due resistenze, R_alto e R_basso, la cui somma resta circa 10 kΩ. La tensione al cursore dipende dal rapporto fra le due.*
+*Figura 2 – la catena di acquisizione: a sinistra della linea tratteggiata il mondo analogico, a destra quello digitale.*
 
-| Terminale | Collegamento |
-| --- | --- |
-| Un estremo, `VCC` in Wokwi | 3V3 della scheda |
-| Altro estremo, `GND` | GND |
-| Cursore, `SIG` | GPIO 34 |
+1. La **grandezza fisica** è l'angolo di rotazione della manopola.
+2. Il **sensore**, cioè il potenziometro, la trasforma in tensione.
+3. L'**ADC** confronta la tensione con un riferimento interno e produce un **codice**.
+4. Il **programma** interpreta il codice: lo stampa, lo filtra, lo confronta con una soglia o lo trasforma in un'uscita.
 
-![Collegamento del potenziometro alla scheda DOIT ESP32 DEVKIT V1](img/05-01-collegamento-potenziometro.svg)
+Il codice non è una tensione: è un numero senza unità. Per sapere a quanti millivolt corrisponde serve un calcolo, oppure una funzione calibrata, come vedremo nella [guida 02](02-Risoluzione-attenuazione-e-misura.md).
 
-*Figura 3 – collegamento sulla DOIT ESP32 DEVKIT V1: estremi a 3V3 e GND, cursore a GPIO 34 (D34 sulla serigrafia). I pin usati sono evidenziati in giallo.*
+### Il potenziometro come partitore di tensione
 
-Nel modello di partitore poco caricato, `V_cursore ≈ 3,3 V × R_verso_GND / R_totale`. A metà pista il valore teorico è circa 1,65 V. Non ne segue che l'ADC reale restituisca metà scala: lo studieremo nella guida 02.
+Un potenziometro è una resistenza con tre terminali. I due estremi sono collegati alle estremità di una **pista resistiva**, nel corso da 10 kΩ. Il terminale centrale è collegato al **cursore**, un contatto che scorre sulla pista quando giri la manopola.
 
-Scambiare i due estremi inverte il verso della regolazione. Non scambiare invece un estremo con il cursore senza ricontrollare il circuito. Identifica i terminali a scheda scollegata, usando il multimetro se necessario.
+![Il potenziometro visto dall'interno e il suo schema equivalente con R1 e R2](img/05-01-potenziometro-come-partitore.svg)
 
-### Perché GPIO 34 e 35
+*Figura 3 – il cursore divide la pista in due resistenze, R1 e R2, la cui somma resta 10 kΩ.*
 
-L'esercitazione usa ingressi dell'ADC1 dell'ESP32 classico: GPIO 34 per il segnale e GPIO 35 nel progetto finale. Sono pin di solo ingresso, senza pull-up interno; non vanno usati per il LED. La scelta evita anche la contesa dell'ADC2 con il Wi-Fi nelle successive attività di rete. Verifica sempre i pin della scheda effettiva.
-
-Mantieni il segnale fra GND e 3V3. Collegare un ingresso a 5 V può danneggiare il chip: selezionare un'attenuazione maggiore non lo rende tollerante a 5 V. Il cursore scollegato diventa un ingresso flottante; una lettura variabile non prova che il potenziometro funzioni.
-
-### Dentro l'ADC: la conversione ad approssimazioni successive
-
-L'ESP32 classico integra due convertitori di tipo **SAR** (*Successive Approximation Register*, registro ad approssimazioni successive), chiamati ADC1 e ADC2. Una conversione SAR è una **ricerca binaria** svolta in hardware:
-
-1. un circuito di campionamento e mantenimento (*sample and hold*, S/H) “congela” la tensione d'ingresso per la durata della conversione;
-2. un DAC interno genera una tensione di prova corrispondente a un codice;
-3. un comparatore stabilisce se la tensione d'ingresso è maggiore o minore di quella di prova;
-4. il registro SAR fissa il bit in esame e passa al successivo, dal più significativo al meno significativo.
-
-Con N bit servono N confronti. A 12 bit la prima prova vale 2048, cioè metà scala; la seconda vale 1024 oppure 3072, a seconda del primo risultato; e così via per dodici volte.
-
-![Struttura di un ADC SAR ed esempio di conversione a 3 bit](img/05-01-conversione-sar.svg)
-
-*Figura 4 – a sinistra i blocchi di un ADC SAR; a destra le tre prove di una conversione a 3 bit con ingresso 5,3 su un fondo scala di 8. Il risultato è 101, cioè 5: la parte frazionaria si perde nella quantizzazione.*
-
-Durante il campionamento l'ingresso carica un piccolo condensatore interno. Per questo conta anche **da quale circuito** arriva la tensione: una sorgente con resistenza interna elevata carica lentamente quel condensatore e la lettura può risultare più bassa o più rumorosa del dovuto (vedi più avanti la resistenza di uscita del partitore).
-
-### I canali ADC dell'ESP32 classico
-
-| Unità | GPIO disponibili sulla DEVKIT V1 | Note |
-| --- | --- | --- |
-| ADC1 | 32, 33, 34, 35, 36 (`VP`), 39 (`VN`) | Usabile anche con Wi-Fi attivo. 34, 35, 36 e 39 sono soltanto ingressi |
-| ADC2 | 0, 2, 4, 12, 13, 14, 15, 25, 26, 27 | Condiviso con il Wi-Fi: con la radio attiva le letture possono fallire. 0, 2, 12 e 15 sono anche pin di *strapping* letti all'avvio |
-
-Il modulo collega all'ADC1 anche i GPIO 37 e 38, che però non sono portati sui pin della DEVKIT V1. Evita i pin di strapping per i segnali analogici. Un potenziometro su GPIO 12, per esempio, può portare il pin a livello alto proprio durante l'avvio e alterare la configurazione letta dal chip. Per i casi dubbi consulta la [tabella GPIO di Espressif](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/gpio.html) e la [guida sui GPIO](../02-Uscite-digitali-e-LED/02-GPIO-e-uscite-digitali.md).
-
-### Il potenziometro più da vicino
-
-**Forme e leggi di variazione.** Esistono potenziometri rotativi (con manopola), a slitta (cursore lineare) e trimmer (da regolare con un cacciavite e poi lasciare fermi). La pista può essere **lineare**, con resistenza proporzionale alla rotazione, oppure **logaritmica**, usata nei controlli audio. Su molti componenti la sigla `B10K` indica un 10 kΩ lineare e `A10K` uno logaritmico, ma le convenzioni non sono universali: a metà corsa un lineare misura circa 5 kΩ fra cursore ed estremo.
-
-**Corrente e potenza.** La pista resta sempre collegata fra 3V3 e GND, quindi assorbe corrente anche quando il programma non legge:
-
-| Potenziometro | Corrente `I = 3,3 V / R` | Potenza `P = 3,3 V × I` | Commento |
-| --- | --- | --- | --- |
-| 1 kΩ | 3,3 mA | ≈ 10,9 mW | Spreco inutile per un ingresso ADC |
-| 10 kΩ | 0,33 mA | ≈ 1,1 mW | Buon compromesso, usato nel corso |
-| 100 kΩ | 33 µA | ≈ 0,11 mW | Consumo minimo, ma sorgente “debole” per l'ADC |
-
-**Resistenza di uscita.** Visto dall'ingresso ADC, il partitore si comporta come una sorgente di tensione con in serie la resistenza `R_out = R_alto × R_basso / (R_alto + R_basso)`, il parallelo delle due parti. Il valore è nullo agli estremi e massimo a metà corsa: per 10 kΩ vale `5 kΩ × 5 kΩ / 10 kΩ = 2,5 kΩ`. Un potenziometro da 100 kΩ arriverebbe a 25 kΩ, con letture più sensibili ai disturbi.
-
-**Effetto del carico.** Qualunque circuito collegato al cursore preleva corrente e modifica la tensione. Esempio a metà corsa con un carico di 10 kΩ verso GND:
+Se un estremo è a 3,3 V e l'altro a GND, il cursore si trova su un **partitore di tensione**:
 
 ```text
-R_basso con il carico = 5 kΩ ∥ 10 kΩ = 3,33 kΩ
-V_cursore = 3,3 V × 3,33 kΩ / (5 kΩ + 3,33 kΩ) ≈ 1,32 V   invece di 1,65 V
+Vout = 3,3 V · R2 / (R1 + R2)
 ```
 
-Un multimetro con resistenza d'ingresso di circa 10 MΩ altera invece la tensione di meno di 1 mV: è per questo che lo usiamo come riferimento.
+- Con la manopola tutta verso GND, R2 vale circa 0 Ω e Vout vale circa 0 V.
+- A metà corsa R1 = R2 = 5 kΩ e Vout vale circa 1,65 V.
+- Tutta verso 3V3, R1 vale circa 0 Ω e Vout vale circa 3,3 V.
 
-**Un condensatore di filtro.** Un condensatore ceramico da 100 nF fra l'ingresso ADC e GND, vicino alla scheda, fornisce la carica richiesta dal campionamento e attenua i disturbi rapidi. Insieme alla resistenza di uscita forma un filtro passa-basso con costante di tempo `τ = R_out × C`. Nel caso peggiore vale `2,5 kΩ × 100 nF = 0,25 ms`: molto meno dei 20 ms fra due campioni, quindi la regolazione manuale non viene rallentata in modo percepibile.
+La corrente che attraversa la pista è piccola: 3,3 V / 10 kΩ = 0,33 mA, sempre la stessa qualunque sia la posizione. Il potenziometro non si scalda e non carica l'alimentazione della scheda.
 
-## Esempi commentati
+Nel corso si usa un potenziometro **lineare** (spesso marcato B10K): la tensione cresce in proporzione all'angolo. I potenziometri logaritmici (A10K), pensati per il volume audio, darebbero una risposta molto curva.
 
-Dall'[esempio completo](esempi/01_01-Lettura-potenziometro/README.md), configurazione C++:
+> **Sicurezza elettrica.** Alimenta il potenziometro solo dal pin **3V3**, mai da 5 V o VIN. Un ingresso dell'ESP32 non tollera tensioni superiori a quella di alimentazione: con 5 V sul cursore il pin si può danneggiare in modo permanente.
+
+### Quali pin possono convertire
+
+Non tutti i GPIO dell'ESP32 sono collegati all'ADC. Il chip ha due convertitori, **ADC1** e **ADC2**, ciascuno con diversi canali.
+
+![Pinout della ESP32 DEVKIT V1 con i pin ADC1 evidenziati in verde e quelli ADC2 in arancione](img/05-01-pin-adc-devkit-v1.svg)
+
+*Figura 4 – i pin della DEVKIT V1 con funzione ADC: in verde l'ADC1, in arancione l'ADC2.*
+
+| Convertitore | GPIO disponibili sulla DEVKIT V1 | Uso consigliato |
+| --- | --- | --- |
+| ADC1 | 32, 33, 34, 35, 36 (VP), 39 (VN) | **Sì**, anche con il Wi-Fi attivo |
+| ADC2 | 0, 2, 4, 12, 13, 14, 15, 25, 26, 27 | Solo senza Wi-Fi; evita i pin di strapping 0, 2, 12 e 15 |
+
+Due regole guidano la scelta:
+
+- **ADC2 è condiviso con il Wi-Fi.** Quando la radio è attiva, le letture su ADC2 falliscono. Nei capitoli successivi useremo il Wi-Fi, quindi conviene abituarsi da subito ad ADC1.
+- **I GPIO 34, 35, 36 e 39 sono solo ingressi.** Non hanno pull-up né pull-down interni e non possono pilotare un LED. Per un potenziometro sono ideali: un ingresso analogico non ha bisogno di altro.
+
+Per questo gli esempi del capitolo usano **GPIO 34** (serigrafia D34) per il primo potenziometro e **GPIO 35** (D35) per il secondo.
+
+### Collegamento sulla DEVKIT V1
+
+![Schema di collegamento del potenziometro alla DEVKIT V1: VCC a 3V3, GND a GND, SIG a D34](img/05-01-collegamento-potenziometro.svg)
+
+*Figura 5 – il potenziometro collegato alla scheda: estremi a 3V3 e GND, cursore a D34.*
+
+| Terminale del potenziometro | Pin della DEVKIT V1 | Nome nel diagramma Wokwi |
+| --- | --- | --- |
+| Estremo 1 (VCC) | 3V3 | `pot1:VCC` → `esp:3V3` |
+| Cursore (SIG) | D34 (GPIO 34) | `pot1:SIG` → `esp:D34` |
+| Estremo 2 (GND) | GND | `pot1:GND` → `esp:GND.1` |
+
+Scambiare i due estremi non è un errore elettrico: cambia solo il verso, e la manopola darà 4095 dove prima dava 0. Collegare il cursore a 3V3 o a GND, invece, produce una lettura fissa.
+
+Sulla scheda reale la DEVKIT V1 è larga: su una breadboard standard lascia libera una sola fila di fori per lato. Una soluzione comoda è affiancare due breadboard, oppure collegare il potenziometro con cavetti femmina-maschio direttamente ai pin.
+
+### Come converte l'ADC: approssimazioni successive
+
+L'ADC dell'ESP32 è di tipo **SAR** (*Successive Approximation Register*, registro ad approssimazioni successive). Funziona come il gioco "indovina il numero" in cui si risponde solo "più alto" o "più basso":
+
+1. Un circuito interno genera una tensione di prova pari a metà scala e la confronta con quella del pin.
+2. Se la tensione del pin è maggiore, il bit più significativo vale 1; altrimenti vale 0.
+3. Si passa al bit successivo, dimezzando ogni volta l'intervallo di ricerca.
+
+![Esempio di conversione SAR a 4 bit per una tensione di 2,1 V](img/05-01-conversione-sar.svg)
+
+*Figura 6 – conversione a 4 bit di 2,1 V: quattro confronti producono il codice 1010, cioè 10.*
+
+Con 12 bit servono 12 confronti, e il risultato è un numero da 0 a 4095. Durante la conversione la tensione deve restare ferma: un condensatore interno la "fotografa" all'inizio, ed è per questo che la sorgente non deve avere una resistenza troppo alta. Un potenziometro da 10 kΩ va bene: la sua resistenza vista dal pin non supera 2,5 kΩ, a metà corsa.
+
+### Prima lettura in C++
 
 ```cpp
-analogReadResolution(12);  // Scala 0..4095 sull'ESP32 classico.
-analogSetPinAttenuation(34, ADC_11db);
-int raw = analogRead(34);
+analogReadResolution(12);         // Codici da 0 a 4095 (valore predefinito sull'ESP32).
+int code = analogRead(34);        // Legge il GPIO 34.
 ```
 
-In MicroPython:
+`analogRead()` restituisce un intero da 0 a 4095. L'attenuazione predefinita di Arduino-ESP32 è già 11 dB, quella adatta a tutta la corsa del potenziometro: non serve impostarla. La [guida 02](02-Risoluzione-attenuazione-e-misura.md) spiega che cos'è l'attenuazione.
+
+### Prima lettura in MicroPython
 
 ```python
 from machine import ADC, Pin
-adc = ADC(Pin(34), atten=ADC.ATTN_11DB)
-adc.width(ADC.WIDTH_12BIT)  # Metodo di compatibilita' specifico ESP32.
-raw = adc.read_u16() // 16  # Riporta il risultato alla scala comune 0..4095.
+pot = ADC(Pin(34), atten=ADC.ATTN_11DB)   # Attenuazione esplicita: 11 dB.
+code = pot.read_u16() >> 4                # Da 0..65535 a 0..4095.
 ```
 
-`read_u16()` espone una scala da 0 a 65535. La divisione intera per 16 raggruppa quella scala in 4096 codici; non è una conversione in volt. L'hardware resta configurato a 12 bit. I due programmi sono equivalenti nella logica e nella scala scelta, senza garantire letture fisiche identiche su firmware diversi.
+`read_u16()` esiste su tutte le schede MicroPython e restituisce sempre un valore a 16 bit, da 0 a 65535. Lo spostamento a destra di 4 bit (`>> 4`, cioè una divisione per 16) riporta il valore alla scala da 0 a 4095 usata nel corso, così i due linguaggi stampano numeri confrontabili. Non si guadagna precisione: l'hardware converte comunque a 12 bit.
 
-Il programma completo stampa un campione ogni 200 ms nominali, con prima lettura dopo 200 ms. Usa il contatore temporale e una breve pausa di 1 ms per giro; non aspetta 200 ms dentro la sezione di acquisizione. Le periferiche lavorano comunque in tempi finiti: si tratta di campionamento software, non di un ritmo hardware garantito.
+In MicroPython l'attenuazione si indica nel costruttore. Scrivila sempre: il valore predefinito dipende dalla versione del firmware.
+
+## Esempi commentati
+
+L'[esempio 01_01](esempi/01_01-Lettura-del-potenziometro/README.md) stampa un codice ogni 200 ms. Il nucleo in C++:
+
+```cpp
+if (now - lastSample >= SAMPLE_MS) {   // Sono passati 200 ms?
+  lastSample = now;
+  const int code = analogRead(POT_PIN);
+  Serial.println(code);
+}
+```
+
+E in MicroPython:
+
+```python
+if ticks_diff(now, last_sample) >= SAMPLE_MS:
+    last_sample = now
+    code = pot.read_u16() >> 4
+    print(code)
+```
+
+La struttura è quella del capitolo 04: un riferimento temporale e un controllo del tempo trascorso, senza `delay(200)`. Così, quando aggiungeremo LED e pulsanti, il programma continuerà a reagire mentre aspetta il campione successivo.
+
+### In Wokwi
+
+Il diagramma dell'esempio contiene una DEVKIT V1 (`wokwi-esp32-devkit-v1`) e un potenziometro (`wokwi-potentiometer`). Durante la simulazione puoi trascinare la manopola con il mouse; se la selezioni con un clic, le frecce della tastiera la spostano a piccoli passi. L'attributo `value` del diagramma, da 0 a 1023, indica solo la posizione iniziale della manopola: non è la scala dell'ADC.
+
+Il simulatore ha un ADC **ideale**: 0 V danno 0, 3,3 V danno 4095 e a manopola ferma il valore non cambia mai. È perfetto per verificare la logica, ma nasconde rumore e non linearità, che vedrai solo sulla scheda reale.
+
+### Sulla scheda reale
+
+A manopola ferma il valore oscilla di qualche unità o decina di codici: è rumore, ed è normale. Vicino agli estremi l'ADC dell'ESP32 tende a saturare: i primi e gli ultimi gradi di rotazione possono dare sempre 0 o sempre 4095. La [guida 03](03-Campionamento-rumore-e-filtri.md) mostra come ridurre il rumore.
 
 ## Buone pratiche e debug
 
-- Alimenta il potenziometro da 3V3, non da VIN o 5V.
-- Controlla il nome del GPIO: nei diagrammi Wokwi compare `D34`, nel codice si usa `34`.
-- Se il valore non cambia, controlla cursore, massa comune e attenuazione.
-- Se cambia soltanto vicino a un estremo, non modificare subito la formula: verifica prima configurazione e saturazione.
-- Wokwi semplifica i circuiti analogici: collega comunque anche VCC e GND. Non usare una simulazione riuscita come verifica del cablaggio reale.
+| Sintomo | Causa probabile | Verifica |
+| --- | --- | --- |
+| Sempre 0 | Cursore non collegato, oppure collegato a GND | Segui il filo da SIG a D34 |
+| Sempre 4095 | Cursore collegato a 3V3, oppure estremo GND scollegato | Misura con il multimetro gli estremi: 0 V e 3,3 V |
+| Valori casuali che cambiano da soli | Pin flottante: il cursore non arriva al GPIO | Controlla il contatto sulla breadboard |
+| La manopola funziona al contrario | Estremi scambiati | Non è un guasto: scambia VCC e GND o inverti il calcolo |
+| Letture sempre a 0 con Wi-Fi attivo | Pin su ADC2 | Sposta il cursore su un pin ADC1, come D34 |
+| Su MicroPython valori fino a 65535 | Manca `>> 4` | Riporta il valore alla scala 0–4095 |
 
-## Riepilogo
+Altre buone pratiche:
 
-- Un ADC trasforma una tensione in un **codice**; l'ESP32 usa convertitori SAR che determinano un bit per volta.
-- Il potenziometro è un **partitore**: il cursore fornisce una frazione della tensione applicata agli estremi.
-- Usa ingressi **ADC1** (GPIO 32–39) ed evita i pin di strapping; GPIO 34 e 35 sono solo ingressi.
-- La resistenza di uscita del partitore è massima a metà corsa (2,5 kΩ per 10 kΩ); un carico sul cursore ne cambia la tensione.
-- Il segnale deve restare fra GND e 3V3: l'attenuazione non è una protezione.
+- Dichiara il pin in una costante con un nome (`POT_PIN`), non come numero ripetuto nel codice.
+- Monta a scheda scollegata; ricollega l'USB solo dopo aver controllato i fili di 3V3 e GND.
+- Nel diagramma Wokwi il pin si chiama `D34`, nel programma si usa il numero `34`: sono la stessa cosa.
 
 ## Autovalutazione
 
-1. **Che cosa restituisce la lettura grezza dell'ADC?**
+Scegli una risposta per domanda.
 
-   - A. Sempre una tensione espressa in volt.
-   - B. Un codice digitale associato al segnale e alla configurazione.
-   - C. La resistenza totale del potenziometro.
-   - D. La temperatura della CPU.
+1. **Che cosa restituisce `analogRead(34)` con risoluzione a 12 bit?**
 
-2. **Dove si collega il cursore del primo potenziometro?**
+   - A. Una tensione in volt, con decimali.
+   - B. Un intero da 0 a 4095 proporzionale alla tensione.
+   - C. `HIGH` o `LOW`.
+   - D. Un intero da 0 a 1023.
 
-   - A. A VIN.
-   - B. A 5V.
-   - C. A GPIO 34.
-   - D. Al catodo del LED.
+2. **Il potenziometro è a metà corsa, con gli estremi a 3,3 V e GND. Quanto vale circa la tensione del cursore?**
 
-3. **Perché non usiamo GPIO 34 per pilotare il LED?**
+   - A. 0 V.
+   - B. 3,3 V.
+   - C. 1,65 V.
+   - D. 5 V.
 
-   - A. Perché sull'ESP32 classico è un pin di solo ingresso.
-   - B. Perché tutti i GPIO analogici sono sempre uscite.
-   - C. Perché il LED richiede un ADC a 16 bit.
-   - D. Perché la seriale usa GPIO 34.
+3. **Perché nel corso si preferisce un pin di ADC1?**
 
-4. **Quanti confronti esegue un ADC SAR a 12 bit per una conversione?**
+   - A. Perché ADC1 ha più bit di ADC2.
+   - B. Perché ADC2 non è utilizzabile mentre il Wi-Fi è attivo.
+   - C. Perché ADC1 accetta 5 V.
+   - D. Perché solo ADC1 funziona in MicroPython.
+
+4. **Che cosa fa `read_u16() >> 4` in MicroPython?**
+
+   - A. Aumenta la precisione a 16 bit.
+   - B. Converte il valore in millivolt.
+   - C. Riporta il valore da 0–65535 alla scala 0–4095.
+   - D. Imposta l'attenuazione.
+
+5. **In un ADC SAR a 4 bit con fondo scala 3,3 V, la prima tensione di prova vale 1,65 V e quella del pin è 1,2 V. Quanto vale il bit più significativo?**
 
    - A. 1.
-   - B. 12.
-   - C. 2048.
-   - D. 4096.
+   - B. 0.
+   - C. Dipende dall'attenuazione.
+   - D. Non si può sapere prima della fine della conversione.
 
-5. **Un potenziometro da 10 kΩ a metà corsa alimentato a 3,3 V ha un carico di 10 kΩ fra cursore e GND. La tensione al cursore è circa:**
+6. **Puoi usare GPIO 34 per accendere un LED?**
 
-   - A. 1,65 V.
-   - B. 1,32 V.
-   - C. 3,3 V.
-   - D. 0 V.
-
-6. **Perché è sconsigliato collegare il potenziometro a GPIO 12?**
-
-   - A. Perché GPIO 12 non ha un ADC.
-   - B. Perché appartiene all'ADC2, condiviso con il Wi-Fi, ed è un pin di strapping letto all'avvio.
-   - C. Perché è riservato al LED interno.
-   - D. Perché accetta solo segnali a 5 V.
+   - A. Sì, come qualsiasi GPIO.
+   - B. Sì, ma solo con una resistenza da 1 kΩ.
+   - C. No: GPIO 34 è solo un ingresso.
+   - D. No: GPIO 34 è riservato al Wi-Fi.
 
 ## Esercizi pratici
 
-1. **Consegna:** ruota il potenziometro in cinque posizioni e annota i codici.
-
-   **Risultato atteso:** andamento complessivamente crescente in un verso, con possibili saturazioni o variazioni sul dispositivo reale. Il codice è compreso fra 0 e 4095.
-
-2. **Consegna:** a circuito spento scambia i soli due estremi del potenziometro.
-
-   **Risultato atteso:** la manopola regola nel verso opposto; il cursore resta sullo stesso GPIO.
-
-3. **Consegna:** porta `SAMPLE_MS` a 100 e osserva le righe prodotte.
-
-   **Risultato atteso:** circa 10 letture al secondo invece di 5, senza cambiare risoluzione o intervallo di tensione.
-
-4. **Consegna:** calcola corrente e potenza dissipata da potenziometri da 1 kΩ, 10 kΩ e 100 kΩ alimentati a 3,3 V.
-
-   **Risultato atteso:** 3,3 mA e ≈ 10,9 mW; 0,33 mA e ≈ 1,1 mW; 33 µA e ≈ 0,11 mW. Motiva la scelta del 10 kΩ.
-
-5. **Consegna:** calcola la resistenza di uscita del partitore da 10 kΩ a 1/4, 1/2 e 3/4 della corsa.
-
-   **Risultato atteso:** circa 1,875 kΩ, 2,5 kΩ e 1,875 kΩ: il massimo è a metà corsa.
-
-6. **Consegna (scheda reale):** con la manopola ferma annota l'escursione `massimo − minimo` di dieci blocchi (programma della [guida 03](03-Campionamento-rumore-e-media.md)), poi aggiungi un condensatore da 100 nF fra GPIO 34 e GND e ripeti.
-
-   **Risultato atteso:** due serie di valori confrontabili. Se l'escursione diminuisce, il rumore era dovuto in parte a disturbi rapidi; se non cambia, documentalo senza forzare la conclusione.
+1. **Inverti la scala.** Modifica l'esempio 01_01 perché stampi `4095 - code`. Ruota la manopola e verifica che ora il valore cresca nel verso opposto. Spiega perché il risultato equivale a scambiare i fili degli estremi.
+2. **Cambia pin.** Sposta il cursore da D34 a D32, aggiorna diagramma e programma, e verifica in Wokwi. Poi prova D25 e spiega perché sulla scheda reale funzionerebbe solo finché il Wi-Fi resta spento.
+3. **Tabella di cinque posizioni.** Sulla scheda reale porta la manopola a cinque posizioni (estremi, un quarto, metà, tre quarti) e annota per ciascuna il codice e la tensione misurata con il multimetro fra cursore e GND. Conserva la tabella: servirà nella guida 02.
+4. **Variazione.** A manopola ferma annota il valore minimo e massimo su 20 righe consecutive, prima in Wokwi e poi sulla scheda. Calcola l'escursione (massimo − minimo) e confronta i due ambienti.
 
 ## Soluzioni dell'autovalutazione
 
-1. **B.** La conversione in una grandezza fisica richiede un modello o una calibrazione.
-2. **C.** Gli altri due terminali alimentano il partitore.
-3. **A.** La capacità di acquisizione analogica non implica una capacità d'uscita.
-4. **B.** Un confronto per ciascun bit, dal più significativo al meno significativo.
-5. **B.** Il carico in parallelo a R_basso riduce la resistenza verso GND a circa 3,33 kΩ.
-6. **B.** Gli ingressi ADC1 evitano sia il conflitto con il Wi-Fi sia l'interferenza con l'avvio.
+1. **B.** Con 12 bit i codici vanno da 0 a 4095; la conversione in volt è un passo successivo.
+2. **C.** A metà corsa R1 = R2, quindi Vout = 3,3 V / 2 = 1,65 V.
+3. **B.** ADC2 è condiviso con la radio Wi-Fi; la risoluzione dei due convertitori è la stessa.
+4. **C.** È una divisione per 16 che riporta la scala; non aggiunge precisione e non converte in volt.
+5. **B.** 1,2 V è minore di 1,65 V: il bit più significativo vale 0 e la ricerca prosegue nella metà inferiore.
+6. **C.** I GPIO 34, 35, 36 e 39 sono solo ingressi, senza stadio di uscita.
 
 ## Riferimenti
 
-- [Arduino-ESP32: ADC e configurazione](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html).
-- [MicroPython ESP32: ADC e pin](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion). Per `latest`, verifica la compatibilità con la versione installata.
-- [Wokwi: potenziometro](https://docs.wokwi.com/parts/wokwi-potentiometer).
-- [ESP-IDF: ADC one-shot dell'ESP32](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/adc_oneshot.html), con canali, unità e limitazioni.
-- [Datasheet ESP32](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf): caratteristiche elettriche dell'ADC e pin di strapping.
+- [Espressif, ESP32 Technical Reference Manual: capitolo sui convertitori SAR ADC](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf)
+- [Arduino-ESP32, documentazione dell'API ADC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html)
+- [MicroPython, quick reference ESP32: ADC](https://docs.micropython.org/en/latest/esp32/quickref.html#adc-analog-to-digital-conversion)
+- [Wokwi, componente potenziometro](https://docs.wokwi.com/parts/wokwi-potentiometer)
+- [Wokwi, scheda ESP32 DevKit v1](https://docs.wokwi.com/parts/wokwi-esp32-devkit-v1)
 
 ## Navigazione del corso
 

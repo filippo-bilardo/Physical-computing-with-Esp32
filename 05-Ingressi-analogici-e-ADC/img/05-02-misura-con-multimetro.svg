@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Misura della tensione del cursore con il multimetro">
+<title>Misura della tensione del cursore con il multimetro</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker></defs>
+<rect width="800" height="640" fill="#ffffff"/>
+<rect x="330.0" y="40.0" width="150.0" height="530.0" rx="10" fill="#1f2937" stroke="none" stroke-width="1"/>
+<rect x="358.0" y="50.0" width="94.0" height="52.0" rx="3" fill="#9ca3af" stroke="none" stroke-width="1"/>
+<text x="405.0" y="74.0" font-size="10" text-anchor="middle" fill="#111827" font-weight="bold">ESP32-</text>
+<text x="405.0" y="87.0" font-size="10" text-anchor="middle" fill="#111827" font-weight="bold">WROOM-32</text>
+<rect x="385.0" y="560.0" width="40.0" height="16.0" rx="2" fill="#d1d5db" stroke="none" stroke-width="1"/>
+<text x="405.0" y="540.0" font-size="11" text-anchor="middle" fill="#e5e7eb" font-weight="bold">DEVKIT V1</text>
+<text x="405.0" y="592.0" font-size="10" text-anchor="middle" fill="#666666" font-weight="normal">USB</text>
+<rect x="324.0" y="114.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="124.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">EN</text>
+<rect x="324.0" y="142.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="152.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">VP</text>
+<rect x="324.0" y="170.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="180.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">VN</text>
+<rect x="324.0" y="198.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<rect x="341.0" y="195.0" width="33.0" height="18.0" rx="4" fill="#86efac" stroke="none" stroke-width="1"/>
+<text x="344.0" y="208.0" font-size="12" text-anchor="start" fill="#111827" font-weight="bold">D34</text>
+<rect x="324.0" y="226.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="236.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D35</text>
+<rect x="324.0" y="254.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="264.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D32</text>
+<rect x="324.0" y="282.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="292.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D33</text>
+<rect x="324.0" y="310.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="320.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D25</text>
+<rect x="324.0" y="338.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="348.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D26</text>
+<rect x="324.0" y="366.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="376.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D27</text>
+<rect x="324.0" y="394.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="404.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D14</text>
+<rect x="324.0" y="422.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="432.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D12</text>
+<rect x="324.0" y="450.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="460.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">D13</text>
+<rect x="324.0" y="478.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<rect x="341.0" y="475.0" width="33.0" height="18.0" rx="4" fill="#d1d5db" stroke="none" stroke-width="1"/>
+<text x="344.0" y="488.0" font-size="12" text-anchor="start" fill="#111827" font-weight="bold">GND</text>
+<rect x="324.0" y="506.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="344.0" y="516.0" font-size="12" text-anchor="start" fill="#e5e7eb" font-weight="normal">VIN</text>
+<rect x="474.0" y="114.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="124.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D23</text>
+<rect x="474.0" y="142.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="152.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D22</text>
+<rect x="474.0" y="170.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="180.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">TX0</text>
+<rect x="474.0" y="198.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="208.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">RX0</text>
+<rect x="474.0" y="226.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="236.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D21</text>
+<rect x="474.0" y="254.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="264.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D19</text>
+<rect x="474.0" y="282.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="292.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D18</text>
+<rect x="474.0" y="310.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="320.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D5</text>
+<rect x="474.0" y="338.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="348.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">TX2</text>
+<rect x="474.0" y="366.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="376.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">RX2</text>
+<rect x="474.0" y="394.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="404.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D4</text>
+<rect x="474.0" y="422.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="432.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D2</text>
+<rect x="474.0" y="450.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<text x="466.0" y="460.0" font-size="12" text-anchor="end" fill="#e5e7eb" font-weight="normal">D15</text>
+<rect x="474.0" y="478.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<rect x="436.0" y="475.0" width="33.0" height="18.0" rx="4" fill="#d1d5db" stroke="none" stroke-width="1"/>
+<text x="466.0" y="488.0" font-size="12" text-anchor="end" fill="#111827" font-weight="bold">GND</text>
+<rect x="474.0" y="506.0" width="12.0" height="12.0" rx="2" fill="#d4a017" stroke="none" stroke-width="1"/>
+<rect x="436.0" y="503.0" width="33.0" height="18.0" rx="4" fill="#fca5a5" stroke="none" stroke-width="1"/>
+<text x="466.0" y="516.0" font-size="12" text-anchor="end" fill="#111827" font-weight="bold">3V3</text>
+<line x1="40.0" y1="60.0" x2="40.0" y2="610.0" stroke="#d62828" stroke-width="3" stroke-linecap="round"/>
+<line x1="64.0" y1="60.0" x2="64.0" y2="484.0" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<text x="40.0" y="50.0" font-size="11" text-anchor="middle" fill="#d62828" font-weight="bold">3V3</text>
+<text x="68.0" y="50.0" font-size="11" text-anchor="middle" fill="#191919" font-weight="bold">GND</text>
+<polyline points="40.0,610.0 510.0,610.0 510.0,512.0 486.0,512.0" fill="none" stroke="#d62828" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="64.0,484.0 324.0,484.0" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="484.0" r="4" fill="#191919" stroke="none" stroke-width="1"/>
+<polyline points="175.0,100.0 175.0,125.5 182.0,129.6 168.0,137.7 182.0,145.8 168.0,153.9 182.0,162.1 168.0,170.2 182.0,178.3 168.0,186.4 175.0,190.5 175.0,216.0" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="209.0" y1="158.0" x2="186.0" y2="158.0" stroke="#191919" stroke-width="2" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="161.0" y="154.0" font-size="12" text-anchor="end" fill="#191919" font-weight="bold">P1</text>
+<text x="161.0" y="170.0" font-size="11" text-anchor="end" fill="#666666" font-weight="normal">10 kΩ</text>
+<text x="181.0" y="112.0" font-size="9" text-anchor="start" fill="#666666" font-weight="normal">VCC</text>
+<text x="181.0" y="212.0" font-size="9" text-anchor="start" fill="#666666" font-weight="normal">GND</text>
+<text x="189.0" y="152.0" font-size="9" text-anchor="start" fill="#666666" font-weight="normal">SIG</text>
+<polyline points="175.0,100.0 40.0,100.0" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round"/>
+<polyline points="175.0,100.0 40.0,100.0" fill="none" stroke="#d62828" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="40.0,100.0 175.0,100.0" fill="none" stroke="#d62828" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40.0" cy="100.0" r="4" fill="#d62828" stroke="none" stroke-width="1"/>
+<polyline points="175.0,216.0 64.0,216.0" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="216.0" r="4" fill="#191919" stroke="none" stroke-width="1"/>
+<polyline points="209.0,158.0 292.0,158.0 292.0,204.0 324.0,204.0" fill="none" stroke="#008a17" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="90.0" y="262.0" width="150.0" height="120.0" rx="10" fill="#fde68a" stroke="#191919" stroke-width="1.5"/>
+<rect x="105.0" y="276.0" width="120.0" height="38.0" rx="4" fill="#e5e7eb" stroke="#191919" stroke-width="1"/>
+<text x="165.0" y="302.0" font-size="18" text-anchor="middle" fill="#191919" font-weight="bold">1,650 V</text>
+<text x="165.0" y="334.0" font-size="11" text-anchor="middle" fill="#191919" font-weight="normal">multimetro, V⎓</text>
+<circle cx="130.0" cy="360.0" r="7" fill="#111" stroke="none" stroke-width="1"/>
+<circle cx="200.0" cy="360.0" r="7" fill="#d62828" stroke="none" stroke-width="1"/>
+<text x="130.0" y="379.0" font-size="9" text-anchor="middle" fill="#191919" font-weight="normal">COM</text>
+<text x="200.0" y="379.0" font-size="9" text-anchor="middle" fill="#191919" font-weight="normal">V</text>
+<circle cx="239.0" cy="158.0" r="4" fill="#008a17" stroke="none" stroke-width="1"/>
+<path d="M200,353 C250,222 269,238.0 239,163.0" fill="none" stroke="#d62828" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M130,353 C130,412 104,422 67,422" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="64.0" cy="422.0" r="4" fill="#191919" stroke="none" stroke-width="1"/>
+<text x="400.0" y="626.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">Puntale rosso sul cursore, puntale nero su GND, selettore su V in continua.</text>
+</svg>
