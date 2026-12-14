@@ -55,6 +55,19 @@ L'ADC di Wokwi è ideale: niente rumore, niente zona morta. Verifica qui la logi
 4. Gira la manopola mentre il LED è acceso nel lampeggio lento: la nuova velocità ha effetto subito, senza aspettare la fine del secondo.
 5. Conta i lampi in 10 s con la manopola a un quarto (circa 2,9 Hz): dovresti contarne circa 29.
 
+Il grafico mostra un possibile andamento della prova. La manopola resta a zero per 3 s, poi passa di colpo al massimo e dopo mezzo secondo torna a metà:
+
+![Codice del potenziometro e stato del LED nel tempo: lampeggio lento a 0,5 Hz, poi 10 Hz, poi 5,25 Hz](img/andamento-lampeggio.svg)
+
+*Andamento del lampeggio: in alto il codice letto, in basso lo stato del LED su D18.*
+
+- **Da 0 a 3000 ms:** la manopola è a zero e il LED lampeggia a 0,50 Hz, cioè 1000 ms acceso e 1000 ms spento.
+- **A 3000 ms:** la manopola va al massimo. Il LED stava spento da 1000 ms, quindi, appena il programma legge il nuovo valore, il semiperiodo di 50 ms risulta già scaduto e il LED si riaccende subito. Con `delay(1000)` avrebbe dovuto finire l'attesa in corso.
+- **Da 3000 a 3500 ms:** 10 Hz, con lampi di 50 ms.
+- **Da 3500 ms:** la manopola è a metà; il lampeggio scende a 5,25 Hz, con semiperiodo di 95 ms.
+
+I tempi sono quelli calcolati simulando il programma sul computer. Sulla scheda reale, e anche in Wokwi, possono variare di qualche millisecondo.
+
 > **Attenzione:** le frequenze fra 3 e 30 lampi al secondo possono disturbare le persone con epilessia fotosensibile. Non puntare il LED negli occhi e avvisa chi è vicino.
 
 ## Come funziona
