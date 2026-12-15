@@ -244,6 +244,34 @@ if ticks_diff(now, last_toggle) >= half_period_ms:
    - C. Perché consuma meno energia.
    - D. Perché evita l'isteresi.
 
+7. **La barra di tre LED è al livello 1, con isteresi H = 40. La manopola porta il codice a 2070. Quanti LED sono accesi?**
+
+   - A. Due, verde e giallo.
+   - B. Uno, il verde.
+   - C. Nessuno.
+   - D. Tre.
+
+8. **La frequenza vale 5,00 Hz, cioè 500 cHz. Quanto vale `50000L / frequencyChz`?**
+
+   - A. 10 ms.
+   - B. 250 ms.
+   - C. 100 ms.
+   - D. 1000 ms.
+
+9. **Con la mappatura lineare nel semiperiodo, da 1000 a 50 ms, a quale frequenza lampeggia il LED a metà corsa (codice 2048)?**
+
+   - A. Circa 0,95 Hz.
+   - B. Circa 5,25 Hz.
+   - C. 5 Hz.
+   - D. 10 Hz.
+
+10. **Il semiperiodo scende a pochi millisecondi. Che cosa vedi?**
+
+    - A. Lampi rapidissimi ma ben distinti.
+    - B. Il LED spento.
+    - C. Il LED più luminoso di quando è acceso fisso.
+    - D. Il LED acceso fisso, con luminosità ridotta.
+
 ## Esercizi pratici
 
 1. **Barra al contrario.** Modifica l'esempio 05_01 perché i LED si accendano partendo dal rosso. Basta cambiare l'array dei pin?
@@ -259,6 +287,10 @@ if ticks_diff(now, last_toggle) >= half_period_ms:
 4. **B.** Il programma è fermo nell'attesa e reagisce alla manopola solo alla fine.
 5. **B.** `map()` estende la retta oltre gli estremi: 5000 · 100 / 4095 = 122.
 6. **B.** Raddoppiare la frequenza dà la sensazione di "due volte più veloce" in ogni punto della corsa.
+7. **B.** Per salire al livello 2 serve almeno 2048 + 40 = 2088: con 2070 il livello resta 1.
+8. **C.** 50 000 / 500 = 100 ms di semiperiodo: 100 ms acceso e 100 ms spento, cioè 5 lampi al secondo.
+9. **A.** Il semiperiodo vale 525 ms, quindi f = 1000 / (2 · 525) ≈ 0,95 Hz: la metà della corsa dà meno di un decimo della frequenza massima.
+10. **D.** È la persistenza della visione, il principio su cui si basa il PWM del capitolo 06.
 
 ## Riferimenti
 

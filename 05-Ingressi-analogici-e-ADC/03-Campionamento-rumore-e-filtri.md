@@ -244,6 +244,34 @@ In Arduino `constrain` è una **macro** che può valutare il primo argomento pi�
    - C. No: l'offset è un errore sistematico, uguale in tutti i campioni.
    - D. Solo con il filtro esponenziale.
 
+7. **La componente più veloce di un segnale varia a 10 Hz. Secondo il teorema del campionamento, quale frequenza di campionamento serve?**
+
+   - A. Esattamente 10 Hz.
+   - B. Almeno 5 Hz.
+   - C. Più di 20 Hz.
+   - D. Qualsiasi, se poi si filtra con una media.
+
+8. **Una media a blocchi usa 16 campioni presi ogni 10 ms. Ogni quanto produce un risultato?**
+
+   - A. Ogni 10 ms.
+   - B. Ogni 160 ms.
+   - C. Ogni 16 ms.
+   - D. Ogni 1,6 s.
+
+9. **Nel filtro esponenziale con soli interi, perché gli esempi conservano `y` moltiplicato per 8 nell'accumulatore `acc`?**
+
+   - A. Per memorizzare gli ultimi 8 campioni.
+   - B. Per evitare l'overflow della somma.
+   - C. Per rendere α più grande.
+   - D. Perché senza, le correzioni più piccole di 1 verrebbero troncate a zero e `y` si fermerebbe prima del valore vero.
+
+10. **Perché l'esempio 03_01 calcola `noisy = raw + testNoise()` prima di chiamare `constrain()`?**
+
+    - A. `constrain` è una macro che può valutare l'argomento più volte, chiamando `testNoise()` con risultati diversi.
+    - B. `constrain` non accetta espressioni come argomento.
+    - C. Così il programma è più veloce.
+    - D. In MicroPython `constrain` non esiste.
+
 ## Esercizi pratici
 
 1. **Cambia N.** Porta la media mobile a 16 campioni. Con il rumore di prova attivo, osserva nel plotter quanto si riduce l'oscillazione e quanto aumenta il ritardo dopo un gradino.
@@ -259,6 +287,10 @@ In Arduino `constrain` è una **macro** che può valutare il primo argomento pi�
 4. **B.** L'esponenziale conserva un solo valore, l'accumulatore.
 5. **A.** Senza rumore i tre valori coinciderebbero e il confronto non mostrerebbe nulla.
 6. **C.** La media riduce solo la parte casuale; per l'offset serve la taratura della guida 02.
+7. **C.** Serve una frequenza più che doppia della componente più veloce; in pratica conviene 5–10 volte, cioè 50–100 Hz.
+8. **B.** Un risultato ogni blocco completo: 16 × 10 ms = 160 ms.
+9. **D.** L'accumulatore conserva le frazioni che la divisione intera perderebbe.
+10. **A.** Calcolando prima il valore, `testNoise()` viene chiamata una sola volta.
 
 ## Riferimenti
 

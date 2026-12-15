@@ -236,6 +236,34 @@ Scegli una risposta per domanda.
    - C. No: GPIO 34 è solo un ingresso.
    - D. No: GPIO 34 è riservato al Wi-Fi.
 
+7. **Il potenziometro da 10 kΩ ha gli estremi a 3V3 e GND. Quanta corrente attraversa la pista?**
+
+   - A. 3,3 mA.
+   - B. 0,33 mA solo a metà corsa.
+   - C. Dipende dal codice letto dall'ADC.
+   - D. 0,33 mA, in qualunque posizione del cursore.
+
+8. **Nel `diagram.json` di Wokwi, che cosa indica l'attributo `value` del potenziometro?**
+
+   - A. La scala dell'ADC simulato, da 0 a 1023.
+   - B. La resistenza della pista in ohm.
+   - C. La posizione iniziale della manopola.
+   - D. Il pin a cui è collegato il cursore.
+
+9. **Il programma stampa sempre 4095, in qualunque posizione della manopola. Qual è la causa più probabile?**
+
+   - A. Il cursore è collegato a 3V3, oppure l'estremo GND è scollegato.
+   - B. Gli estremi del potenziometro sono scambiati.
+   - C. Il cursore è su un pin di ADC2 con il Wi-Fi attivo.
+   - D. Manca `>> 4` nel programma C++.
+
+10. **Nello schema interno dell'ADC SAR (figura 6), quale blocco produce la tensione di prova confrontata con quella del pin?**
+
+    - A. Il multiplexer.
+    - B. L'attenuatore.
+    - C. Il condensatore di campionamento.
+    - D. Il DAC interno.
+
 ## Esercizi pratici
 
 1. **Inverti la scala.** Modifica l'esempio 01_01 perché stampi `4095 - code`. Ruota la manopola e verifica che ora il valore cresca nel verso opposto. Spiega perché il risultato equivale a scambiare i fili degli estremi.
@@ -251,6 +279,10 @@ Scegli una risposta per domanda.
 4. **C.** È una divisione per 16 che riporta la scala; non aggiunge precisione e non converte in volt.
 5. **B.** 1,2 V è minore di 1,65 V: il bit più significativo vale 0 e la ricerca prosegue nella metà inferiore.
 6. **C.** I GPIO 34, 35, 36 e 39 sono solo ingressi, senza stadio di uscita.
+7. **D.** 3,3 V / 10 kΩ = 0,33 mA: la pista è sempre tutta fra 3V3 e GND, il cursore preleva solo una tensione.
+8. **C.** `value` va da 0 a 1023 e fissa solo dove parte la manopola; l'ADC restituisce comunque codici da 0 a 4095.
+9. **A.** Con estremi scambiati la manopola funziona al contrario, con ADC2 e Wi-Fi le letture falliscono; `>> 4` serve solo in MicroPython.
+10. **D.** Il DAC interno trasforma il codice proposto dalla logica SAR in una tensione; il comparatore la confronta con quella memorizzata dal condensatore.
 
 ## Riferimenti
 

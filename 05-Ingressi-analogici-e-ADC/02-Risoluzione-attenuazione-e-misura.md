@@ -244,6 +244,34 @@ Sulla scheda reale le ultime due colonne differiscono: di quanto dipende dal chi
    - C. Sì, ma solo con attenuazione 0 dB.
    - D. Sì, se si usa `analogReadMilliVolts()`.
 
+7. **Con 12 bit e un fondo scala di 3300 mV, quanto vale circa 1 LSB?**
+
+   - A. 0,8 mV.
+   - B. 3,3 mV.
+   - C. 1 mV.
+   - D. 12 mV.
+
+8. **Quanti millivolt ideali stampa `(long)code * 3300 / 4095` con il codice 2047?**
+
+   - A. 1650.
+   - B. 2047.
+   - C. 1649.
+   - D. 1648.
+
+9. **Che cosa fa `analogReadMilliVolts(34)`?**
+
+   - A. Converte in millivolt il codice letto dall'ultima `analogRead()`.
+   - B. Esegue una nuova conversione e la corregge con la calibrazione di fabbrica.
+   - C. Imposta l'attenuazione a 11 dB.
+   - D. Restituisce la tensione con la precisione di uno strumento certificato.
+
+10. **Hai tarato la lettura con due punti a circa 0,5 V e 2,0 V. Quanto ti puoi fidare della stima a 3,2 V?**
+
+    - A. Come all'interno dell'intervallo, perché la retta vale ovunque.
+    - B. Di più, perché lontano dai punti l'errore si riduce.
+    - C. Basta passare a 0 dB per renderla affidabile.
+    - D. Poco: è un'estrapolazione non verificata e a 3,2 V l'ADC è già in saturazione.
+
 ## Esercizi pratici
 
 1. **Arrotondamento.** Modifica l'esempio 02_01 perché la percentuale sia arrotondata invece che troncata. Verifica che il codice 2047 dia 50 invece di 49.
@@ -259,6 +287,10 @@ Sulla scheda reale le ultime due colonne differiscono: di quanto dipende dal chi
 4. **A.** 0 dB copre fino a circa 950 mV e usa tutti i codici per l'intervallo utile.
 5. **C.** 2420 è proprio il secondo punto di taratura, a cui corrispondono 2000 mV.
 6. **B.** La risoluzione è la dimensione del gradino; l'accuratezza dipende dagli errori del convertitore.
+7. **A.** 3300 mV / 4096 ≈ 0,8 mV.
+8. **C.** 2047 · 3300 / 4095 ≈ 1649,6, ma la divisione intera tronca: 1649.
+9. **B.** È una nuova conversione corretta con i parametri scritti negli eFuse; è più vicina alla tensione vera dei millivolt ideali, ma non è uno strumento certificato.
+10. **D.** La retta è verificata solo fra i due punti; sopra circa 3,1 V il codice resta comunque a 4095.
 
 ## Riferimenti
 

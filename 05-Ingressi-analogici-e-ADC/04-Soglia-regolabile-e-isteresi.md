@@ -195,6 +195,34 @@ In Wokwi puoi riprodurre lo sfarfallio: imposta `H = 1` e porta P1 vicino alla s
    - C. A sostituire l'isteresi.
    - D. A calibrare l'ADC.
 
+7. **Con H = 100 e P2 al massimo (4095), quanto valgono la soglia e il limite alto della formula compressa?**
+
+   - A. Soglia 4095, limite alto 4195.
+   - B. Soglia 3895, limite alto 3995.
+   - C. Soglia 3995, limite alto 4095.
+   - D. Soglia 4095, limite alto 4095.
+
+8. **Quale circuito elettronico applica lo stesso principio dell'isteresi?**
+
+   - A. Il partitore di tensione.
+   - B. Il trigger di Schmitt.
+   - C. La resistenza di pull-up.
+   - D. Il DAC interno dell'ADC.
+
+9. **Il tempo di conferma è di 500 ms. Il segnale supera il limite per 100 ms e poi torna sotto. Che cosa succede?**
+
+   - A. L'allarme scatta subito.
+   - B. L'allarme scatta dopo 500 ms.
+   - C. L'allarme scatta dopo 400 ms.
+   - D. L'allarme non scatta: la condizione si interrompe e il conteggio ricomincia da capo.
+
+10. **Segnale e soglia sono in codici ADC, ma H = 100 è stato pensato in millivolt. Qual è il problema?**
+
+    - A. Le unità non sono coerenti: 100 mV corrispondono a circa 124 codici, quindi la banda non è quella voluta.
+    - B. Nessuno: codici e millivolt sono equivalenti.
+    - C. H deve essere sempre negativo.
+    - D. L'isteresi funziona solo con i millivolt.
+
 ## Esercizi pratici
 
 1. **Senza isteresi.** Imposta `H = 1` e, sulla scheda reale, porta il segnale vicino alla soglia. Descrivi il comportamento del LED. Poi trova il valore minimo di H che elimina il tremolio.
@@ -210,6 +238,10 @@ In Wokwi puoi riprodurre lo sfarfallio: imposta `H = 1` e porta P1 vicino alla s
 4. **B.** La soglia resta fra H e 4095 − H, quindi `soglia ± H` non esce mai dalla scala.
 5. **C.** L'escursione è 60; con H = 50 la banda è di 100 codici, più ampia del rumore. 5 e 20 sono troppo piccoli, 1000 rende il sistema insensibile.
 6. **B.** Il tempo di conferma filtra i picchi brevi; l'isteresi resta necessaria per il rumore attorno alla soglia.
+7. **C.** 100 + 4095 · 3895 / 4095 = 3995; il limite alto, 3995 + 100 = 4095, resta raggiungibile.
+8. **B.** Il trigger di Schmitt è un comparatore con due soglie, usato per ripulire fronti lenti o disturbati.
+9. **D.** La condizione deve durare senza interruzioni per 500 ms; quando si interrompe, `above` torna `false`.
+10. **A.** 100 mV · 4095 / 3300 ≈ 124 codici: segnale, soglia e H vanno espressi nella stessa unità.
 
 ## Riferimenti
 
