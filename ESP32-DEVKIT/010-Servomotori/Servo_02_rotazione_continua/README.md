@@ -2,6 +2,12 @@
 
 Servo continuo: 1400, 1500, 1600, 1500 µs.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di Servo_02_rotazione_continua](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Segnale servo 18 (anche 19 nella 06), alimentazione esterna adatta alla corrente di spunto/stallo, GND comune. Non alimentare i motori dal GPIO o dal 3V3. Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

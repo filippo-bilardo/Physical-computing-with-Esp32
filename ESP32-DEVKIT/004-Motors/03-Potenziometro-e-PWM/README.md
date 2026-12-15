@@ -2,6 +2,12 @@
 
 Potenziometro 10 kΩ fra 3V3/GND, cursore 34; pulsante 23 verso GND per abilitare. Regola il comando PWM del motore A. Duty e velocità fisica non sono equivalenti.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di 03-Potenziometro-e-PWM](img/collegamenti.svg)
+
+Il modulo L298N è disegnato come nel circuito reale; nel `diagram.json` i suoi sei ingressi sono sostituiti da un analizzatore logico. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Usa un driver L298N e alimentazione motori esterna, con massa comune; non collegare i motori ai GPIO. Prima di alimentare segui la [tabella completa dei collegamenti e dei jumper](../README.md#piedinatura-del-progetto).

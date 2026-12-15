@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 210" width="780" height="210" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Fasi del semaforo LED_05">
+<title>Fasi del semaforo LED_05</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="780" height="210" fill="#ffffff"/>
+<text x="100.0" y="52.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Rosso</text>
+<rect x="110.0" y="30.0" width="650.0" height="34.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="110.0" y="33.0" width="243.8" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="231.9" y="51.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">3 s</text>
+<rect x="353.8" y="33.0" width="81.2" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="394.4" y="51.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">1 s</text>
+<text x="100.0" y="100.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Giallo</text>
+<rect x="110.0" y="78.0" width="650.0" height="34.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="353.8" y="81.0" width="81.2" height="28.0" rx="3" fill="#f2c12e" stroke="none" stroke-width="0"/>
+<text x="394.4" y="99.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="bold">1 s</text>
+<rect x="678.8" y="81.0" width="81.2" height="28.0" rx="3" fill="#f2c12e" stroke="none" stroke-width="0"/>
+<text x="719.4" y="99.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="bold">1 s</text>
+<text x="100.0" y="148.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Verde</text>
+<rect x="110.0" y="126.0" width="650.0" height="34.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="435.0" y="129.0" width="243.8" height="28.0" rx="3" fill="#2fb344" stroke="none" stroke-width="0"/>
+<text x="556.9" y="147.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">3 s</text>
+<line x1="110.0" y1="168.0" x2="760.0" y2="168.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="110.0" y1="168.0" x2="110.0" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="110.0" y="188.0" font-size="12" fill="#666666" text-anchor="middle">0 s</text>
+<line x1="191.2" y1="168.0" x2="191.2" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="191.2" y="188.0" font-size="12" fill="#666666" text-anchor="middle">1 s</text>
+<line x1="272.5" y1="168.0" x2="272.5" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="272.5" y="188.0" font-size="12" fill="#666666" text-anchor="middle">2 s</text>
+<line x1="353.8" y1="168.0" x2="353.8" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="353.8" y="188.0" font-size="12" fill="#666666" text-anchor="middle">3 s</text>
+<line x1="435.0" y1="168.0" x2="435.0" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="435.0" y="188.0" font-size="12" fill="#666666" text-anchor="middle">4 s</text>
+<line x1="516.2" y1="168.0" x2="516.2" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="516.2" y="188.0" font-size="12" fill="#666666" text-anchor="middle">5 s</text>
+<line x1="597.5" y1="168.0" x2="597.5" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="597.5" y="188.0" font-size="12" fill="#666666" text-anchor="middle">6 s</text>
+<line x1="678.8" y1="168.0" x2="678.8" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="678.8" y="188.0" font-size="12" fill="#666666" text-anchor="middle">7 s</text>
+<line x1="760.0" y1="168.0" x2="760.0" y2="173.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="760.0" y="188.0" font-size="12" fill="#666666" text-anchor="middle">8 s</text>
+</svg>

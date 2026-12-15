@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Partitore di tensione sul segnale ECHO">
+<title>Partitore di tensione sul segnale ECHO</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="700" height="290" fill="#ffffff"/>
+<rect x="30.0" y="40.0" width="130.0" height="60.0" rx="8" fill="#1f2937" stroke="#191919" stroke-width="1.5"/>
+<text x="95.0" y="75.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">HC-SR04</text>
+<text x="175.0" y="66.0" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">ECHO 5 V</text>
+<line x1="160.0" y1="70.0" x2="260.0" y2="70.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="260.0" y1="70.0" x2="260.0" y2="85.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="260.0,85.0 260.0,100.0 251.0,103.8 269.0,111.2 251.0,118.8 269.0,126.2 251.0,133.8 269.0,141.2 260.0,145.0 260.0,160.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="276.0" y="126.5" font-size="12" fill="#666666" text-anchor="start">10 kΩ</text>
+<line x1="260.0" y1="160.0" x2="260.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="260.0" cy="175.0" r="4.5" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="260.0" y1="175.0" x2="420.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<rect x="420.0" y="145.0" width="140.0" height="60.0" rx="8" fill="#1f2937" stroke="#191919" stroke-width="1.5"/>
+<text x="490.0" y="172.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">ESP32</text>
+<text x="490.0" y="190.0" font-size="12" fill="#ffffff" text-anchor="middle">GPIO 26</text>
+<text x="340.0" y="167.0" font-size="13" fill="#00b894" text-anchor="middle" font-weight="bold">≈ 3 V</text>
+<line x1="260.0" y1="175.0" x2="260.0" y2="190.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="260.0,190.0 260.0,203.0 251.0,206.2 269.0,212.8 251.0,219.2 269.0,225.8 251.0,232.2 269.0,238.8 260.0,242.0 260.0,255.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="276.0" y="226.5" font-size="12" fill="#666666" text-anchor="start">15 kΩ</text>
+<line x1="260.0" y1="255.0" x2="260.0" y2="265.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="248.0" y1="265.0" x2="272.0" y2="265.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="252.0" y1="270.0" x2="268.0" y2="270.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="256.0" y1="275.0" x2="264.0" y2="275.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="420.0" y="250.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">V = 5 × 15 / (10 + 15) = 3 V</text>
+</svg>

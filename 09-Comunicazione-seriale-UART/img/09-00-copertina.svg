@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Copertina del capitolo 09: Comunicazione seriale UART">
+<title>Capitolo 09 · Comunicazione seriale UART</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1726"/><stop offset="1" stop-color="#16263d"/></linearGradient>
+<marker id="arr00b894" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker>
+<marker id="arrf47230" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker>
+<marker id="arr257de0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker>
+<marker id="arrb8c4d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8c4d6"/></marker>
+<marker id="arrf2c12e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f2c12e"/></marker>
+<marker id="arre5484d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect x="0" y="0" width="16" height="1080" fill="#00b894"/>
+<text letter-spacing="6" x="120.0" y="170.0" font-size="40" fill="#00b894" text-anchor="start" font-weight="bold">CAPITOLO 09</text>
+<text x="120.0" y="300.0" font-size="99" fill="#ffffff" text-anchor="start" font-weight="bold">Comunicazione seriale UART</text>
+<text x="120.0" y="385.0" font-size="42" fill="#b8c4d6" text-anchor="start">Byte, righe e un protocollo per comandare un LED</text>
+<rect x="125.0" y="650.0" width="150.0" height="200.0" rx="12" fill="#0a1320" stroke="#00b894" stroke-width="3"/>
+<text x="200.0" y="635.0" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">ESP32</text>
+<rect x="445.0" y="650.0" width="150.0" height="200.0" rx="12" fill="#0a1320" stroke="#b8c4d6" stroke-width="3"/>
+<text x="520.0" y="635.0" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">Dispositivo</text>
+<text x="200.0" y="708.0" font-size="22" fill="#b8c4d6" text-anchor="middle">TX</text>
+<text x="520.0" y="758.0" font-size="22" fill="#b8c4d6" text-anchor="middle">RX</text>
+<text x="200.0" y="758.0" font-size="22" fill="#b8c4d6" text-anchor="middle">RX</text>
+<text x="520.0" y="708.0" font-size="22" fill="#b8c4d6" text-anchor="middle">TX</text>
+<line x1="275.0" y1="700.0" x2="445.0" y2="750.0" stroke="#f47230" stroke-width="5" stroke-linecap="round" />
+<line x1="275.0" y1="750.0" x2="445.0" y2="700.0" stroke="#257de0" stroke-width="5" stroke-linecap="round" />
+<text x="200.0" y="818.0" font-size="22" fill="#b8c4d6" text-anchor="middle">GND</text>
+<text x="520.0" y="818.0" font-size="22" fill="#b8c4d6" text-anchor="middle">GND</text>
+<line x1="275.0" y1="810.0" x2="445.0" y2="810.0" stroke="#b8c4d6" stroke-width="5" stroke-linecap="round" />
+<text x="360.0" y="900.0" font-size="22" fill="#b8c4d6" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">TX 17 · RX 16 (UART2)</text>
+<text x="360.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Collegamento TX ↔ RX</text>
+<polyline points="730.0,710.0 770.0,710.0 770.0,770.0 810.0,770.0 810.0,710.0 850.0,710.0 850.0,770.0 890.0,770.0 890.0,770.0 930.0,770.0 930.0,770.0 970.0,770.0 970.0,770.0 1010.0,770.0 1010.0,770.0 1050.0,770.0 1050.0,710.0 1090.0,710.0 1090.0,770.0 1130.0,770.0 1130.0,710.0 1170.0,710.0 1170.0,710.0 1210.0,710.0" fill="none" stroke="#00b894" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="790.0" y="815.0" font-size="20" fill="#f47230" text-anchor="middle">start</text>
+<text x="970.0" y="815.0" font-size="20" fill="#b8c4d6" text-anchor="middle">8 bit di dati</text>
+<text x="1150.0" y="815.0" font-size="20" fill="#f47230" text-anchor="middle">stop</text>
+<text x="830.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">1</text>
+<text x="870.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">0</text>
+<text x="910.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">0</text>
+<text x="950.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">0</text>
+<text x="990.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">0</text>
+<text x="1030.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">0</text>
+<text x="1070.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">1</text>
+<text x="1110.0" y="690.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">0</text>
+<text x="960.0" y="890.0" font-size="24" fill="#b8c4d6" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">'A' = 0x41 · 115200 baud</text>
+<text x="960.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Un byte sulla linea</text>
+<rect x="1360.0" y="629.1" width="400.0" height="261.8" rx="16" fill="#0a1320" stroke="#00b894" stroke-width="3"/>
+<text x="1386.0" y="677.1" font-size="28" fill="#00b894" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">&gt; LED 1</text>
+<text x="1386.0" y="714.1" font-size="28" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">OK LED 1</text>
+<text x="1386.0" y="751.0" font-size="28" fill="#00b894" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">&gt; ADC?</text>
+<text x="1386.0" y="788.0" font-size="28" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">ADC=2482</text>
+<text x="1386.0" y="825.0" font-size="28" fill="#00b894" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">&gt; LED 0</text>
+<text x="1386.0" y="861.9" font-size="28" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">OK LED 0</text>
+<text x="1560.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Protocollo testuale</text>
+<line x1="610.0" y1="760.0" x2="700.0" y2="760.0" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr00b894)"/>
+<line x1="1210.0" y1="760.0" x2="1300.0" y2="760.0" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr00b894)"/>
+<line x1="120.0" y1="1025.0" x2="1800.0" y2="1025.0" stroke="#3a4d6b" stroke-width="2" stroke-linecap="round" />
+<text x="120.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="start">Physical computing con ESP32</text>
+<text x="1800.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="end">Wokwi · C++ · MicroPython</text>
+</svg>

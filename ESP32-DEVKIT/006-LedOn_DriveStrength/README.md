@@ -51,9 +51,15 @@ I ≈ (3,3 − V_F) / (R_out + R_esterna)
 
 Per esempio, assumendo soltanto per il calcolo `R_out = 100 Ω` e `V_F = 2 V`, si ottengono circa 4,1 mA. Con `R_out = 30 Ω` si ottengono circa 5,2 mA. **I due valori di resistenza interna sono ipotesi illustrative, senza corrispondenza assegnata alle costanti DRIVE**. Mostrano perché rafforzare l’uscita può aumentare la corrente e perché una resistenza esterna molto maggiore di `R_out` riduce la differenza fra i livelli.
 
+![Modello equivalente dell’uscita GPIO con resistenza interna](img/modello-uscita.svg)
+
+![Corrente del LED in funzione della resistenza interna ipotizzata](img/corrente-e-r-out.svg)
+
 ### Capacità del collegamento e velocità dei fronti
 
 Un filo, un ingresso collegato e una sonda presentano capacità elettrica. Per passare da LOW a HIGH occorre caricarla; per tornare a LOW occorre scaricarla. Nel modello RC il tempo caratteristico è `τ = R × C`: aumentando capacità o impedenza del pilotaggio, la transizione diventa più lenta.
+
+![Fronte di salita con costanti di tempo diverse](img/fronte-rc.svg)
 
 Un pilotaggio più forte può accelerare il fronte, ma fili e piste introducono anche induttanza e riflessioni. Fronti molto rapidi possono produrre sovraelongazioni e disturbi. Il livello adatto si sceglie quindi rispetto al carico e alla velocità del segnale. Le fasi di due secondi del LED non permettono di vedere transizioni elettriche che avvengono su scale temporali molto più brevi.
 
@@ -80,6 +86,8 @@ GND     ← catodo LED
 
 Il GPIO 21 è il pin usato dallo sketch; non coincide necessariamente con la posizione fisica 21 del connettore. Usa logica a 3,3 V e modifica i collegamenti a scheda scollegata.
 
+![Schema dei collegamenti del LED sul GPIO 21](img/collegamenti.svg)
+
 ![Fotografia della dimostrazione con ESP32 e LED](DriveStrength.PNG)
 
 La fotografia illustra la prova. Per il montaggio segui il circuito riportato sopra, con la resistenza da 220 Ω in serie al LED.
@@ -95,6 +103,8 @@ Apri [006-LedOn_DriveStrength.ino](006-LedOn_DriveStrength.ino) in Arduino IDE, 
 Il nome della cartella coincide già con quello del file principale. Apri il monitor seriale a **115200 baud**.
 
 All’avvio il LED resta acceso per un secondo. Il loop prova **soltanto i livelli 0, 1 e 2**, nell’ordine: per ciascuno stampa il nome della costante e mantiene il LED acceso per 2 s, seguito da 200 ms spento. Il periodo nominale del giro è quindi 6,6 s, oltre al tempo del codice. Il livello 3 è descritto nella teoria ma non viene eseguito da questo sketch.
+
+![Sequenza dei livelli di pilotaggio nello sketch](img/sequenza-livelli.svg)
 
 Le stampe indicano il livello richiesto; il programma non misura corrente o tensione e non controlla l’esito della chiamata di configurazione. Le attese sono bloccanti. Un esempio separato con tutti e quattro i livelli è disponibile nel [confronto del drive strength](../../02-Uscite-digitali-e-LED/esempi/04_01-Confronto-drive-strength/README.md).
 

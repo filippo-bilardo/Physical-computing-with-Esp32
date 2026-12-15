@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Impulsi di comando del servo a 50 Hz">
+<title>Impulsi di comando del servo a 50 Hz</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="800" height="290" fill="#ffffff"/>
+<polyline points="270.0,80.0 281.7,80.0 281.7,50.0 293.3,50.0 293.3,80.0 515.0,80.0 515.0,50.0 526.7,50.0 526.7,80.0 748.3,80.0 748.3,50.0 760.0,50.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256.0" y="62.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">1,0 ms · duty 5 %</text>
+<text x="256.0" y="78.0" font-size="12" fill="#666666" text-anchor="end">comando 0</text>
+<polyline points="270.0,140.0 281.7,140.0 281.7,110.0 299.2,110.0 299.2,140.0 515.0,140.0 515.0,110.0 532.5,110.0 532.5,140.0 748.3,140.0 748.3,110.0 760.0,110.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256.0" y="122.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">1,5 ms · duty 7,5 %</text>
+<text x="256.0" y="138.0" font-size="12" fill="#666666" text-anchor="end">comando 90</text>
+<polyline points="270.0,200.0 281.7,200.0 281.7,170.0 305.0,170.0 305.0,200.0 515.0,200.0 515.0,170.0 538.3,170.0 538.3,200.0 748.3,200.0 748.3,170.0 760.0,170.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256.0" y="182.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">2,0 ms · duty 10 %</text>
+<text x="256.0" y="198.0" font-size="12" fill="#666666" text-anchor="end">comando 180</text>
+<line x1="281.7" y1="225.0" x2="515.0" y2="225.0" stroke="#666666" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="281.7" y1="218.0" x2="281.7" y2="232.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="515.0" y1="218.0" x2="515.0" y2="232.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="398.3" y="248.0" font-size="12" fill="#666666" text-anchor="middle">periodo 20 ms (50 Hz)</text>
+<text x="20.0" y="280.0" font-size="12" fill="#666666" text-anchor="start">Gli impulsi sono disegnati in scala: conta la durata HIGH, non la percentuale del periodo.</text>
+</svg>

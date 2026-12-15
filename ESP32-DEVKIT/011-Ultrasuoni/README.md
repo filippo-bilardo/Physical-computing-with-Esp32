@@ -19,6 +19,8 @@ distanza = c × t / 2
 
 Con `c ≈ 343 m/s`, un oggetto a 1 m produce un tempo di andata e ritorno di circa `2/343 s = 5,83 ms`. Convertendo i metri in centimetri e i secondi in microsecondi si ricava `d_cm ≈ t_us/58,3`; il divisore 58 degli sketch è un’approssimazione pratica.
 
+![Segnali TRIG, treno di ultrasuoni ed ECHO](img/trig-ed-echo.svg)
+
 ### Geometria del bersaglio e zona cieca
 
 Il sensore copre una regione angolare, non un raggio geometrico infinitamente sottile. Un oggetto laterale può contribuire all’eco e una superficie obliqua può riflettere l’energia lontano dal ricevitore. Tessuti, superfici porose e oggetti piccoli possono restituire meno energia rispetto a una superficie ampia e favorevolmente orientata.
@@ -43,6 +45,8 @@ Vanno distinti **risoluzione**, **ripetibilità** e **accuratezza**. La risoluzi
 
 `pulseIn()` attende l’impulso e ne restituisce la durata, oppure zero se non completa la lettura entro il timeout previsto. Un’attesa massima di 30 ms limita il blocco del programma; con 343 m/s quel tempo corrisponderebbe idealmente a circa 5,1 m di percorso di sola andata ricavato dal tempo totale. Non estende però la portata nominale del modulo a 5,1 m.
 
+![Durata di ECHO in funzione della distanza e timeout](img/durata-e-distanza.svg)
+
 Una misura mancante può dipendere da oggetto fuori portata, riflessione sfavorevole o problema nel collegamento. Il programma deve conservarne la **validità** insieme al valore. Usare zero come distanza farebbe scattare erroneamente l’allarme massimo; riutilizzare senza indicazione una vecchia misura nasconderebbe il problema. Gli esempi usano quindi `ERR ECO` o -1.
 
 ### Media mobile: stabilità e ritardo
@@ -50,6 +54,8 @@ Una misura mancante può dipendere da oggetto fuori portata, riflessione sfavore
 Per una finestra di `N` campioni validi la media è `media = somma/N`. All’avvio il denominatore deve essere il numero di campioni realmente disponibili; includere posizioni ancora vuote come zeri abbasserebbe artificialmente il risultato.
 
 La media riduce alcune oscillazioni, ma distribuisce nel tempo una variazione reale. Con cinque campioni ideali equidistanti di 100 ms, i dati della finestra coprono 400 ms e la loro età media è circa 200 ms. È un esempio di ritardo del filtro; il periodo effettivo degli sketch comprende anche misura e altre istruzioni.
+
+![Media mobile di cinque campioni dopo un cambio di distanza](img/media-mobile.svg)
 
 Un singolo eco anomalo influenza più risultati finché rimane nella finestra. Una mediana, un controllo dell’intervallo nominale o una soglia sulla variazione sono possibili estensioni, ognuna con effetti sui dati accettati. La 02, in caso di eco mancante, azzera la storia e riparte dai nuovi campioni validi.
 
@@ -71,6 +77,8 @@ ESP32 WROOM-32, HC-SR04 standard a 5 V, resistenze da **10 kΩ e 15 kΩ** per Ec
 | ECHO | Resistenza 10 kΩ → nodo → GPIO 26; dal nodo 15 kΩ verso GND |
 
 **Non collegare direttamente Echo a un GPIO ESP32**: sul modulo standard è un segnale a 5 V. Il partitore porta nominalmente 5 V a `5 × 15 / (10 + 15) = 3 V`. La resistenza da 10 kΩ è fra Echo e nodo; quella da 15 kΩ fra nodo e GND. Verifica valori e collegamento prima di alimentare. Il comando TRIG a 3,3 V è normalmente accettato dai moduli con ingresso TTL; verifica il tuo modello o usa un adattatore di livello appropriato.
+
+![Partitore 10 kΩ e 15 kΩ sul segnale ECHO](img/partitore-echo.svg)
 
 Nella 03: GPIO **18 → 220 Ω → anodo LED**, catodo GND; GPIO **27 → 1 kΩ → positivo piezo**, negativo GND. Usa un piezo passivo adatto, non un altoparlante a bassa impedenza.
 
@@ -102,6 +110,8 @@ La 02 calcola la media sui campioni effettivamente raccolti, fino a cinque: la p
 | eco assente | `ERR ECO`, LED e buzzer spenti |
 
 La 03 usa attese bloccanti per le segnalazioni: un oggetto che si avvicina viene rivalutato alla misura successiva, con ritardo dipendente dalla fascia precedente. Una nuova lettura valida interrompe prima il tono precedente per evitare che resti attivo passando alla zona più lontana.
+
+![Fasce di distanza e segnalazioni dell’allarme](img/fasce-allarme.svg)
 
 ### Scansione con servo
 

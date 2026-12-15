@@ -1,5 +1,7 @@
 # 06 · Output analogici e DAC
 
+![Copertina del capitolo 06: Output analogici e DAC](img/06-00-copertina.svg)
+
 Genera livelli analogici, trasforma la lettura di un potenziometro in un comando DAC e riproduci suoni con un buzzer piezo passivo. Confronta il tono prodotto dal PWM hardware con l’audio ottenuto scrivendo campioni sul DAC.
 
 ## Prerequisiti e obiettivi

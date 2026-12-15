@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="800" height="190" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Fasce di distanza dell’allarme di prossimità">
+<title>Fasce di distanza dell’allarme di prossimità</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="800" height="190" fill="#ffffff"/>
+<rect x="40.0" y="40.0" width="144.0" height="80.0" rx="4" fill="#e5484d" stroke="#ffffff" stroke-width="2"/>
+<text x="112.0" y="75.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">LED fisso</text>
+<text x="112.0" y="95.0" font-size="12" fill="#ffffff" text-anchor="middle">tono 1000 Hz</text>
+<rect x="184.0" y="40.0" width="144.0" height="80.0" rx="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="256.0" y="75.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">LED e beep</text>
+<text x="256.0" y="95.0" font-size="12" fill="#ffffff" text-anchor="middle">500 Hz</text>
+<rect x="328.0" y="40.0" width="252.0" height="80.0" rx="4" fill="#f2c12e" stroke="#ffffff" stroke-width="2"/>
+<text x="454.0" y="75.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">LED lampeggiante</text>
+<text x="454.0" y="95.0" font-size="12" fill="#191919" text-anchor="middle">500 ms + 500 ms</text>
+<rect x="580.0" y="40.0" width="180.0" height="80.0" rx="4" fill="#e5e7eb" stroke="#ffffff" stroke-width="2"/>
+<text x="670.0" y="75.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">spento</text>
+<text x="670.0" y="95.0" font-size="12" fill="#191919" text-anchor="middle">oltre 150 cm</text>
+<line x1="40.0" y1="120.0" x2="40.0" y2="128.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="40.0" y="145.0" font-size="12" fill="#666666" text-anchor="middle">0 cm</text>
+<line x1="184.0" y1="120.0" x2="184.0" y2="128.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="184.0" y="145.0" font-size="12" fill="#666666" text-anchor="middle">40 cm</text>
+<line x1="328.0" y1="120.0" x2="328.0" y2="128.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="328.0" y="145.0" font-size="12" fill="#666666" text-anchor="middle">80 cm</text>
+<line x1="580.0" y1="120.0" x2="580.0" y2="128.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="580.0" y="145.0" font-size="12" fill="#666666" text-anchor="middle">150 cm</text>
+<line x1="760.0" y1="120.0" x2="760.0" y2="128.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="760.0" y="145.0" font-size="12" fill="#666666" text-anchor="end">200 cm</text>
+<text x="40.0" y="178.0" font-size="12" fill="#666666" text-anchor="start">Eco assente: ERR ECO, LED e buzzer spenti.</text>
+</svg>

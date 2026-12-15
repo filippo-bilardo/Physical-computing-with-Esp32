@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Media mobile di cinque campioni dopo un cambio di distanza">
+<title>Media mobile di cinque campioni dopo un cambio di distanza</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="760" height="320" fill="#ffffff"/>
+<line x1="80.0" y1="240.0" x2="660.0" y2="240.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="211.4" x2="660.0" y2="211.4" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="182.9" x2="660.0" y2="182.9" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="154.3" x2="660.0" y2="154.3" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="125.7" x2="660.0" y2="125.7" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="97.1" x2="660.0" y2="97.1" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="68.6" x2="660.0" y2="68.6" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="40.0" x2="660.0" y2="40.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="240.0" x2="660.0" y2="240.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="80.0" y1="40.0" x2="80.0" y2="240.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="80.0" y1="240.0" x2="80.0" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="80.0" y="260.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="196.0" y1="240.0" x2="196.0" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="196.0" y="260.0" font-size="12" fill="#666666" text-anchor="middle">300</text>
+<line x1="312.0" y1="240.0" x2="312.0" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="312.0" y="260.0" font-size="12" fill="#666666" text-anchor="middle">600</text>
+<line x1="428.0" y1="240.0" x2="428.0" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="428.0" y="260.0" font-size="12" fill="#666666" text-anchor="middle">900</text>
+<line x1="544.0" y1="240.0" x2="544.0" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="544.0" y="260.0" font-size="12" fill="#666666" text-anchor="middle">1200</text>
+<line x1="660.0" y1="240.0" x2="660.0" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="660.0" y="260.0" font-size="12" fill="#666666" text-anchor="middle">1500</text>
+<text x="72.0" y="244.0" font-size="12" fill="#666666" text-anchor="end">40</text>
+<text x="72.0" y="215.4" font-size="12" fill="#666666" text-anchor="end">50</text>
+<text x="72.0" y="186.9" font-size="12" fill="#666666" text-anchor="end">60</text>
+<text x="72.0" y="158.3" font-size="12" fill="#666666" text-anchor="end">70</text>
+<text x="72.0" y="129.7" font-size="12" fill="#666666" text-anchor="end">80</text>
+<text x="72.0" y="101.1" font-size="12" fill="#666666" text-anchor="end">90</text>
+<text x="72.0" y="72.6" font-size="12" fill="#666666" text-anchor="end">100</text>
+<text x="72.0" y="44.0" font-size="12" fill="#666666" text-anchor="end">110</text>
+<text x="660.0" y="280.0" font-size="12" fill="#666666" text-anchor="end">tempo (ms, un campione ogni 100 ms)</text>
+<text x="80.0" y="28.0" font-size="12" fill="#666666" text-anchor="start">distanza (cm)</text>
+<polyline points="80.0,68.6 118.7,68.6 118.7,68.6 157.3,68.6 157.3,68.6 196.0,68.6 196.0,68.6 234.7,68.6 234.7,68.6 273.3,68.6 273.3,68.6 312.0,68.6 312.0,68.6 350.7,68.6 350.7,68.6 389.3,68.6 389.3,211.4 428.0,211.4 428.0,211.4 466.7,211.4 466.7,211.4 505.3,211.4 505.3,211.4 544.0,211.4 544.0,211.4 582.7,211.4 582.7,211.4 621.3,211.4 621.3,211.4 660.0,211.4 660.0,211.4 660.0,211.4" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80.0,68.6 118.7,68.6 157.3,68.6 196.0,68.6 234.7,68.6 273.3,68.6 312.0,68.6 350.7,68.6 389.3,97.1 428.0,125.7 466.7,154.3 505.3,182.9 544.0,211.4 582.7,211.4 621.3,211.4 660.0,211.4" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="80.0" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="118.7" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="157.3" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="196.0" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="234.7" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="273.3" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="312.0" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="350.7" cy="68.6" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="389.3" cy="97.1" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="428.0" cy="125.7" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="466.7" cy="154.3" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="505.3" cy="182.9" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="544.0" cy="211.4" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="582.7" cy="211.4" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="621.3" cy="211.4" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="660.0" cy="211.4" r="3.5" fill="#257de0" stroke="#ffffff" stroke-width="1.2"/>
+<text x="400.9" y="197.7" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">campione</text>
+<text x="478.3" y="97.1" font-size="12" fill="#257de0" text-anchor="start" font-weight="bold">media su 5: arriva a 50 dopo 400 ms</text>
+<text x="80.0" y="308.0" font-size="12" fill="#666666" text-anchor="start">Esempio ideale senza rumore: la media riduce le oscillazioni ma ritarda le variazioni reali.</text>
+</svg>

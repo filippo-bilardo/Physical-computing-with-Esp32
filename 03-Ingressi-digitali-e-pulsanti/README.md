@@ -1,5 +1,7 @@
 # 03 · Ingressi digitali e pulsanti
 
+![Copertina del capitolo 03: Ingressi digitali e pulsanti](img/03-00-copertina.svg)
+
 Leggi un comando umano e trasformalo in un evento affidabile: confronta pull-up e pull-down, riconosci i fronti e filtra i rimbalzi prima di cambiare lo stato del LED.
 
 ## Prerequisiti e obiettivi

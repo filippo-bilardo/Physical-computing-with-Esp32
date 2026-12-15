@@ -34,6 +34,8 @@ Il programma osserva quindi una successione già filtrata nel tempo. Se OUT rima
 
 Esempio di calcolo: l’ultimo movimento rilevabile avviene a 2 s, il modulo mantiene HIGH fino a 7 s e il programma spegne il LED 10 s dopo l’ultimo campione HIGH. La luce si spegnerà intorno a 17 s, con l’approssimazione della scansione. I dieci secondi software non partono necessariamente dall’ultimo gesto fisico.
 
+![Movimento, uscita del PIR e luce nel tempo](img/tre-tempi.svg)
+
 Anche la durata HIGH misurata dagli esempi descrive il segnale del modulo. È utile per analizzarne la temporizzazione, ma non costituisce la durata esatta di un movimento umano.
 
 ### Fronti, polling e contatori indipendenti
@@ -45,6 +47,8 @@ Ogni zona richiede una propria memoria del livello precedente e un proprio conta
 ### Dal sensore allo stato dell’applicazione
 
 La macchina a stati dell’allarme conserva un’informazione distinta dal PIR. Disarmato, armato e scattato descrivono la politica dell’applicazione; il sensore fornisce soltanto il livello di ingresso. Un allarme memorizzato può rimanere scattato anche dopo il ritorno LOW, finché arriva un comando di disarmo.
+
+![Stati disarmato, armato e scattato dell’allarme](img/stati-allarme.svg)
 
 Per valutare il sistema conviene provare attraversamento laterale, avvicinamento, immobilità e uscita dal campo, registrando tempi e livello. Cambia una sola regolazione per volta. In questo modo si distinguono effetti del modulo, decisioni del programma e condizioni del montaggio.
 

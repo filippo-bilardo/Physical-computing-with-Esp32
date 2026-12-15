@@ -2,6 +2,12 @@
 
 LED esterno sul GPIO 18 con resistenza da 220 Ω verso GND: un secondo acceso e un secondo spento.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di LED_01_lampeggio_semplice](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

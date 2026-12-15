@@ -37,6 +37,8 @@ duty = percentuale × 4095 / 100   (divisione intera)
 
 La percentuale è un **comando PWM**, non una misura di giri/minuto. Il motore può non partire con un duty basso, e velocità e coppia dipendono anche da carico, alimentazione e attriti. Un comando troppo basso può lasciare il motore fermo ma alimentato: non insistere se non gira. Non è presente un encoder né una regolazione ad anello chiuso.
 
+![PWM sul pin ENA e tensione media sul motore](img/pwm-e-media.svg)
+
 Il L298 introduce una caduta di tensione e dissipa calore. Dimensiona alimentazione, modulo e raffreddamento considerando anche la corrente di avviamento e di stallo; la corrente dichiarata per il circuito integrato non garantisce quella continua di qualunque schedina commerciale.
 
 ### Un modello elettrico e meccanico del motore
@@ -55,6 +57,8 @@ All’avvio il rotore è fermo e la forza controelettromotrice è inizialmente n
 ### Percorsi di corrente nel ponte H
 
 Il ponte H dispone gli interruttori intorno al motore: una diagonale applica una polarità, l’altra applica quella opposta. Gli ingressi logici scelgono il percorso; la corrente di potenza arriva dall’alimentazione del motore. Il riferimento GND comune permette al driver di interpretare correttamente i comandi dell’ESP32.
+
+![Percorsi della corrente nel ponte H per i due versi](img/ponte-h.svg)
 
 L’avvolgimento immagazzina energia magnetica, approssimata da `E = L × I² / 2`. Quando il comando cambia, la corrente richiede un percorso di ricircolo. Nel circuito con L298 la rete di diodi prevista dallo schema è parte del pilotaggio del carico induttivo: il modulo reale va controllato rispetto allo schema applicativo. La configurazione del ponte influenza corrente e frenatura durante le fasi di commutazione. [ST: funzionamento e applicazioni L298](https://www.st.com/resource/en/datasheet/l298.pdf).
 
@@ -178,6 +182,8 @@ percentuale = (raw − 100) × 100 / 3995    (divisione intera)
 
 Per troncamento il risultato rimane zero fino a raw=139 e diventa 1 a raw=140. A raw=2048 vale 48, a raw=4095 vale 100. Non ci sono soglie nascoste che trasformano il comando zero in un duty minimo.
 
+![Dal codice del potenziometro al comando percentuale](img/potenziometro-e-comando.svg)
+
 La seriale stampa `ADC=n CMD=p` quando cambia la percentuale e l’aggiornamento PWM viene limitato ai cambiamenti del comando. Il motore B rimane spento. Rilasciando il pulsante il programma comanda lo stop senza attendere la prossima acquisizione; una nuova pressione esegue subito una lettura. Per la prima prova porta la manopola a zero prima di abilitare.
 
 ### 04 · Movimenti di un robot a due ruote
@@ -196,6 +202,8 @@ Il motore A rappresenta la ruota sinistra, il B la destra. Con pulsante mantenut
 | 7 | 0 | 0 | 500 ms |
 
 I comandi descrivono avanzamento, curve e rotazione sul posto **soltanto dopo aver verificato la convenzione delle ruote**. Due percentuali uguali non garantiscono una traiettoria rettilinea e 800 ms non corrispondono a un angolo noto. Non ci sono encoder, sensori di posizione o sincronizzazione meccanica.
+
+![Comandi delle due ruote durante il ciclo dello sketch 04](img/fasi-robot.svg)
 
 Il ciclo nominale dura 6300 ms. Se il programma arriva tardi, avanza di una fase dal tempo osservato; non esegue raffiche per recuperare movimenti arretrati. Il rilascio interrompe la sequenza e la pressione successiva riparte dalla fase 0.
 

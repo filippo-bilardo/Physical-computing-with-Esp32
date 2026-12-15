@@ -2,6 +2,12 @@
 
 Una pallina si muove e rimbalza nel riquadro sullo SSD1306 128×64, SDA 21/SCL 22, VCC 3V3. La pianificazione con millis() resta soggetta al costo del trasferimento I²C.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di 03-Grafica-e-animazione](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 215" width="800" height="215" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Ritardo relativo e scadenze assolute">
+<title>Ritardo relativo e scadenze assolute</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="800" height="215" fill="#ffffff"/>
+<text x="180.0" y="52.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">delay(100)</text>
+<rect x="190.0" y="30.0" width="590.0" height="34.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="190.0" y="33.0" width="10.7" height="28.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<rect x="334.8" y="33.0" width="10.7" height="28.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<rect x="479.6" y="33.0" width="10.7" height="28.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<rect x="624.5" y="33.0" width="10.7" height="28.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<rect x="769.3" y="33.0" width="10.7" height="28.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<text x="180.0" y="100.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">vTaskDelayUntil()</text>
+<rect x="190.0" y="78.0" width="590.0" height="34.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="190.0" y="81.0" width="10.7" height="28.0" rx="3" fill="#00b894" stroke="none" stroke-width="0"/>
+<rect x="324.1" y="81.0" width="10.7" height="28.0" rx="3" fill="#00b894" stroke="none" stroke-width="0"/>
+<rect x="458.2" y="81.0" width="10.7" height="28.0" rx="3" fill="#00b894" stroke="none" stroke-width="0"/>
+<rect x="592.3" y="81.0" width="10.7" height="28.0" rx="3" fill="#00b894" stroke="none" stroke-width="0"/>
+<rect x="726.4" y="81.0" width="10.7" height="28.0" rx="3" fill="#00b894" stroke="none" stroke-width="0"/>
+<line x1="190.0" y1="120.0" x2="780.0" y2="120.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="190.0" y1="120.0" x2="190.0" y2="125.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="190.0" y="140.0" font-size="12" fill="#666666" text-anchor="middle">0 ms</text>
+<line x1="324.1" y1="120.0" x2="324.1" y2="125.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="324.1" y="140.0" font-size="12" fill="#666666" text-anchor="middle">100 ms</text>
+<line x1="458.2" y1="120.0" x2="458.2" y2="125.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="458.2" y="140.0" font-size="12" fill="#666666" text-anchor="middle">200 ms</text>
+<line x1="592.3" y1="120.0" x2="592.3" y2="125.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="592.3" y="140.0" font-size="12" fill="#666666" text-anchor="middle">300 ms</text>
+<line x1="726.4" y1="120.0" x2="726.4" y2="125.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="726.4" y="140.0" font-size="12" fill="#666666" text-anchor="middle">400 ms</text>
+<line x1="324.1" y1="25.0" x2="324.1" y2="120.0" stroke="#666666" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 4"/>
+<line x1="458.2" y1="25.0" x2="458.2" y2="120.0" stroke="#666666" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 4"/>
+<line x1="592.3" y1="25.0" x2="592.3" y2="120.0" stroke="#666666" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 4"/>
+<line x1="726.4" y1="25.0" x2="726.4" y2="120.0" stroke="#666666" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 4"/>
+<text x="635.2" y="22.0" font-size="12" fill="#f47230" text-anchor="middle">+8 ms a ogni giro</text>
+<text x="190.0" y="178.0" font-size="12" fill="#666666" text-anchor="start">Blocchi colorati: 8 ms di lavoro.</text>
+<text x="190.0" y="196.0" font-size="12" fill="#666666" text-anchor="start">Con delay(100) il periodo diventa 108 ms; con le scadenze assolute resta 100 ms.</text>
+</svg>

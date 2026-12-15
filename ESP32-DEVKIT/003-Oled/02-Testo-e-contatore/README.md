@@ -2,6 +2,12 @@
 
 Ridisegna testo e contatore sul display SSD1306 128×64 I²C 0x3C, SDA 21/SCL 22, VCC 3V3 e GND. display() trasferisce il framebuffer; clearDisplay() agisce sulla RAM.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di 02-Testo-e-contatore](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

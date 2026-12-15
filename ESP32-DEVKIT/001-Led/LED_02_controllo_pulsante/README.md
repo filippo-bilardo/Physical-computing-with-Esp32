@@ -2,6 +2,12 @@
 
 LED 18 con 220 Ω; pulsante fra GPIO 23 e GND, INPUT_PULLUP. Il LED segue la pressione, premuto = LOW; non è previsto debounce.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di LED_02_controllo_pulsante](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

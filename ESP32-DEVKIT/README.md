@@ -1,5 +1,7 @@
 # ESP32-DEVKIT
 
+![Copertina della raccolta ESP32-DEVKIT](img/copertina.svg)
+
 Esempi per schede **ESP32 classico WROOM-32**, incluse DevKitC e DOIT DEVKIT V1. Consulta il README di ciascuna attività per collegamenti e stato delle verifiche.
 
 https://docs.google.com/presentation/d/1tqeTstGgE_rZo4MiF2IhtV9oEZl3XWfE8zT-vRGpbdQ/edit?usp=sharing

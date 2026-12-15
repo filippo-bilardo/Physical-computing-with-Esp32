@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Copertina del capitolo 01: Introduzione a ESP32">
+<title>Capitolo 01 · Introduzione a ESP32</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1726"/><stop offset="1" stop-color="#16263d"/></linearGradient>
+<marker id="arr00b894" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker>
+<marker id="arrf47230" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker>
+<marker id="arr257de0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker>
+<marker id="arrb8c4d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8c4d6"/></marker>
+<marker id="arrf2c12e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f2c12e"/></marker>
+<marker id="arre5484d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect x="0" y="0" width="16" height="1080" fill="#00b894"/>
+<text letter-spacing="6" x="120.0" y="170.0" font-size="40" fill="#00b894" text-anchor="start" font-weight="bold">CAPITOLO 01</text>
+<text x="120.0" y="300.0" font-size="112" fill="#ffffff" text-anchor="start" font-weight="bold">Introduzione a ESP32</text>
+<text x="120.0" y="385.0" font-size="42" fill="#b8c4d6" text-anchor="start">Dal computer al circuito con la scheda ESP32 DEVKIT V1</text>
+<rect x="160.0" y="620.0" width="400.0" height="250.0" rx="14" fill="#1c2b42" stroke="#b8c4d6" stroke-width="4"/>
+<rect x="180.0" y="640.0" width="360.0" height="210.0" rx="6" fill="#0a1320" stroke="none" stroke-width="3"/>
+<rect x="200.0" y="655.0" width="120.0" height="12.0" rx="6" fill="#00b894" stroke="none" stroke-width="3"/>
+<rect x="230.0" y="679.0" width="200.0" height="12.0" rx="6" fill="#b8c4d6" stroke="none" stroke-width="3"/>
+<rect x="230.0" y="703.0" width="150.0" height="12.0" rx="6" fill="#b8c4d6" stroke="none" stroke-width="3"/>
+<rect x="200.0" y="727.0" width="30.0" height="12.0" rx="6" fill="#00b894" stroke="none" stroke-width="3"/>
+<rect x="200.0" y="751.0" width="110.0" height="12.0" rx="6" fill="#00b894" stroke="none" stroke-width="3"/>
+<rect x="230.0" y="775.0" width="230.0" height="12.0" rx="6" fill="#f47230" stroke="none" stroke-width="3"/>
+<rect x="230.0" y="799.0" width="170.0" height="12.0" rx="6" fill="#b8c4d6" stroke="none" stroke-width="3"/>
+<rect x="200.0" y="823.0" width="30.0" height="12.0" rx="6" fill="#00b894" stroke="none" stroke-width="3"/>
+<path d="M320,870 L300,920 L420,920 L400,870 Z" fill="#1c2b42" stroke="#b8c4d6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Ambienti di sviluppo</text>
+<rect x="740.0" y="650.0" width="440.0" height="220.0" rx="12" fill="#1c2b42" stroke="#b8c4d6" stroke-width="3"/>
+<circle cx="764.0" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="764.0" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="792.2" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="792.2" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="820.4" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="820.4" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="848.6" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="848.6" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="876.8" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="876.8" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="905.0" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="905.0" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="933.2" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="933.2" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="961.4" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="961.4" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="989.6" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="989.6" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1017.8" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1017.8" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1046.0" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1046.0" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1074.2" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1074.2" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1102.4" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1102.4" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1130.6" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1130.6" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1158.8" cy="668.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<circle cx="1158.8" cy="852.0" r="7.0" fill="#d4a72c" stroke="none" stroke-width="3"/>
+<rect x="780.0" y="695.0" width="230.0" height="130.0" rx="6" fill="#2a3a52" stroke="none" stroke-width="3"/>
+<rect x="850.0" y="709.0" width="150.0" height="102.0" rx="6" fill="#9ca3af" stroke="none" stroke-width="3"/>
+<text x="925.0" y="755.0" font-size="24" fill="#111827" text-anchor="middle" font-weight="bold">ESP32</text>
+<text x="925.0" y="783.0" font-size="17" fill="#111827" text-anchor="middle">WROOM-32</text>
+<polyline points="794.0,715.0 830.0,715.0 830.0,735.0 794.0,735.0 794.0,755.0 830.0,755.0 830.0,775.0 794.0,775.0 794.0,795.0" fill="none" stroke="#d4a72c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1150.0" y="734.0" width="44.0" height="52.0" rx="4" fill="#9ca3af" stroke="none" stroke-width="3"/>
+<rect x="1040.0" y="704.0" width="34.0" height="32.0" rx="4" fill="#111827" stroke="#b8c4d6" stroke-width="2"/>
+<circle cx="1057.0" cy="720.0" r="9.0" fill="#4b5563" stroke="none" stroke-width="3"/>
+<rect x="1040.0" y="784.0" width="34.0" height="32.0" rx="4" fill="#111827" stroke="#b8c4d6" stroke-width="2"/>
+<circle cx="1057.0" cy="800.0" r="9.0" fill="#4b5563" stroke="none" stroke-width="3"/>
+<circle cx="1110.0" cy="720.0" r="7.0" fill="#257de0" stroke="none" stroke-width="3"/>
+<circle cx="1110.0" cy="800.0" r="7.0" fill="#e5484d" stroke="none" stroke-width="3"/>
+<text x="960.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">ESP32 DEVKIT V1</text>
+<line x1="1506.0" y1="710.0" x2="1486.0" y2="710.0" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1521.8" y1="671.8" x2="1507.7" y2="657.7" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1560.0" y1="656.0" x2="1560.0" y2="636.0" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1598.2" y1="671.8" x2="1612.3" y2="657.7" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1614.0" y1="710.0" x2="1634.0" y2="710.0" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<circle cx="1560.0" cy="710.0" r="48.0" fill="#f2c12e" stroke="none" stroke-width="3"/>
+<circle cx="1560" cy="710" r="48" fill="#f2c12e" opacity="0.25"/>
+<circle cx="1560.0" cy="710.0" r="40.0" fill="#f2c12e" stroke="none" stroke-width="3"/>
+<circle cx="1546.0" cy="696.0" r="10.0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<line x1="1544.0" y1="750.0" x2="1544.0" y2="790.0" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round" />
+<line x1="1576.0" y1="750.0" x2="1576.0" y2="780.0" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round" />
+<polyline points="1360.0,890.0 1410.0,890.0 1410.0,840.0 1510.0,840.0 1510.0,890.0 1610.0,890.0 1610.0,840.0 1710.0,840.0 1710.0,890.0 1760.0,890.0" fill="none" stroke="#00b894" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1345.0" y="850.0" font-size="20" fill="#b8c4d6" text-anchor="end">HIGH</text>
+<text x="1345.0" y="897.0" font-size="20" fill="#b8c4d6" text-anchor="end">LOW</text>
+<text x="1560.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Primo lampeggio</text>
+<line x1="610.0" y1="760.0" x2="700.0" y2="760.0" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr00b894)"/>
+<line x1="1210.0" y1="760.0" x2="1300.0" y2="760.0" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr00b894)"/>
+<line x1="120.0" y1="1025.0" x2="1800.0" y2="1025.0" stroke="#3a4d6b" stroke-width="2" stroke-linecap="round" />
+<text x="120.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="start">Physical computing con ESP32</text>
+<text x="1800.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="end">Wokwi · C++ · MicroPython</text>
+</svg>

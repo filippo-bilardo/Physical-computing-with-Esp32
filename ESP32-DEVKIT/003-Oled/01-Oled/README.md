@@ -2,6 +2,12 @@
 
 Demo SSD1306 I²C 128×64 a 0x3C, SDA 21/SCL 22, alimentazione 3,3 V. Usa MyOled.h/.cpp locali. Con MYOLED_DEMO attiva setup() resta nell’animazione finale e non raggiunge loop().
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di 01-Oled](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

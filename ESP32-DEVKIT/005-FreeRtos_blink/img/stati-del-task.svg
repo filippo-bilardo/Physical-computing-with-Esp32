@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" width="780" height="290" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Stati di un task FreeRTOS">
+<title>Stati di un task FreeRTOS</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="780" height="290" fill="#ffffff"/>
+<rect x="290.0" y="33.0" width="200.0" height="44.0" rx="22" fill="#e8f1fc" stroke="#257de0" stroke-width="2"/>
+<text x="390.0" y="60.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="bold">In esecuzione</text>
+<rect x="70.0" y="203.0" width="160.0" height="44.0" rx="22" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="150.0" y="230.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="bold">Pronto</text>
+<rect x="550.0" y="203.0" width="160.0" height="44.0" rx="22" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="630.0" y="230.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="bold">Bloccato</text>
+<path d="M150,203 C150,120 230,70 290,62" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)"/>
+<text x="156.0" y="128.0" font-size="12" fill="#257de0" text-anchor="end">lo scheduler lo sceglie</text>
+<path d="M300,77 C260,110 230,160 210,203" fill="none" stroke="#666666" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a666666)"/>
+<text x="300.0" y="150.0" font-size="12" fill="#666666" text-anchor="start">prelazione</text>
+<path d="M490,62 C560,75 630,130 630,203" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<text x="645.0" y="112.0" font-size="12" fill="#f47230" text-anchor="start">delay(), attesa</text>
+<text x="645.0" y="128.0" font-size="12" fill="#f47230" text-anchor="start">di un evento</text>
+<path d="M550,232 L232,232" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" marker-end="url(#a00b894)"/>
+<text x="390.0" y="255.0" font-size="12" fill="#00b894" text-anchor="middle">scade il tempo o arriva l’evento</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Periodo e duty cycle: lampeggio in secondi e PWM in microsecondi">
+<title>Periodo e duty cycle: lampeggio in secondi e PWM in microsecondi</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="800" height="420" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">Lampeggio (scala in secondi)</text>
+<text x="216.0" y="72.0" font-size="12" fill="#191919" text-anchor="end">1 s acceso + 1 s spento</text>
+<polyline points="230.0,50.0 332.5,50.0 332.5,80.0 435.0,80.0 435.0,50.0 537.5,50.0 537.5,80.0 640.0,80.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650.0" y="72.0" font-size="12" fill="#666666" text-anchor="start">T = 2 s · D = 50%</text>
+<text x="216.0" y="132.0" font-size="12" fill="#191919" text-anchor="end">0,5 s acceso + 1,5 s spento</text>
+<polyline points="230.0,110.0 281.2,110.0 281.2,140.0 435.0,140.0 435.0,110.0 486.2,110.0 486.2,140.0 640.0,140.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650.0" y="132.0" font-size="12" fill="#666666" text-anchor="start">T = 2 s · D = 25%</text>
+<line x1="230.0" y1="150.0" x2="640.0" y2="150.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<line x1="230.0" y1="150.0" x2="230.0" y2="155.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="230.0" y="170.0" font-size="12" fill="#666666" text-anchor="middle">0 s</text>
+<line x1="332.5" y1="150.0" x2="332.5" y2="155.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="332.5" y="170.0" font-size="12" fill="#666666" text-anchor="middle">1 s</text>
+<line x1="435.0" y1="150.0" x2="435.0" y2="155.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="435.0" y="170.0" font-size="12" fill="#666666" text-anchor="middle">2 s</text>
+<line x1="537.5" y1="150.0" x2="537.5" y2="155.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="537.5" y="170.0" font-size="12" fill="#666666" text-anchor="middle">3 s</text>
+<line x1="640.0" y1="150.0" x2="640.0" y2="155.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="640.0" y="170.0" font-size="12" fill="#666666" text-anchor="middle">4 s</text>
+<text x="20.0" y="218.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">PWM a 5 kHz (scala in microsecondi)</text>
+<text x="216.0" y="256.0" font-size="12" fill="#191919" text-anchor="end">duty 25%</text>
+<polyline points="230.0,236.0 264.2,236.0 264.2,262.0 366.7,262.0 366.7,236.0 400.8,236.0 400.8,262.0 503.3,262.0 503.3,236.0 537.5,236.0 537.5,262.0 640.0,262.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650.0" y="256.0" font-size="12" fill="#666666" text-anchor="start">alto 50 µs su 200</text>
+<text x="216.0" y="300.0" font-size="12" fill="#191919" text-anchor="end">duty 50%</text>
+<polyline points="230.0,280.0 298.3,280.0 298.3,306.0 366.7,306.0 366.7,280.0 435.0,280.0 435.0,306.0 503.3,306.0 503.3,280.0 571.7,280.0 571.7,306.0 640.0,306.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650.0" y="300.0" font-size="12" fill="#666666" text-anchor="start">alto 100 µs su 200</text>
+<text x="216.0" y="344.0" font-size="12" fill="#191919" text-anchor="end">duty 75%</text>
+<polyline points="230.0,324.0 332.5,324.0 332.5,350.0 366.7,350.0 366.7,324.0 469.2,324.0 469.2,350.0 503.3,350.0 503.3,324.0 605.8,324.0 605.8,350.0 640.0,350.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650.0" y="344.0" font-size="12" fill="#666666" text-anchor="start">alto 150 µs su 200</text>
+<line x1="230.0" y1="360.0" x2="640.0" y2="360.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<line x1="230.0" y1="360.0" x2="230.0" y2="365.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="230.0" y="380.0" font-size="12" fill="#666666" text-anchor="middle">0 µs</text>
+<line x1="366.7" y1="360.0" x2="366.7" y2="365.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="366.7" y="380.0" font-size="12" fill="#666666" text-anchor="middle">200 µs</text>
+<line x1="503.3" y1="360.0" x2="503.3" y2="365.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="503.3" y="380.0" font-size="12" fill="#666666" text-anchor="middle">400 µs</text>
+<line x1="640.0" y1="360.0" x2="640.0" y2="365.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="640.0" y="380.0" font-size="12" fill="#666666" text-anchor="middle">600 µs</text>
+<text x="230.0" y="405.0" font-size="12" fill="#666666" text-anchor="start">analogWrite() con 8 bit: 0 = sempre basso, 255 = sempre alto</text>
+</svg>

@@ -2,6 +2,12 @@
 
 LED 18 con 220 Ω; PWM sinusoidale a 8 bit. Il primo duty è 127, seguono massimo e minimo; 360 passi da 5 ms.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di LED_04_effetto_respiro](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

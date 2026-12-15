@@ -2,6 +2,12 @@
 
 Tre note e modulazione della frequenza, una volta in setup.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di Buzzer_02_buzzer_passivo](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 GPIO buzzer 27. Per il piezo passivo usa 1 kΩ in serie; per il buzzer attivo della 01 usa un modulo o stadio di comando adeguato, secondo la guida. Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

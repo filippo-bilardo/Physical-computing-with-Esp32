@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Copertina del capitolo 05: Ingressi analogici e ADC">
+<title>Capitolo 05 · Ingressi analogici e ADC</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1726"/><stop offset="1" stop-color="#16263d"/></linearGradient><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect x="0" y="0" width="16" height="1080" fill="#00b894"/>
+<text x="120" y="170" font-size="40" font-weight="bold" fill="#00b894" letter-spacing="6">CAPITOLO 05</text>
+<text x="120" y="300" font-size="112" font-weight="bold" fill="#ffffff">Ingressi analogici e ADC</text>
+<text x="120" y="385" font-size="42" fill="#b8c4d6">Dalla manopola al numero con la scheda ESP32 DEVKIT V1</text>
+<circle cx="300" cy="760" r="160" fill="#111e31" stroke="#3a4d6b" stroke-width="3"/>
+<line x1="205.2" y1="854.8" x2="193.9" y2="866.1" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="172.6" y1="801.4" x2="157.3" y2="806.4" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="167.6" y1="739.0" x2="151.8" y2="736.5" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="191.6" y1="681.2" x2="178.6" y2="671.8" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="239.2" y1="640.6" x2="231.9" y2="626.3" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="300.0" y1="626.0" x2="300.0" y2="610.0" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="360.8" y1="640.6" x2="368.1" y2="626.3" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="408.4" y1="681.2" x2="421.4" y2="671.8" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="432.4" y1="739.0" x2="448.2" y2="736.5" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="427.4" y1="801.4" x2="442.7" y2="806.4" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<line x1="394.8" y1="854.8" x2="406.1" y2="866.1" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="300" cy="760" r="120" fill="#257de0"/>
+<circle cx="300" cy="760" r="98" fill="#1f6cc4"/>
+<line x1="300" y1="760" x2="339.0" y2="683.4" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+<circle cx="300" cy="760" r="10" fill="#ffffff"/>
+<text x="150" y="910" font-size="26" fill="#b8c4d6" text-anchor="middle">0 V</text>
+<text x="450" y="910" font-size="26" fill="#b8c4d6" text-anchor="middle">3,3 V</text>
+<text x="300" y="985" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">Potenziometro</text>
+<line x1="600" y1="900.0" x2="1160" y2="900.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="865.0" x2="1160" y2="865.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="830.0" x2="1160" y2="830.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="795.0" x2="1160" y2="795.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="760.0" x2="1160" y2="760.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="725.0" x2="1160" y2="725.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="690.0" x2="1160" y2="690.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="655.0" x2="1160" y2="655.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="620.0" x2="1160" y2="620.0" stroke="#3a4d6b" stroke-width="1.5" stroke-dasharray="4 8"/>
+<line x1="600" y1="900" x2="1160" y2="900" stroke="#b8c4d6" stroke-width="2"/>
+<line x1="600" y1="600" x2="600" y2="900" stroke="#b8c4d6" stroke-width="2"/>
+<path d="M600.0,795.0 H640.0 V760.0 H680.0 V725.0 H720.0 V690.0 H760.0 V690.0 H800.0 V690.0 H840.0 V690.0 H880.0 V655.0 H920.0 V690.0 H960.0 V760.0 H1000.0 V795.0 H1040.0 V830.0 H1080.0 V830.0 H1120.0 V830.0 H1160.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="600.0,810.6 602.8,806.5 605.6,802.3 608.4,798.1 611.2,793.9 614.0,789.8 616.8,785.6 619.6,781.5 622.4,777.4 625.2,773.4 628.0,769.4 630.8,765.5 633.6,761.7 636.4,758.0 639.2,754.4 642.0,750.9 644.8,747.6 647.6,744.3 650.4,741.2 653.2,738.2 656.0,735.3 658.8,732.6 661.6,730.0 664.4,727.6 667.2,725.3 670.0,723.2 672.8,721.2 675.6,719.4 678.4,717.7 681.2,716.2 684.0,714.8 686.8,713.6 689.6,712.5 692.4,711.5 695.2,710.6 698.0,709.9 700.8,709.2 703.6,708.7 706.4,708.3 709.2,707.9 712.0,707.7 714.8,707.5 717.6,707.3 720.4,707.3 723.2,707.3 726.0,707.3 728.8,707.3 731.6,707.4 734.4,707.4 737.2,707.5 740.0,707.6 742.8,707.6 745.6,707.7 748.4,707.7 751.2,707.6 754.0,707.6 756.8,707.4 759.6,707.3 762.4,707.0 765.2,706.7 768.0,706.3 770.8,705.9 773.6,705.4 776.4,704.8 779.2,704.1 782.0,703.3 784.8,702.5 787.6,701.6 790.4,700.6 793.2,699.5 796.0,698.4 798.8,697.2 801.6,695.9 804.4,694.6 807.2,693.2 810.0,691.8 812.8,690.3 815.6,688.9 818.4,687.3 821.2,685.8 824.0,684.3 826.8,682.7 829.6,681.2 832.4,679.7 835.2,678.2 838.0,676.8 840.8,675.4 843.6,674.0 846.4,672.8 849.2,671.6 852.0,670.5 854.8,669.5 857.6,668.6 860.4,667.8 863.2,667.2 866.0,666.7 868.8,666.3 871.6,666.1 874.4,666.0 877.2,666.1 880.0,666.4 882.8,666.8 885.6,667.5 888.4,668.3 891.2,669.3 894.0,670.4 896.8,671.8 899.6,673.4 902.4,675.1 905.2,677.1 908.0,679.2 910.8,681.6 913.6,684.1 916.4,686.8 919.2,689.6 922.0,692.7 924.8,695.9 927.6,699.3 930.4,702.8 933.2,706.4 936.0,710.2 938.8,714.1 941.6,718.2 944.4,722.3 947.2,726.5 950.0,730.8 952.8,735.2 955.6,739.7 958.4,744.2 961.2,748.7 964.0,753.2 966.8,757.8 969.6,762.3 972.4,766.9 975.2,771.4 978.0,775.8 980.8,780.2 983.6,784.6 986.4,788.9 989.2,793.0 992.0,797.1 994.8,801.1 997.6,805.0 1000.4,808.7 1003.2,812.3 1006.0,815.7 1008.8,819.0 1011.6,822.2 1014.4,825.1 1017.2,827.9 1020.0,830.6 1022.8,833.0 1025.6,835.3 1028.4,837.4 1031.2,839.3 1034.0,841.0 1036.8,842.5 1039.6,843.9 1042.4,845.0 1045.2,846.0 1048.0,846.8 1050.8,847.4 1053.6,847.9 1056.4,848.2 1059.2,848.3 1062.0,848.3 1064.8,848.1 1067.6,847.8 1070.4,847.4 1073.2,846.9 1076.0,846.2 1078.8,845.4 1081.6,844.6 1084.4,843.6 1087.2,842.6 1090.0,841.5 1092.8,840.4 1095.6,839.2 1098.4,838.0 1101.2,836.7 1104.0,835.5 1106.8,834.2 1109.6,832.9 1112.4,831.7 1115.2,830.4 1118.0,829.2 1120.8,828.0 1123.6,826.9 1126.4,825.8 1129.2,824.7 1132.0,823.7 1134.8,822.8 1137.6,822.0 1140.4,821.2 1143.2,820.5 1146.0,819.8 1148.8,819.3 1151.6,818.8 1154.4,818.4 1157.2,818.0 1160.0,817.8" fill="none" stroke="#f47230" stroke-width="5" stroke-linecap="round"/>
+<circle cx="600.0" cy="810.6" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="640.0" cy="753.4" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="680.0" cy="716.9" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="720.0" cy="707.3" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="760.0" cy="707.2" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="800.0" cy="696.6" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="840.0" cy="675.8" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="880.0" cy="666.4" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="920.0" cy="690.5" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="960.0" cy="746.7" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="1000.0" cy="808.2" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="1040.0" cy="844.0" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="1080.0" cy="845.1" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<circle cx="1120.0" cy="828.3" r="9" fill="#f47230" stroke="#16263d" stroke-width="3"/>
+<text x="880.0" y="985" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">Campionamento e quantizzazione</text>
+<rect x="1300" y="640" width="500" height="240" rx="18" fill="#0a1320" stroke="#00b894" stroke-width="3"/>
+<text x="1340" y="702" font-size="30" font-family="DejaVu Sans Mono, monospace" fill="#b8c4d6">analogRead(34)</text>
+<text x="1550.0" y="820" font-size="120" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#00b894" text-anchor="middle">2482</text>
+<text x="1550.0" y="928" font-size="26" fill="#b8c4d6" text-anchor="middle">codice a 12 bit: 0 … 4095</text>
+<text x="1550.0" y="985" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">Numero nel programma</text>
+<line x1="485" y1="760" x2="565" y2="760" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr)"/>
+<line x1="1185" y1="760" x2="1270" y2="760" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr)"/>
+<line x1="120" y1="1025" x2="1800" y2="1025" stroke="#3a4d6b" stroke-width="2"/>
+<text x="120" y="1060" font-size="24" fill="#b8c4d6">Physical computing con ESP32</text>
+<text x="1800" y="1060" font-size="24" fill="#b8c4d6" text-anchor="end">Wokwi · C++ · MicroPython</text>
+</svg>

@@ -1,5 +1,7 @@
 # 02 · Uscite digitali e LED
 
+![Copertina del capitolo 02: Uscite digitali e LED](img/02-00-copertina.svg)
+
 Passa dal singolo lampeggio a circuiti con più uscite. Studia corrente e resistenza e organizza una sequenza luminosa con dati, funzioni e cicli.
 
 ## Prerequisiti e obiettivi

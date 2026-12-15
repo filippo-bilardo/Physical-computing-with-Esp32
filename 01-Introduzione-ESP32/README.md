@@ -1,5 +1,7 @@
 # 01 · Introduzione a ESP32
 
+![Copertina del capitolo 01: Introduzione a ESP32](img/01-00-copertina.svg)
+
 Dal computer al circuito: riconosci i componenti della scheda, prepara gli ambienti e realizza il primo lampeggio nei due linguaggi.
 
 ## Prerequisiti e obiettivi

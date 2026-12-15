@@ -33,11 +33,15 @@ P_R = I_LED² × R = V_R² / R
 
 Con le ipotesi precedenti e 220 Ω, la corrente è circa 5,9 mA e la potenza sulla resistenza circa `1,3² / 220 = 7,7 mW`. Il calcolo della potenza serve a scegliere anche la taglia della resistenza; non basta conoscere il valore in ohm. Su un RGB i tre rami possono avere cadute e correnti diverse: ogni colore ha la propria resistenza e i duty vanno scelti separatamente.
 
+![Ramo GPIO, resistenza da 220 Ω e LED con tensioni e corrente stimate](img/led-circuito.svg)
+
 ### Periodo, frequenza e duty cycle
 
 Il **periodo** `T` è la durata di un ciclo, la **frequenza** è `f = 1/T`, il **duty cycle** è `D = t_ON/T`. Il Blink da un secondo acceso e un secondo spento ha periodo 2 s, frequenza 0,5 Hz e duty 50%. Se mantieni il periodo a 2 s ma accendi soltanto per 0,5 s, il duty diventa 25%.
 
 Il PWM impiega lo stesso principio con cicli molto più rapidi. A 5 kHz il periodo è 200 µs; al 25% l’uscita resta alta circa 50 µs per ciclo. La corrente istantanea durante l’impulso continua a dipendere dal ramo elettrico; la corrente media può essere approssimata con `I_media ≈ D × I_ON` quando il comportamento durante gli impulsi resta simile.
+
+![Periodo e duty cycle del lampeggio e del PWM a 5 kHz](img/periodo-e-duty.svg)
 
 La risoluzione a 8 bit offre 256 codici di comando. Un codice vicino a 128 corrisponde a circa metà scala, ma l’occhio non percepisce necessariamente metà luminosità. Una correzione della curva dei duty può rendere una dissolvenza più uniforme alla vista. Frequenza e risoluzione sono vincolate dalle risorse del generatore PWM; le API del core configurano la periferica [LEDC](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/ledc.html).
 
@@ -81,6 +85,10 @@ Monta e modifica il circuito a scheda scollegata. I numeri sono GPIO, non posizi
 | [LED_10 · Comandi seriali](LED_10_led_seriale/LED_10_led_seriale.ino) | Comandi a righe per acceso/spento, cinque lampeggi e valore PWM |
 
 Le fasi del semaforo sono una sequenza didattica, non un controllore stradale. Nel respiro la tabella calcolata parte dal seno di zero: il duty iniziale è 127; in 360 passi da 5 ms si attraversano massimo e minimo, con periodo nominale di 1,8 s più il tempo del codice.
+
+![Fasi del semaforo LED_05 nel tempo](img/semaforo-fasi.svg)
+
+![Valore PWM nel tempo per la rampa LED_03 e il respiro LED_04](img/rampa-e-respiro.svg)
 
 ## Arduino IDE
 

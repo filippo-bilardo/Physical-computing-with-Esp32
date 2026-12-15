@@ -1,5 +1,7 @@
 # 05 · Ingressi analogici e ADC
 
+![Copertina del capitolo 05: Ingressi analogici e ADC](img/05-00-copertina.svg)
+
 Trasforma la posizione di una manopola in un numero e usalo per prendere decisioni. Collega un potenziometro alla scheda ESP32 DEVKIT V1, scopri come lavora il convertitore analogico-digitale, riduci il rumore con i filtri, costruisci soglie con isteresi e regola con la manopola LED e lampeggi.
 
 ![Catena di acquisizione dalla manopola al programma](img/05-01-catena-di-acquisizione.svg)

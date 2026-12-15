@@ -28,6 +28,8 @@ Il modello geometrico `C ≈ ε × A / d` di due superfici piane aiuta a ragiona
 
 Il convertitore touch ripete cicli di carica e scarica: la capacità influenza la frequenza e quindi il conteggio nel tempo di osservazione. Nel modello classico usato qui, capacità maggiore significa normalmente meno cicli contati. La configurazione dei tempi di misura influenza lettura e sensibilità; eventuali modifiche richiedono una nuova calibrazione della soglia. [Espressif: misura e configurazione touch](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/touch.html).
 
+![Cicli di carica e scarica contati senza e con il dito](img/cicli-di-carica.svg)
+
 ### Baseline, rumore e deriva
 
 La **baseline** è il valore tipico senza tocco. Il **rumore** è la variazione rapida intorno a quel valore; la **deriva** è il suo cambiamento lento, per esempio con l’ambiente. Per scegliere una soglia acquisisci più campioni nello stesso montaggio, prima senza dito e poi con tocchi normali. Confronta intervalli e oscillazioni, oltre alle sole medie.
@@ -44,6 +46,8 @@ Questo esempio non converte il dato in pressione o capacità fisica. Richiede un
 ### Isteresi e conferma temporale
 
 Per evitare commutazioni vicino alla soglia si possono usare due soglie. Con valore che diminuisce al tocco, si entra nello stato toccato sotto `S_ON` e si torna rilasciati sopra `S_OFF`, scegliendo `S_ON < S_OFF`. Per esempio, con intervalli adatti al montaggio, si può riconoscere il tocco sotto 20 e il rilascio sopra 30; fra 20 e 30 si conserva lo stato precedente. Questi numeri sono un esempio di progetto, da calibrare.
+
+![Intervalli di lettura, soglia dello sketch e isteresi proposta](img/soglia-e-isteresi.svg)
 
 Un filtro temporale aggiunge una condizione diversa: richiede che il candidato rimanga valido per un intervallo o per più campioni consecutivi. Isteresi e filtro temporale affrontano problemi diversi e possono essere combinati. Ogni filtro introduce una latenza: renderlo molto lento stabilizza la lettura ma peggiora la risposta di un tasto musicale.
 
@@ -73,6 +77,8 @@ Al termine saprai identificare gli ingressi touch, calibrare una soglia e distin
 | Uscita LED | — | 2 |
 
 Collega una piazzola al GPIO 13 e l’altra al GPIO 12. Non collegare le piazzole fra loro, a 3V3 o a GND: sono elettrodi di misura, non contatti da cortocircuitare come un pulsante. Non aggiungere `INPUT_PULLUP` agli ingressi touch. Scollega l’alimentazione prima di modificare i collegamenti e non applicare segnali a 5 V ai GPIO.
+
+![Collegamenti delle due piazzole touch e del LED](img/collegamenti-touch.svg)
 
 **GPIO 12 influisce sull’avvio dell’ESP32 classico:** non aggiungere un pull-up o un circuito che lo forzi alto durante il reset. Se un dispositivo esterno collegato a questo pin impedisce l’avvio, scollegalo e verifica il cablaggio. [Espressif: pin di configurazione all’avvio](https://docs.espressif.com/projects/esptool/en/latest/esp32/advanced-topics/boot-mode-selection.html#other-pins).
 

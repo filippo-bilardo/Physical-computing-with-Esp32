@@ -1,5 +1,7 @@
 # 04 · Tempo e macchine a stati
 
+![Copertina del capitolo 04: Tempo e macchine a stati](img/04-00-copertina.svg)
+
 Fai avanzare un programma senza fermarne a lungo il ciclo principale. Confronta un'attesa bloccante con la misura del tempo trascorso, gestisci due LED indipendenti e costruisci un semaforo con richiesta pedonale.
 
 ## Prerequisiti e obiettivi

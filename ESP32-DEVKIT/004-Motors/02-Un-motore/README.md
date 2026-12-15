@@ -2,6 +2,12 @@
 
 Comanda soltanto il motore A al 50% mantenendo premuto il pulsante 23 verso GND. Rilasciando si disabilita il ponte.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di 02-Un-motore](img/collegamenti.svg)
+
+Il modulo L298N è disegnato come nel circuito reale; nel `diagram.json` i suoi sei ingressi sono sostituiti da un analizzatore logico. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Usa un driver L298N e alimentazione motori esterna, con massa comune; non collegare i motori ai GPIO. Prima di alimentare segui la [tabella completa dei collegamenti e dei jumper](../README.md#piedinatura-del-progetto).

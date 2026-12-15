@@ -2,6 +2,12 @@
 
 Stessa commutazione filtrata, incapsulata in una classe.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di Pulsanti_08_classe_pulsante](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Pulsante principale fra GPIO 23 e GND, pull-up interno; premuto = LOW. LED principale su 18 con 220 Ω, catodo a GND. Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

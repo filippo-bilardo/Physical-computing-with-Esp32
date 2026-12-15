@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="820" height="260" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Cicli di carica e scarica contati con e senza il dito">
+<title>Cicli di carica e scarica contati con e senza il dito</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="820" height="260" fill="#ffffff"/>
+<text x="60.0" y="40.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">Senza dito: capacità minore, più cicli, lettura alta</text>
+<polyline points="60.0,90.0 87.8,50.0 115.6,90.0 143.3,50.0 171.1,90.0 198.9,50.0 226.7,90.0 254.4,50.0 282.2,90.0 310.0,50.0 337.8,90.0 365.6,50.0 393.3,90.0 421.1,50.0 448.9,90.0 476.7,50.0 504.4,90.0 532.2,50.0 560.0,90.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590.0" y="75.0" font-size="14" fill="#257de0" text-anchor="start" font-weight="bold">9 cicli</text>
+<text x="60.0" y="135.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">Con il dito: capacità maggiore, meno cicli, lettura bassa</text>
+<polyline points="60.0,185.0 110.0,145.0 160.0,185.0 210.0,145.0 260.0,185.0 310.0,145.0 360.0,185.0 410.0,145.0 460.0,185.0 510.0,145.0 560.0,185.0" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590.0" y="170.0" font-size="14" fill="#f47230" text-anchor="start" font-weight="bold">5 cicli</text>
+<line x1="60.0" y1="225.0" x2="560.0" y2="225.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt" marker-end="url(#a666666)"/>
+<line x1="60.0" y1="225.0" x2="60.0" y2="215.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="560.0" y1="218.0" x2="560.0" y2="232.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="310.0" y="248.0" font-size="12" fill="#666666" text-anchor="middle">stesso tempo di osservazione</text>
+<text x="670.0" y="120.0" font-size="11" fill="#666666" text-anchor="start">Disegno qualitativo:</text>
+<text x="670.0" y="136.0" font-size="11" fill="#666666" text-anchor="start">il numero di cicli</text>
+<text x="670.0" y="152.0" font-size="11" fill="#666666" text-anchor="start">reale dipende dalla</text>
+<text x="670.0" y="168.0" font-size="11" fill="#666666" text-anchor="start">configurazione touch.</text>
+</svg>

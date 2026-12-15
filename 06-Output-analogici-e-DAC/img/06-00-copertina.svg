@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Copertina del capitolo 06: Output analogici e DAC">
+<title>Capitolo 06 · Output analogici e DAC</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1726"/><stop offset="1" stop-color="#16263d"/></linearGradient>
+<marker id="arr00b894" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker>
+<marker id="arrf47230" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker>
+<marker id="arr257de0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker>
+<marker id="arrb8c4d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8c4d6"/></marker>
+<marker id="arrf2c12e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f2c12e"/></marker>
+<marker id="arre5484d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect x="0" y="0" width="16" height="1080" fill="#00b894"/>
+<text letter-spacing="6" x="120.0" y="170.0" font-size="40" fill="#00b894" text-anchor="start" font-weight="bold">CAPITOLO 06</text>
+<text x="120.0" y="300.0" font-size="112" fill="#ffffff" text-anchor="start" font-weight="bold">Output analogici e DAC</text>
+<text x="120.0" y="385.0" font-size="42" fill="#b8c4d6" text-anchor="start">Livelli di tensione con PWM e DAC, suoni con il buzzer</text>
+<polyline points="180.0,690.0 190.0,690.0 190.0,645.0 222.5,645.0 222.5,690.0 320.0,690.0 320.0,645.0 352.5,645.0 352.5,690.0 450.0,690.0 450.0,645.0 482.5,645.0 482.5,690.0 580.0,690.0" fill="none" stroke="#257de0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160.0" y="678.0" font-size="22" fill="#b8c4d6" text-anchor="end">25%</text>
+<polyline points="180.0,775.0 190.0,775.0 190.0,730.0 255.0,730.0 255.0,775.0 320.0,775.0 320.0,730.0 385.0,730.0 385.0,775.0 450.0,775.0 450.0,730.0 515.0,730.0 515.0,775.0 580.0,775.0" fill="none" stroke="#00b894" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160.0" y="763.0" font-size="22" fill="#b8c4d6" text-anchor="end">50%</text>
+<polyline points="180.0,860.0 190.0,860.0 190.0,815.0 287.5,815.0 287.5,860.0 320.0,860.0 320.0,815.0 417.5,815.0 417.5,860.0 450.0,860.0 450.0,815.0 547.5,815.0 547.5,860.0 580.0,860.0" fill="none" stroke="#f47230" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160.0" y="848.0" font-size="22" fill="#b8c4d6" text-anchor="end">75%</text>
+<text x="360.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">PWM</text>
+<line x1="770.0" y1="860.0" x2="1160.0" y2="860.0" stroke="#b8c4d6" stroke-width="3" stroke-linecap="round" />
+<line x1="770.0" y1="860.0" x2="770.0" y2="640.0" stroke="#b8c4d6" stroke-width="3" stroke-linecap="round" />
+<path d="M770,860 V839.0 H809.0 V818.0 H848.0 V797.0 H887.0 V776.0 H926.0 V755.0 H965.0 V734.0 H1004.0 V713.0 H1043.0 V692.0 H1082.0 V671.0 H1121.0 V650.0 H1160.0" fill="none" stroke="#00b894" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="756.0" y="866.0" font-size="22" fill="#b8c4d6" text-anchor="end">0 V</text>
+<text x="756.0" y="656.0" font-size="22" fill="#b8c4d6" text-anchor="end">3,3 V</text>
+<text x="960.0" y="910.0" font-size="22" fill="#b8c4d6" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">dacWrite(25, 0 … 255)</text>
+<text x="960.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">DAC a 8 bit</text>
+<circle cx="1470.0" cy="740.0" r="85.0" fill="#111827" stroke="#b8c4d6" stroke-width="4"/>
+<circle cx="1470.0" cy="740.0" r="14.0" fill="#374151" stroke="none" stroke-width="3"/>
+<line x1="1445.0" y1="825.0" x2="1445.0" y2="875.0" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round" />
+<line x1="1495.0" y1="825.0" x2="1495.0" y2="860.0" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round" />
+<path d="M1560.0,700.0 A80,80 0 0 1 1560.0,780.0" fill="none" stroke="#f47230" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1577.5,665.0 A115,115 0 0 1 1577.5,815.0" fill="none" stroke="#f47230" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1595.0,630.0 A150,150 0 0 1 1595.0,850.0" fill="none" stroke="#f47230" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1710.0" y="670.0" font-size="56" fill="#00b894" text-anchor="middle">♪</text>
+<text x="1745.0" y="800.0" font-size="50" fill="#00b894" text-anchor="middle">♫</text>
+<text x="1560.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Buzzer passivo</text>
+<line x1="120.0" y1="1025.0" x2="1800.0" y2="1025.0" stroke="#3a4d6b" stroke-width="2" stroke-linecap="round" />
+<text x="120.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="start">Physical computing con ESP32</text>
+<text x="1800.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="end">Wokwi · C++ · MicroPython</text>
+</svg>

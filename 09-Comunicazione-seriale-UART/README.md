@@ -1,5 +1,7 @@
 # 09 · Comunicazione seriale UART
 
+![Copertina del capitolo 09: Comunicazione seriale UART](img/09-00-copertina.svg)
+
 Passa dalla trasmissione di byte a un protocollo testuale: collega UART2, verifica il ritorno dei dati e comanda un LED richiedendo misure ADC al dispositivo.
 
 ## Prerequisiti e obiettivi

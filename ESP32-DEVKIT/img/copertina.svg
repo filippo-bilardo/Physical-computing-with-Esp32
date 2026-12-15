@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Copertina della raccolta ESP32-DEVKIT">
+<title>ESP32-DEVKIT · Undici raccolte di esempi</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1726"/><stop offset="1" stop-color="#16263d"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect width="16" height="1080" fill="#00b894"/>
+<text x="120" y="160" font-size="40" font-weight="bold" fill="#00b894" letter-spacing="6">RACCOLTA DI ESEMPI</text>
+<text x="120" y="285" font-size="112" font-weight="bold" fill="#ffffff">ESP32-DEVKIT</text>
+<text x="120" y="365" font-size="40" fill="#b8c4d6">Undici raccolte per ESP32 WROOM-32 e DOIT ESP32 DEVKIT V1</text>
+<rect x="120" y="440" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="148" y="492" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">001</text>
+<text x="148" y="536" font-size="34" font-weight="bold" fill="#ffffff">LED</text>
+<text x="148" y="570" font-size="22" fill="#b8c4d6">Blink, PWM, comandi seriali</text>
+<rect x="550" y="440" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="578" y="492" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">002</text>
+<text x="578" y="536" font-size="34" font-weight="bold" fill="#ffffff">Touch</text>
+<text x="578" y="570" font-size="22" fill="#b8c4d6">Sensori capacitivi</text>
+<rect x="980" y="440" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="1008" y="492" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">003</text>
+<text x="1008" y="536" font-size="34" font-weight="bold" fill="#ffffff">OLED</text>
+<text x="1008" y="570" font-size="22" fill="#b8c4d6">Testo, grafica e misure</text>
+<rect x="1410" y="440" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="1438" y="492" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">004</text>
+<text x="1438" y="536" font-size="34" font-weight="bold" fill="#ffffff">Motori DC</text>
+<text x="1438" y="570" font-size="22" fill="#b8c4d6">Driver L298N</text>
+<rect x="120" y="616" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="148" y="668" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">005</text>
+<text x="148" y="712" font-size="34" font-weight="bold" fill="#ffffff">FreeRTOS</text>
+<text x="148" y="746" font-size="22" fill="#b8c4d6">Due task, due LED</text>
+<rect x="550" y="616" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="578" y="668" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">006</text>
+<text x="578" y="712" font-size="34" font-weight="bold" fill="#ffffff">Drive strength</text>
+<text x="578" y="746" font-size="22" fill="#b8c4d6">Pilotaggio dei GPIO</text>
+<rect x="980" y="616" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="1008" y="668" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">007</text>
+<text x="1008" y="712" font-size="34" font-weight="bold" fill="#ffffff">Pulsanti</text>
+<text x="1008" y="746" font-size="22" fill="#b8c4d6">Debounce e macchine a stati</text>
+<rect x="1410" y="616" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="1438" y="668" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">008</text>
+<text x="1438" y="712" font-size="34" font-weight="bold" fill="#ffffff">Buzzer</text>
+<text x="1438" y="746" font-size="22" fill="#b8c4d6">Toni, Morse, RTTTL</text>
+<rect x="120" y="792" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="148" y="844" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">009</text>
+<text x="148" y="888" font-size="34" font-weight="bold" fill="#ffffff">PIR</text>
+<text x="148" y="922" font-size="22" fill="#b8c4d6">Movimento e allarme</text>
+<rect x="550" y="792" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="578" y="844" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">010</text>
+<text x="578" y="888" font-size="34" font-weight="bold" fill="#ffffff">Servomotori</text>
+<text x="578" y="922" font-size="22" fill="#b8c4d6">Posizione e joystick</text>
+<rect x="980" y="792" width="400" height="150" rx="16" fill="#111e31" stroke="#3a4d6b" stroke-width="2"/>
+<text x="1008" y="844" font-size="28" font-weight="bold" fill="#00b894" font-family="DejaVu Sans Mono, monospace">011</text>
+<text x="1008" y="888" font-size="34" font-weight="bold" fill="#ffffff">Ultrasuoni</text>
+<text x="1008" y="922" font-size="22" fill="#b8c4d6">Distanza e radar</text>
+<line x1="120" y1="1025" x2="1800" y2="1025" stroke="#3a4d6b" stroke-width="2"/>
+<text x="120" y="1060" font-size="24" fill="#b8c4d6">Physical computing con ESP32</text>
+<text x="1800" y="1060" font-size="24" fill="#b8c4d6" text-anchor="end">Arduino IDE · Wokwi</text>
+</svg>

@@ -30,6 +30,8 @@ Un filtro per stabilità conserva tre informazioni: ultima lettura grezza, stato
 
 Attendere 50 ms dopo una lettura senza osservare ciò che accade nel frattempo non verifica lo stesso requisito. Un filtro RC può attenuare cambi rapidi in hardware, ma richiede un dimensionamento rispetto alle soglie e ai tempi del circuito; negli sketch di questa raccolta il filtro è software.
 
+![Lettura grezza e stato filtrato con stabilità di 50 ms](img/debounce-50-ms.svg)
+
 ### Campionamento e tempo di risposta
 
 Con il **polling** il programma controlla il pulsante a intervalli. Se legge soltanto ogni 100 ms, una pressione di 30 ms interamente compresa fra due letture può sfuggire. Il tempo massimo fra scansioni conta più della sola velocità teorica del processore: un lampeggio bloccante di un secondo impedisce qualsiasi lettura durante quell’intervallo.
@@ -46,6 +48,8 @@ Il debounce aggiunge una latenza intenzionale. Un intervallo maggiore tende a re
 | Stato dell’applicazione | Memoria dei comandi precedenti | LED acceso dopo il rilascio |
 
 Per un comando a commutazione serve una variabile che ricordi lo stato del LED: il pulsante può essere rilasciato sia quando il LED deve restare acceso sia quando deve restare spento. Una macchina a stati estende la stessa idea a più condizioni, come OFF, rosso, verde e blu.
+
+![Macchina a stati dei colori dello sketch 07](img/stati-dei-colori.svg)
 
 Il doppio click richiede una finestra di osservazione. Un primo rilascio potrebbe ancora diventare parte di una coppia: scegliere di attendere la finestra prima di emettere il singolo introduce un ritardo percepibile. La politica adottata deve definire anche tripli click, pressione mantenuta e tasto già premuto all’avvio; le regole effettive degli sketch sono descritte più avanti.
 
@@ -87,6 +91,8 @@ Le prove 01/02 leggono direttamente il contatto e non filtrano i rimbalzi. Nelle
 ### Click: finestra e attese
 
 La prova 04 attende più di **250 ms dall’ultimo rilascio filtrato** per classificare la sequenza: un rilascio è un singolo click, due sono un doppio, tre o più producono `Sequenza multipla ignorata`. La finestra riparte a ogni rilascio. Il singolo non viene quindi segnalato subito alla pressione.
+
+![Finestra di 250 ms per singolo e doppio click](img/singolo-e-doppio-click.svg)
 
 Il doppio click produce cinque cicli da 100 ms acceso e 100 ms spento, poi ripristina lo stato memorizzato. **Questa animazione è bloccante per un secondo:** durante il lampeggio non si leggono i pulsanti e tocchi brevi possono andare persi. La prova 05 mostra invece come gestire attività periodiche senza lunghe attese; la sua lettura analogica è un codice ADC 0–4095, non una temperatura inventata a partire dal potenziometro.
 

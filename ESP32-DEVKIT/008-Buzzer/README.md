@@ -14,6 +14,8 @@ Un piezo presenta anche un comportamento capacitivo: la corrente si concentra du
 
 La frequenza indica quante oscillazioni si ripetono in un secondo. Per un tono da 1000 Hz il periodo è `T = 1/f = 1 ms`; a duty 50% si hanno circa 0,5 ms alto e 0,5 ms basso. Aumentando la frequenza cresce normalmente l’altezza percepita della nota.
 
+![Onda quadra di un tono da 1000 Hz](img/onda-1000-hz.svg)
+
 L’onda quadra contiene, oltre alla fondamentale, componenti armoniche che contribuiscono al **timbro**. Il piezo e il suo involucro filtrano queste componenti. Perciò il suono prodotto non coincide con quello di uno strumento acustico anche quando la frequenza fondamentale è la stessa.
 
 A duty 0% e 100% l’uscita è costante: dopo il transitorio non c’è l’oscillazione richiesta per un tono continuo sul piezo passivo. Variando il duty cambia anche il contenuto armonico; il risultato non è una scala lineare del volume. Questo chiarisce il comportamento dell’esperimento PWM della raccolta.
@@ -30,6 +32,8 @@ n = 60 → Do4 ≈ 261,6 Hz
 ```
 
 È una corrispondenza matematica fra note e frequenze, indipendente dal protocollo usato per richiederle. Ricevere il testo `12` sulla seriale non costituisce la ricezione di un messaggio MIDI. L’arrotondamento a hertz interi introduce una piccola approssimazione, cui si aggiunge quella del generatore hardware.
+
+![Frequenza delle note in funzione del numero MIDI](img/frequenze-delle-note.svg)
 
 ### Ritmo, durata e articolazione
 
@@ -86,6 +90,8 @@ Per il buzzer **attivo** della 01 usa un modulo con ingresso di comando compatib
 | [Buzzer_10_play_rttt](<Buzzer_10_play_rttt/README.md>) | Lettore RTTTL in MicroPython |
 | [Buzzer_11_play_rtttl_nonblocking](<Buzzer_11_play_rtttl_nonblocking/README.md>) | RTTTL con update e LED indipendente |
 
+![Note e durate della melodia dell’esempio 03](img/melodia-esempio-03.svg)
+
 ### PWM e intensità sonora
 
 La 04 conserva il nome `controllo_volume_pwm`, ma **variare il duty non è un controllo calibrato del volume**. La frequenza resta 1 kHz, il duty varia 0–255 con risoluzione a 8 bit. Gli estremi sono livelli costanti: un piezo passivo non produce un tono continuo a duty 0 o 255. Risonanza e circuito influenzano il suono; non aspettarti una crescita monotona del volume.
@@ -93,6 +99,8 @@ La 04 conserva il nome `controllo_volume_pwm`, ma **variare il duty non è un co
 ### Morse e selettore di note
 
 Nella 06 invia lettere A–Z, cifre 0–9 e spazi con terminazione **LF** o CRLF. Il buffer accetta 64 byte prima di LF, quindi con CRLF restano 63 caratteri di testo. I caratteri non supportati e le righe troppo lunghe producono un errore. Un punto dura 200 ms, una linea 600 ms; separazione fra simboli 200 ms, fra lettere 600 ms e fra parole 1400 ms. La trasmissione è bloccante: attendi `FINE MORSE` prima di inviare altro testo.
+
+![Temporizzazione Morse della parola SOS](img/morse-sos.svg)
 
 Nella 08 invia un numero **1–24** con LF/CRLF: la nota dura 500 ms. Il nome `sintetizzatore_midi` descrive la corrispondenza delle note, **il programma riceve numeri testuali via seriale** e non implementa il protocollo MIDI.
 

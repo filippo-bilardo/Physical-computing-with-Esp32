@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Durata di ECHO in funzione della distanza">
+<title>Durata di ECHO in funzione della distanza</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="760" height="320" fill="#ffffff"/>
+<line x1="80.0" y1="240.0" x2="660.0" y2="240.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="208.8" x2="660.0" y2="208.8" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="177.5" x2="660.0" y2="177.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="146.2" x2="660.0" y2="146.2" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="115.0" x2="660.0" y2="115.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="83.8" x2="660.0" y2="83.8" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="52.5" x2="660.0" y2="52.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="80.0" y1="240.0" x2="660.0" y2="240.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="80.0" y1="40.0" x2="80.0" y2="240.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="80.0" y1="240.0" x2="80.0" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="80.0" y="260.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="191.5" y1="240.0" x2="191.5" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="191.5" y="260.0" font-size="12" fill="#666666" text-anchor="middle">100</text>
+<line x1="303.1" y1="240.0" x2="303.1" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="303.1" y="260.0" font-size="12" fill="#666666" text-anchor="middle">200</text>
+<line x1="414.6" y1="240.0" x2="414.6" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="414.6" y="260.0" font-size="12" fill="#666666" text-anchor="middle">300</text>
+<line x1="526.2" y1="240.0" x2="526.2" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="526.2" y="260.0" font-size="12" fill="#666666" text-anchor="middle">400</text>
+<line x1="637.7" y1="240.0" x2="637.7" y2="245.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="637.7" y="260.0" font-size="12" fill="#666666" text-anchor="middle">500</text>
+<text x="72.0" y="244.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<text x="72.0" y="212.8" font-size="12" fill="#666666" text-anchor="end">5</text>
+<text x="72.0" y="181.5" font-size="12" fill="#666666" text-anchor="end">10</text>
+<text x="72.0" y="150.2" font-size="12" fill="#666666" text-anchor="end">15</text>
+<text x="72.0" y="119.0" font-size="12" fill="#666666" text-anchor="end">20</text>
+<text x="72.0" y="87.8" font-size="12" fill="#666666" text-anchor="end">25</text>
+<text x="72.0" y="56.5" font-size="12" fill="#666666" text-anchor="end">30</text>
+<text x="660.0" y="280.0" font-size="12" fill="#666666" text-anchor="end">distanza (cm)</text>
+<text x="80.0" y="28.0" font-size="12" fill="#666666" text-anchor="start">durata di ECHO (ms)</text>
+<polyline points="80.0,240.0 660.0,50.5" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="80.0" y1="52.5" x2="660.0" y2="52.5" stroke="#f47230" stroke-width="1.8" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<text x="86.0" y="46.5" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">timeout di pulseIn(): 30 ms</text>
+<circle cx="191.5" cy="203.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="201.5" y="197.6" font-size="12" fill="#191919" text-anchor="start">100 cm → 5,83 ms</text>
+<circle cx="654.4" cy="52.5" r="4.5" fill="#f47230" stroke="#ffffff" stroke-width="1.5"/>
+<text x="640.4" y="80.5" font-size="12" fill="#191919" text-anchor="end">≈ 5,1 m</text>
+<text x="80.0" y="308.0" font-size="12" fill="#666666" text-anchor="start">c ≈ 343 m/s. Il timeout limita l’attesa, non estende la portata nominale del modulo.</text>
+</svg>

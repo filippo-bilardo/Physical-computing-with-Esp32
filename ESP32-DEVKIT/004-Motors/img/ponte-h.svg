@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Percorsi della corrente nel ponte H">
+<title>Percorsi della corrente nel ponte H</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="800" height="350" fill="#ffffff"/>
+<text x="190.0" y="28.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Rotazione positiva</text>
+<text x="190.0" y="46.0" font-size="12" fill="#666666" text-anchor="middle">IN1 alto, IN2 basso</text>
+<line x1="60.0" y1="85.0" x2="320.0" y2="85.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="60.0" y1="280.0" x2="320.0" y2="280.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<text x="190.0" y="79.0" font-size="11" fill="#f47230" text-anchor="middle">+V motori</text>
+<text x="190.0" y="298.0" font-size="11" fill="#666666" text-anchor="middle">GND</text>
+<line x1="60.0" y1="85.0" x2="60.0" y2="110.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="60.0" y1="157.5" x2="60.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="60.0" y1="110.0" x2="60.0" y2="157.5" stroke="#f47230" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="60.0" cy="110.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="60.0" cy="157.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="48.0" y="137.8" font-size="12" fill="#f47230" text-anchor="end" font-weight="bold">S1</text>
+<line x1="60.0" y1="182.5" x2="60.0" y2="207.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="60.0" y1="255.0" x2="60.0" y2="280.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="60.0" y1="207.5" x2="78.0" y2="250.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="60.0" cy="207.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="60.0" cy="255.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="48.0" y="235.2" font-size="12" fill="#666666" text-anchor="end">S2</text>
+<line x1="320.0" y1="85.0" x2="320.0" y2="110.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="320.0" y1="157.5" x2="320.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="320.0" y1="110.0" x2="338.0" y2="152.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="320.0" cy="110.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="320.0" cy="157.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="332.0" y="137.8" font-size="12" fill="#666666" text-anchor="start">S3</text>
+<line x1="320.0" y1="182.5" x2="320.0" y2="207.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="320.0" y1="255.0" x2="320.0" y2="280.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="320.0" y1="207.5" x2="320.0" y2="255.0" stroke="#f47230" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="320.0" cy="207.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="320.0" cy="255.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="332.0" y="235.2" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">S4</text>
+<line x1="60.0" y1="182.5" x2="160.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="220.0" y1="182.5" x2="320.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="190.0" cy="182.5" r="28.0" fill="#ffffff" stroke="#191919" stroke-width="2"/>
+<text x="190.0" y="188.5" font-size="18" fill="#191919" text-anchor="middle" font-weight="bold">M</text>
+<line x1="130.0" y1="166.5" x2="250.0" y2="166.5" stroke="#f47230" stroke-width="2.5" stroke-linecap="butt" marker-end="url(#af47230)"/>
+<text x="590.0" y="28.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Rotazione negativa</text>
+<text x="590.0" y="46.0" font-size="12" fill="#666666" text-anchor="middle">IN1 basso, IN2 alto</text>
+<line x1="460.0" y1="85.0" x2="720.0" y2="85.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="460.0" y1="280.0" x2="720.0" y2="280.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<text x="590.0" y="79.0" font-size="11" fill="#f47230" text-anchor="middle">+V motori</text>
+<text x="590.0" y="298.0" font-size="11" fill="#666666" text-anchor="middle">GND</text>
+<line x1="460.0" y1="85.0" x2="460.0" y2="110.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="460.0" y1="157.5" x2="460.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="460.0" y1="110.0" x2="478.0" y2="152.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="460.0" cy="110.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="460.0" cy="157.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="448.0" y="137.8" font-size="12" fill="#666666" text-anchor="end">S1</text>
+<line x1="460.0" y1="182.5" x2="460.0" y2="207.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="460.0" y1="255.0" x2="460.0" y2="280.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="460.0" y1="207.5" x2="460.0" y2="255.0" stroke="#f47230" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="460.0" cy="207.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="460.0" cy="255.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="448.0" y="235.2" font-size="12" fill="#f47230" text-anchor="end" font-weight="bold">S2</text>
+<line x1="720.0" y1="85.0" x2="720.0" y2="110.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="720.0" y1="157.5" x2="720.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="720.0" y1="110.0" x2="720.0" y2="157.5" stroke="#f47230" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="720.0" cy="110.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="720.0" cy="157.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="732.0" y="137.8" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">S3</text>
+<line x1="720.0" y1="182.5" x2="720.0" y2="207.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="720.0" y1="255.0" x2="720.0" y2="280.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="720.0" y1="207.5" x2="738.0" y2="250.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="720.0" cy="207.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="720.0" cy="255.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="732.0" y="235.2" font-size="12" fill="#666666" text-anchor="start">S4</text>
+<line x1="460.0" y1="182.5" x2="560.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<line x1="620.0" y1="182.5" x2="720.0" y2="182.5" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="590.0" cy="182.5" r="28.0" fill="#ffffff" stroke="#191919" stroke-width="2"/>
+<text x="590.0" y="188.5" font-size="18" fill="#191919" text-anchor="middle" font-weight="bold">M</text>
+<line x1="650.0" y1="166.5" x2="530.0" y2="166.5" stroke="#f47230" stroke-width="2.5" stroke-linecap="butt" marker-end="url(#af47230)"/>
+<text x="400.0" y="338.0" font-size="12" fill="#666666" text-anchor="middle">La freccia arancione indica il verso della corrente nel motore. ENA alto abilita il ponte.</text>
+</svg>

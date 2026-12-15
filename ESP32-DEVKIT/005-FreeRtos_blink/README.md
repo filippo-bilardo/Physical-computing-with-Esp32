@@ -9,6 +9,8 @@ FreeRTOS pianifica più attività: ogni task ha una propria funzione e un propri
 
 Lo **scheduler** sceglie quali task pronti eseguire in base a priorità e disponibilità dei core. Un task può essere in esecuzione, pronto oppure bloccato in attesa di un evento o di una temporizzazione. In Arduino-ESP32 una pausa con `delay()` sospende il task che la chiama e lascia tempo alle altre attività; un ciclo che controlla continuamente il tempo senza sospendersi occupa invece la CPU.
 
+![Stati di un task: in esecuzione, pronto e bloccato](img/stati-del-task.svg)
+
 La **concorrenza** permette a più attività di progredire nello stesso intervallo. Con due core è possibile anche l’esecuzione in parallelo. Assegnare i task a core distinti non garantisce che i loro comandi inizino nello stesso istante: nello sketch i task vengono creati in momenti diversi.
 
 Ogni task conserva le proprie variabili locali nello stack; variabili globali e periferiche possono essere condivise. Se più task modificano lo stesso dato o usano una risorsa comune, occorre coordinarli, per esempio con **mutex** o **code**. In questa prova ogni task comanda un LED diverso, mentre entrambi scrivono sulla seriale.
@@ -28,6 +30,8 @@ La priorità influenza quale task pronto possa usare un core, tenendo conto dell
 Il sistema usa un riferimento temporale a tick. La conversione fra millisecondi e tick e il momento in cui il task viene nuovamente eseguito introducono una granularità; il task può inoltre trovare il core occupato. La variazione fra istante desiderato e istante effettivo prende il nome di **jitter**.
 
 Considera un’attività che impiega 8 ms per leggere ed elaborare, poi attende 100 ms: il periodo sarà circa 108 ms più gli altri ritardi. Per un’attività periodica si può invece mantenere una sequenza di scadenze assolute tramite `vTaskDelayUntil()`, convertendo l’intervallo con `pdMS_TO_TICKS()`. Se il lavoro supera il periodo richiesto, anche questo approccio richiede una politica per gestire il ritardo. Questa è un’estensione rispetto ai `delay()` dello sketch.
+
+![Ritardo relativo con delay e scadenze assolute con vTaskDelayUntil](img/ritardo-e-scadenze.svg)
 
 ### Condivisione dei dati: perché un incremento può fallire
 
@@ -51,6 +55,8 @@ Per due lampeggi basta anche un solo loop con due timer a `millis()`. FreeRTOS d
 
 Usa ESP32 WROOM-32 **dual core**, due LED e due resistenze da **220 Ω**: GPIO 2 → resistenza → anodo LED 1, GPIO 4 → resistenza → anodo LED 2; catodi a GND. Il LED integrato su 2, se presente, può sostituire il primo esterno.
 
+![Schema dei collegamenti dei due LED](img/collegamenti.svg)
+
 Apri [005-FreeRtos_blink.ino](005-FreeRtos_blink.ino), seleziona la scheda con core esp32 by Espressif Systems e carica. Non servono librerie aggiuntive. Apri il monitor a **115200 baud**.
 
 ## Risultato atteso
@@ -58,6 +64,8 @@ Apri [005-FreeRtos_blink.ino](005-FreeRtos_blink.ino), seleziona la scheda con c
 - Task1 sul core 0: LED 1 acceso 300 ms e spento 1700 ms, periodo nominale 2 s.
 - Task2 sul core 1: LED 2 acceso 700 ms e spento 700 ms, periodo nominale **1,4 s**.
 - La seriale riporta core e iterazioni. I task vengono creati con 500 ms di distanza e i messaggi possono intercalarsi.
+
+![Tempi nominali dei LED comandati dai due task](img/tempi-dei-task.svg)
 
 Il `loop()` è vuoto perché le attività risiedono nei task. I tempi includono il costo del codice e non sono una misura di precisione. Il programma attuale non controlla il risultato della creazione dei task; non presumere che entrambi siano partiti se mancano messaggi. Non usare invariato su un ESP32 single core.
 

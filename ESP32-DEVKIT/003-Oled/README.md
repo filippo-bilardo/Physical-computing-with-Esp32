@@ -35,6 +35,8 @@ Uno scanner rileva un ACK, cioè una risposta all’indirizzo: non identifica co
 
 Una bitmap monocromatica associa un bit a ogni pixel: 0 e 1 rappresentano i due stati possibili. Nel framebuffer della libreria SSD1306 i byte raggruppano colonne di otto pixel verticali. Per 64 righe ci sono otto gruppi, chiamati pagine; la libreria traduce coordinate, testo e forme nella disposizione dei bit richiesta dal controller. [Implementazione Adafruit SSD1306](https://github.com/adafruit/Adafruit_SSD1306/blob/master/Adafruit_SSD1306.cpp).
 
+![Coordinate e pagine di memoria del display 128x64](img/coordinate-e-pagine.svg)
+
 Il framebuffer nell’ESP32 e la memoria grafica del display sono due memorie distinte. Se modifichi una cifra in RAM e non chiami `display()`, il pannello continua a mostrare l’immagine precedente. Se cancelli soltanto un’area troppo piccola, possono restare pixel della cifra vecchia: passare da 100 a 9 rende evidente il problema.
 
 ```mermaid
@@ -64,6 +66,8 @@ t_bus ≈ 1024 × 9 / f_I2C
 ```
 
 Sono limiti inferiori di calcolo, con comando e overhead esclusi; il secondo valore è un confronto ipotetico con un bus configurato a 400 kHz e compatibile con tutti i componenti. A 100 kHz un obiettivo di 20 fotogrammi al secondo lascia 50 ms per fotogramma, meno dei soli 92 ms del trasferimento: il programma non può rispettarlo aumentando semplicemente la velocità del loop.
+
+![Tempo minimo di trasferimento del framebuffer a 100 e 400 kHz](img/tempo-del-bus.svg)
 
 Conviene scegliere una frequenza di presentazione adatta ai dati. Una temperatura può essere aggiornata poche volte al secondo; un’animazione richiede più fotogrammi. Acquisizione, elaborazione e ridisegno possono avere intervalli differenti, conservando l’ultimo valore acquisito finché serve visualizzarlo.
 
@@ -184,6 +188,8 @@ Il programma legge il potenziometro all’avvio e poi ogni **200 ms nominali**. 
 - Una barra larga fino a 124 pixel all’interno della cornice.
 
 Per i codici 0, 2048 e 4095 sono attesi rispettivamente **0%, 50% e 100%**, con larghezze **0, 62 e 124** pixel. La percentuale esprime la posizione nella scala dei codici: non è una misura calibrata di tensione. La saturazione e la non linearità dell’ADC reale possono alterare la relazione con la rotazione della manopola.
+
+![Dal codice ADC alla larghezza della barra](img/codice-e-barra.svg)
 
 Ogni aggiornamento esegue una sola conversione e stampa `ADC=n PCT=p`. In caso di ritardo il programma esegue un solo aggiornamento utile, senza recuperare campioni arretrati. Il trasferimento OLED occupa parte del tempo disponibile.
 

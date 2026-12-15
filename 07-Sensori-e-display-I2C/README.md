@@ -1,5 +1,7 @@
 # 07 · Sensori e display I²C
 
+![Copertina del capitolo 07: Sensori e display I²C](img/07-00-copertina.svg)
+
 Collega due dispositivi sullo stesso bus, leggi una temperatura e visualizza misura e soglia su un OLED. Il percorso introduce indirizzi, registri, driver e gestione degli errori.
 
 ## Prerequisiti e obiettivi

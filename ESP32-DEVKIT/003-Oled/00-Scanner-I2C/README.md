@@ -2,6 +2,12 @@
 
 Scansiona gli indirizzi I²C 0x08–0x77 ogni circa 3 s. OLED compatibile con 3,3 V: SDA 21, SCL 22, VCC 3V3, GND comune. Seriale 115200 baud; atteso 0x3C o l’indirizzo reale. Un ACK non identifica il modello.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di 00-Scanner-I2C](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

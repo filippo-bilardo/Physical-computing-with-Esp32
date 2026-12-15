@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Stati del sistema di allarme PIR_06">
+<title>Stati del sistema di allarme PIR_06</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="760" height="260" fill="#ffffff"/>
+<rect x="45.0" y="47.0" width="170.0" height="46.0" rx="22" fill="#e5e7eb" stroke="#666666" stroke-width="2"/>
+<text x="130.0" y="75.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="bold">DISARMATO</text>
+<rect x="545.0" y="47.0" width="170.0" height="46.0" rx="22" fill="#e8f1fc" stroke="#257de0" stroke-width="2"/>
+<text x="630.0" y="75.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="bold">ARMATO</text>
+<rect x="295.0" y="187.0" width="170.0" height="46.0" rx="22" fill="#fde2e3" stroke="#e5484d" stroke-width="2"/>
+<text x="380.0" y="215.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="bold">SCATTATO</text>
+<path d="M215,60 L545,60" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)"/>
+<text x="380.0" y="50.0" font-size="12" fill="#257de0" text-anchor="middle">pulsante</text>
+<path d="M545,82 L215,82" fill="none" stroke="#666666" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a666666)"/>
+<text x="380.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle">pulsante</text>
+<path d="M620,93 C610,150 530,200 465,206" fill="none" stroke="#e5484d" stroke-width="2" stroke-linejoin="round" marker-end="url(#ae5484d)"/>
+<text x="600.0" y="160.0" font-size="12" fill="#e5484d" text-anchor="start">OUT del PIR alto</text>
+<path d="M295,206 C220,200 150,150 135,93" fill="none" stroke="#666666" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a666666)"/>
+<text x="160.0" y="160.0" font-size="12" fill="#666666" text-anchor="end">pulsante</text>
+<text x="380.0" y="250.0" font-size="12" fill="#666666" text-anchor="middle">Lo stato SCATTATO resta memorizzato anche quando OUT torna basso.</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Copertina del capitolo 00: Introduzione ad Arduino">
+<title>Capitolo 00 · Introduzione ad Arduino</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1726"/><stop offset="1" stop-color="#16263d"/></linearGradient>
+<marker id="arr00b894" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker>
+<marker id="arrf47230" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker>
+<marker id="arr257de0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker>
+<marker id="arrb8c4d6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b8c4d6"/></marker>
+<marker id="arrf2c12e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f2c12e"/></marker>
+<marker id="arre5484d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect x="0" y="0" width="16" height="1080" fill="#00b894"/>
+<text letter-spacing="6" x="120.0" y="170.0" font-size="40" fill="#00b894" text-anchor="start" font-weight="bold">CAPITOLO 00</text>
+<text x="120.0" y="300.0" font-size="112" fill="#ffffff" text-anchor="start" font-weight="bold">Introduzione ad Arduino</text>
+<text x="120.0" y="385.0" font-size="42" fill="#b8c4d6" text-anchor="start">La scheda, lo sketch e il primo LED che lampeggia</text>
+<rect x="160.0" y="640.0" width="400.0" height="240.0" rx="14" fill="#1b5e9e" stroke="#5b9bd5" stroke-width="3"/>
+<rect x="138.0" y="680.0" width="60.0" height="56.0" rx="4" fill="#9ca3af" stroke="none" stroke-width="3"/>
+<rect x="150.0" y="790.0" width="46.0" height="50.0" rx="4" fill="#1f2937" stroke="none" stroke-width="3"/>
+<rect x="280.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="298.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="316.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="334.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="352.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="370.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="388.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="406.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="424.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="442.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="460.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="478.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="496.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="514.0" y="652.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="310.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="328.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="346.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="364.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="382.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="400.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="418.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="436.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="454.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="472.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="490.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="508.0" y="850.0" width="12.0" height="18.0" rx="2" fill="#111827" stroke="none" stroke-width="3"/>
+<rect x="340.0" y="734.0" width="190.0" height="56.0" rx="4" fill="#111827" stroke="none" stroke-width="3"/>
+<line x1="352.0" y1="726.0" x2="352.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="352.0" y1="790.0" x2="352.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="372.0" y1="726.0" x2="372.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="372.0" y1="790.0" x2="372.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="392.0" y1="726.0" x2="392.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="392.0" y1="790.0" x2="392.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="412.0" y1="726.0" x2="412.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="412.0" y1="790.0" x2="412.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="432.0" y1="726.0" x2="432.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="432.0" y1="790.0" x2="432.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="452.0" y1="726.0" x2="452.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="452.0" y1="790.0" x2="452.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="472.0" y1="726.0" x2="472.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="472.0" y1="790.0" x2="472.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="492.0" y1="726.0" x2="492.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="492.0" y1="790.0" x2="492.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="512.0" y1="726.0" x2="512.0" y2="734.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<line x1="512.0" y1="790.0" x2="512.0" y2="798.0" stroke="#c0c7d2" stroke-width="3" stroke-linecap="round" />
+<text x="435.0" y="769.0" font-size="19" fill="#c0c7d2" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">ATmega328P</text>
+<circle cx="250.0" cy="710.0" r="7.0" fill="#f2c12e" stroke="none" stroke-width="3"/>
+<text x="250.0" y="740.0" font-size="18" fill="#ffffff" text-anchor="middle">L</text>
+<text x="360.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">La scheda</text>
+<rect x="730.0" y="615.3" width="460.0" height="289.5" rx="16" fill="#0a1320" stroke="#00b894" stroke-width="3"/>
+<text x="756.0" y="656.3" font-size="21" fill="#00b894" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">void setup() {</text>
+<text x="756.0" y="684.0" font-size="21" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">  pinMode(13, OUTPUT);</text>
+<text x="756.0" y="711.7" font-size="21" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">}</text>
+<text x="756.0" y="739.4" font-size="21" fill="#00b894" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">void loop() {</text>
+<text x="756.0" y="767.1" font-size="21" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">  digitalWrite(13, HIGH);</text>
+<text x="756.0" y="794.9" font-size="21" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">  delay(500);</text>
+<text x="756.0" y="822.6" font-size="21" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">  digitalWrite(13, LOW);</text>
+<text x="756.0" y="850.3" font-size="21" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">  delay(500);</text>
+<text x="756.0" y="878.0" font-size="21" fill="#b8c4d6" text-anchor="start" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">}</text>
+<text x="960.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Lo sketch</text>
+<line x1="1506.0" y1="710.0" x2="1486.0" y2="710.0" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1521.8" y1="671.8" x2="1507.7" y2="657.7" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1560.0" y1="656.0" x2="1560.0" y2="636.0" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1598.2" y1="671.8" x2="1612.3" y2="657.7" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<line x1="1614.0" y1="710.0" x2="1634.0" y2="710.0" stroke="#f2c12e" stroke-width="5" stroke-linecap="round" />
+<circle cx="1560.0" cy="710.0" r="48.0" fill="#f2c12e" stroke="none" stroke-width="3"/>
+<circle cx="1560" cy="710" r="48" fill="#f2c12e" opacity="0.25"/>
+<circle cx="1560.0" cy="710.0" r="40.0" fill="#f2c12e" stroke="none" stroke-width="3"/>
+<circle cx="1546.0" cy="696.0" r="10.0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<line x1="1544.0" y1="750.0" x2="1544.0" y2="790.0" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round" />
+<line x1="1576.0" y1="750.0" x2="1576.0" y2="780.0" stroke="#b8c4d6" stroke-width="4" stroke-linecap="round" />
+<polyline points="1360.0,890.0 1410.0,890.0 1410.0,840.0 1510.0,840.0 1510.0,890.0 1610.0,890.0 1610.0,840.0 1710.0,840.0 1710.0,890.0 1760.0,890.0" fill="none" stroke="#00b894" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1345.0" y="850.0" font-size="20" fill="#b8c4d6" text-anchor="end">HIGH</text>
+<text x="1345.0" y="897.0" font-size="20" fill="#b8c4d6" text-anchor="end">LOW</text>
+<text x="1560.0" y="985.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="bold">Il LED lampeggia</text>
+<line x1="610.0" y1="760.0" x2="700.0" y2="760.0" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr00b894)"/>
+<line x1="1210.0" y1="760.0" x2="1300.0" y2="760.0" stroke="#00b894" stroke-width="8" stroke-linecap="round" marker-end="url(#arr00b894)"/>
+<line x1="120.0" y1="1025.0" x2="1800.0" y2="1025.0" stroke="#3a4d6b" stroke-width="2" stroke-linecap="round" />
+<text x="120.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="start">Physical computing con ESP32</text>
+<text x="1800.0" y="1060.0" font-size="24" fill="#b8c4d6" text-anchor="end">Wokwi · C++ · MicroPython</text>
+</svg>

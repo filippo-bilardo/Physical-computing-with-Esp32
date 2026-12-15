@@ -16,6 +16,8 @@ Questo anello di controllo è interno al servo. L’ESP32 invia un riferimento e
 
 La linea di comando trasporta impulsi ripetuti. Per il servo conta soprattutto la durata HIGH, mentre il periodo stabilisce quanto spesso il riferimento viene ripresentato. Con periodo di 20 ms, impulsi di 1,0, 1,5 e 2,0 ms corrispondono rispettivamente a duty del 5%, 7,5% e 10%. Il circuito li interpreta come riferimenti diversi; non alimentano direttamente il motore per quelle percentuali del tempo.
 
+![Impulsi da 1,0, 1,5 e 2,0 ms in un periodo di 20 ms](img/impulsi-servo.svg)
+
 La corrispondenza fra microsecondi, centro e corsa varia fra modelli e unità. Il centro nominale a 1500 µs può non essere il centro meccanico, e il verso per impulsi crescenti va verificato. [Pololu: interfaccia di comando dei servo](https://www.pololu.com/blog/17/servo-control-interface-in-detail).
 
 Con l’intervallo configurato qui, la conversione software ideale è:
@@ -29,9 +31,13 @@ comando 135 → 1750 µs
 
 La parola “gradi” identifica la scala della libreria; i valori calcolati richiedono calibrazione per diventare angoli fisici attendibili. La libreria [ESP32Servo](https://github.com/madhephaestus/ESP32Servo) configura la generazione degli impulsi, lasciando al programma la scelta dei riferimenti e dei limiti.
 
+![Conversione da comando a durata dell’impulso](img/comando-e-impulso.svg)
+
 ### Coppia, velocità e alimentazione
 
 La coppia richiesta dipende dalla forza e dalla distanza dall’asse: `τ = F × r` quando forza e braccio sono perpendicolari. Una massa di 0,1 kg posta a 5 cm richiede circa `0,1 × 9,81 × 0,05 = 0,049 N·m` per essere sostenuta in quella configurazione, trascurando massa del braccio, attriti e accelerazioni. Allungare il braccio aumenta la coppia richiesta anche senza cambiare il carico.
+
+![Coppia necessaria al variare del braccio](img/coppia-e-braccio.svg)
 
 La coppia di stallo dichiarata dal produttore descrive una condizione limite, non il carico da mantenere continuativamente. La corrente cresce con lo sforzo; spunti e variazioni rapide possono abbassare l’alimentazione se la sorgente o i cavi non sono adeguati. Il comando logico e l’alimentazione di potenza devono essere progettati separatamente, con il riferimento GND comune.
 

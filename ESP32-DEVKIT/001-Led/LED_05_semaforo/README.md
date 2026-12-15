@@ -2,6 +2,12 @@
 
 LED rosso 18, giallo 19, verde 21, ciascuno con 220 Ω. Sequenza rosso 3 s, rosso+giallo 1 s, verde 3 s, giallo 1 s.
 
+## Schema dei collegamenti
+
+![Schema dei collegamenti di LED_05_semaforo](img/collegamenti.svg)
+
+Lo schema riproduce il `diagram.json` di Wokwi e vale anche per il montaggio sulla breadboard. I numeri sono GPIO, non posizioni dei pin sulla scheda.
+
 ## Preparazione
 
 Consulta la [guida della raccolta](../README.md) per teoria, circuito specifico e dipendenze.

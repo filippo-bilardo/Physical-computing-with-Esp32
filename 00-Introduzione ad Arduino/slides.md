@@ -1,5 +1,7 @@
 # A - Physical Computing — ES01 - Introduzione ad Arduino
 
+![Copertina del capitolo 00: Introduzione ad Arduino](img/00-00-copertina.svg)
+
 > Trascrizione della presentazione Google Slides
 > [ES01 - Introduzione ad Arduino](https://docs.google.com/presentation/d/1ltIcWjsLUaY2FpPzYl3kuCvwLSMbEEQWThpJmNpshgw)
 > FB - 09.2026 - v1.1
