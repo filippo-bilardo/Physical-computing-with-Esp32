@@ -107,9 +107,15 @@ L'ADC dell'ESP32 è di tipo **SAR** (*Successive Approximation Register*, regist
 2. Se la tensione del pin è maggiore, il bit più significativo vale 1; altrimenti vale 0.
 3. Si passa al bit successivo, dimezzando ogni volta l'intervallo di ricerca.
 
+Dentro l'ADC questi passi sono svolti da pochi blocchi collegati ad anello: il **multiplexer** sceglie il pin, il **campionamento e tenuta** congela la tensione, la **logica SAR** propone un codice, il **DAC interno** lo trasforma in una tensione di prova e il **comparatore** dice se la tensione del pin è più alta o più bassa. La risposta del comparatore decide il bit e la logica SAR passa al bit successivo.
+
+![Schema interno di un ADC ad approssimazioni successive: multiplexer, attenuatore, campionamento e tenuta, comparatore, logica SAR e DAC interno](img/05-01-schema-interno-adc-sar.svg)
+
+*Figura 6 – schema concettuale dell'ADC SAR: l'anello logica SAR → DAC → comparatore si ripete una volta per ogni bit.*
+
 ![Esempio di conversione SAR a 4 bit per una tensione di 2,1 V](img/05-01-conversione-sar.svg)
 
-*Figura 6 – conversione a 4 bit di 2,1 V: quattro confronti producono il codice 1010, cioè 10.*
+*Figura 7 – conversione a 4 bit di 2,1 V: quattro confronti producono il codice 1010, cioè 10.*
 
 Con 12 bit servono 12 confronti, e il risultato è un numero da 0 a 4095. Durante la conversione la tensione deve restare ferma: un condensatore interno la "fotografa" all'inizio, ed è per questo che la sorgente non deve avere una resistenza troppo alta. Un potenziometro da 10 kΩ va bene: la sua resistenza vista dal pin non supera 2,5 kΩ, a metà corsa.
 

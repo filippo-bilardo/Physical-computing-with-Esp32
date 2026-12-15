@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 580" width="1040" height="580" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Schema a blocchi interno di un ADC ad approssimazioni successive">
+<title>Schema interno di un ADC SAR</title>
+<defs><marker id="mi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker></defs>
+<rect width="1040" height="580" fill="#ffffff"/>
+<rect x="115" y="50" width="755" height="365" rx="12" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="130" y="72" font-size="13" text-anchor="start" fill="#666666" font-weight="bold">ADC1 dell’ESP32 · tipo SAR, 12 bit</text>
+<text x="20" y="119" font-size="12" text-anchor="start" fill="#666666">GPIO 34</text>
+<polyline points="95,115 135,115" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<text x="20" y="154" font-size="12" text-anchor="start" fill="#666666">GPIO 35</text>
+<polyline points="95,150 135,150" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<text x="20" y="189" font-size="12" text-anchor="start" fill="#666666">GPIO 32 …</text>
+<polyline points="95,185 135,185" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="135,95 180,112 180,188 135,205" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="157" y="155" font-size="12" text-anchor="middle" fill="#191919" font-weight="bold">MUX</text>
+<text x="157" y="225" font-size="11" text-anchor="middle" fill="#666666">scelta</text>
+<text x="157" y="239" font-size="11" text-anchor="middle" fill="#666666">del canale</text>
+<polyline points="180,150 215,150" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#mb)"/>
+<rect x="217" y="120" width="120" height="60" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="277" y="146" font-size="13" text-anchor="middle" fill="#191919" font-weight="bold">Attenuatore</text>
+<text x="277" y="166" font-size="11" text-anchor="middle" fill="#666666">0 … 11 dB</text>
+<text x="277" y="200" font-size="11" text-anchor="middle" fill="#666666">adatta la tensione</text>
+<text x="277" y="214" font-size="11" text-anchor="middle" fill="#666666">all’intervallo utile</text>
+<polyline points="337,150 400,150" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="390" y="100" width="120" height="130" rx="8" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="400,150 418,150" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="418" cy="150" r="3.5" fill="#257de0"/>
+<polyline points="418,150 446,134" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="452" cy="150" r="3.5" fill="#257de0"/>
+<polyline points="452,150 556,150" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#mb)"/>
+<circle cx="480" cy="150" r="3.5" fill="#257de0"/>
+<polyline points="480,150 480,180" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="464,180 496,180" fill="none" stroke="#191919" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="464,189 496,189" fill="none" stroke="#191919" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="480,189 480,206" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="466,206 494,206" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="471,211 489,211" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="476,216 484,216" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round"/>
+<text x="432" y="128" font-size="12" text-anchor="middle" fill="#666666" font-weight="bold">S</text>
+<text x="500" y="196" font-size="12" text-anchor="start" fill="#666666" font-weight="bold">C</text>
+<text x="450" y="252" font-size="11" text-anchor="middle" fill="#666666">campionamento</text>
+<text x="450" y="266" font-size="11" text-anchor="middle" fill="#666666">e tenuta</text>
+<text x="528" y="142" font-size="12" text-anchor="middle" fill="#257de0" font-weight="bold">V_in</text>
+<polygon points="560,120 560,240 640,180" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="568" y="155" font-size="15" text-anchor="start" fill="#191919" font-weight="bold">+</text>
+<text x="568" y="215" font-size="15" text-anchor="start" fill="#191919" font-weight="bold">−</text>
+<text x="600" y="268" font-size="11" text-anchor="middle" fill="#666666">comparatore</text>
+<polyline points="640,180 698,180" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" marker-end="url(#mi)"/>
+<text x="669" y="172" font-size="11" text-anchor="middle" fill="#191919" font-weight="bold">1 / 0</text>
+<rect x="700" y="135" width="150" height="105" rx="8" fill="#e8f1fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="775" y="165" font-size="14" text-anchor="middle" fill="#191919" font-weight="bold">Logica SAR</text>
+<text x="775" y="186" font-size="11" text-anchor="middle" fill="#666666">registro a 12 bit</text>
+<text x="775" y="212" font-size="13" text-anchor="middle" fill="#191919" font-family="DejaVu Sans Mono, monospace">D11 … D0</text>
+<text x="775" y="96" font-size="12" text-anchor="middle" fill="#666666">clock</text>
+<polyline points="775,103 775,133" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#mi)"/>
+<polyline points="850,170 905,170" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" marker-end="url(#mo)"/>
+<text x="912" y="165" font-size="13" text-anchor="start" fill="#191919" font-weight="bold">codice</text>
+<text x="912" y="184" font-size="13" text-anchor="start" fill="#191919" font-family="DejaVu Sans Mono, monospace">0 … 4095</text>
+<text x="912" y="210" font-size="11" text-anchor="start" fill="#666666" font-family="DejaVu Sans Mono, monospace">analogRead()</text>
+<polyline points="775,240 775,330 684,330" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" marker-end="url(#mo)"/>
+<polyline points="740,322 750,338" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<text x="745" y="316" font-size="11" text-anchor="middle" fill="#f47230" font-weight="bold">12</text>
+<text x="765" y="290" font-size="11" text-anchor="end" fill="#666666">codice di prova</text>
+<rect x="560" y="300" width="122" height="60" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="621" y="326" font-size="13" text-anchor="middle" fill="#191919" font-weight="bold">DAC interno</text>
+<text x="621" y="346" font-size="11" text-anchor="middle" fill="#666666">codice → tensione</text>
+<polyline points="560,330 530,330 530,210 556,210" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" marker-end="url(#ma)"/>
+<text x="522" y="295" font-size="12" text-anchor="end" fill="#00b894" font-weight="bold">V_DAC</text>
+<text x="522" y="311" font-size="11" text-anchor="end" fill="#666666">tensione</text>
+<text x="522" y="325" font-size="11" text-anchor="end" fill="#666666">di prova</text>
+<text x="621" y="400" font-size="12" text-anchor="middle" fill="#666666" font-weight="bold">V_ref</text>
+<polyline points="621,386 621,362" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#mi)"/>
+<circle cx="390" cy="100" r="12" fill="#191919"/>
+<text x="390" y="105" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<circle cx="700" cy="135" r="12" fill="#191919"/>
+<text x="700" y="140" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<circle cx="560" cy="300" r="12" fill="#191919"/>
+<text x="560" y="305" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<circle cx="560" cy="120" r="12" fill="#191919"/>
+<text x="560" y="125" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+<circle cx="32" cy="451" r="12" fill="#191919"/>
+<text x="32" y="456" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<text x="54" y="455" font-size="13" text-anchor="start" fill="#191919">L’interruttore S si chiude e il condensatore C memorizza la tensione del pin, poi si apre.</text>
+<circle cx="32" cy="477" r="12" fill="#191919"/>
+<text x="32" y="482" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<text x="54" y="481" font-size="13" text-anchor="start" fill="#191919">La logica SAR porta a 1 il bit da provare: al primo giro il codice è 1000 0000 0000, cioè metà scala.</text>
+<circle cx="32" cy="503" r="12" fill="#191919"/>
+<text x="32" y="508" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<text x="54" y="507" font-size="13" text-anchor="start" fill="#191919">Il DAC interno trasforma il codice nella tensione di prova V_DAC.</text>
+<circle cx="32" cy="529" r="12" fill="#191919"/>
+<text x="32" y="534" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+<text x="54" y="533" font-size="13" text-anchor="start" fill="#191919">Il comparatore confronta V_in e V_DAC: con 1 il bit provato resta a 1, con 0 torna a 0.</text>
+<text x="54" y="565" font-size="12" text-anchor="start" fill="#666666">I passi 2–4 si ripetono 12 volte, dal bit D11 al bit D0; alla fine il registro contiene il codice. Schema concettuale semplificato.</text>
+</svg>
