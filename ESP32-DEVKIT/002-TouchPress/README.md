@@ -10,7 +10,7 @@ L’ESP32 classico integra una periferica che ricava un conteggio dai cicli di c
 
 Nell’**ESP32 classico con modulo ESP32-WROOM-32**, il valore normalmente **diminuisce durante il tocco**. Questa regola e la piedinatura non vanno trasferite automaticamente a ESP32-S2/S3, che hanno un comportamento diverso, o a varianti prive della periferica. Verifica sempre il modello della scheda e la relativa [API Arduino touch](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/touch.html).
 
-![Prova di rilevamento capacitivo con ESP32 e un filo toccato con un dito](ESP32-Touch-Sensor-Pins-Arduino-IDE.webp)
+![Prova di rilevamento capacitivo con ESP32 e un filo toccato con un dito](img/ESP32-Touch-Sensor-Pins-Arduino-IDE.webp)
 
 *L’immagine fornita mostra il principio della prova con un filo e un dito. Per riprodurre lo sketch segui i collegamenti riportati qui sotto: la fotografia non sostituisce il pinout della tua scheda.*
 
