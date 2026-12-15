@@ -1,5 +1,7 @@
 # Debounce e comando a memoria
 
+> Una pressione fisica può produrre molti fronti a causa dei rimbalzi del contatto. La guida introduce il debounce basato sul tempo trascorso, senza attese bloccanti, e lo usa per realizzare un comando a memoria che alterna il LED una sola volta per pressione.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01 e 02, fronte di discesa e stato in RAM. Obiettivi: filtrare cambiamenti instabili, alternare il LED una volta per pressione e introdurre la misura del tempo trascorso.
@@ -31,6 +33,10 @@ Stato accettato  1      1      1      1                  0
 Azione           —      —      —      —             una pressione
 ```
 
+![Diagramma temporale della lettura grezza e dello stato accettato con finestra di 30 ms](img/03-03-debounce-30-ms.svg)
+
+*Figura 1 – la tabella precedente come diagramma: ogni rimbalzo fa ripartire la finestra di 30 ms.*
+
 Anche il rilascio deve diventare stabile prima che una pressione seguente possa essere riconosciuta. Questa scelta evita di riarmare il comando su un brevissimo rimbalzo di rilascio.
 
 ### Misurare il tempo senza aspettare tutta la finestra
@@ -38,6 +44,10 @@ Anche il rilascio deve diventare stabile prima che una pressione seguente possa 
 `millis()` in Arduino e `ticks_ms()` in MicroPython restituiscono contatori temporali. Il loro valore torna a zero periodicamente: non sono contatori infiniti. In C++ usiamo la sottrazione fra valori `unsigned long`; in MicroPython usiamo `ticks_diff(now, last_change)`, progettata per calcolare differenze fra tick.
 
 Per gli intervalli brevi e le letture frequenti di questo esempio queste operazioni gestiscono il passaggio attraverso lo zero. In MicroPython non confrontare tick arbitrariamente lontani: le differenze sono significative entro metà del periodo del contatore. In C++ non sostituire la sottrazione con un confronto ingenuo `now >= lastChange + soglia`.
+
+![Andamento a dente di sega di millis e sottrazione corretta attraverso lo zero](img/03-03-millis-e-overflow.svg)
+
+*Figura 2 – millis() riparte da zero, ma la sottrazione fra unsigned long dà comunque il tempo trascorso.*
 
 Il programma non esegue una lunga attesa dopo ogni pressione; torna a controllare l’ingresso, con una pausa di 1 ms per giro. Questa è un’anticipazione della gestione del tempo che sarà sviluppata nell’esercitazione 04. Il polling e le stampe hanno comunque un costo: non promettiamo campionamenti esattamente ogni millisecondo.
 
@@ -72,6 +82,10 @@ if raw != stable_state and ticks_diff(now, last_change) >= DEBOUNCE_MS:
 ```
 
 Il filtro parte dal livello iniziale letto. Un tasto già premuto all’avvio deve essere rilasciato stabilmente prima che una nuova pressione possa produrre un evento.
+
+![Schema di flusso dell’algoritmo di debounce](img/03-03-algoritmo-debounce.svg)
+
+*Figura 3 – l’algoritmo dell’esempio 03_01, eseguito a ogni giro del ciclo.*
 
 ## Buone pratiche e debug
 

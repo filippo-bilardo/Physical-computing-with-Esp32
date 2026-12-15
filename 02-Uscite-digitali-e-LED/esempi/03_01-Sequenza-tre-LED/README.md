@@ -1,5 +1,7 @@
 # Sequenza di tre LED
 
+> Una sequenza luminosa su tre LED descritta con un array di pin, una funzione che accende un solo LED e un ciclo che li scorre. Aggiungere o riordinare i LED richiede di modificare i dati, non il codice.
+
 ## Obiettivo e prerequisiti
 
 Rappresentare una sequenza con una collezione di pin, una funzione e un ciclo. Leggi prima la [guida associata](../../03-Funzioni-cicli-e-sequenze.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

@@ -1,5 +1,7 @@
 # Temperatura, soglia e display
 
+> Il progetto del capitolo: temperatura dal BMP180, soglia regolabile da 15 a 35 °C con il potenziometro, LED di allarme con isteresi di 0,5 °C e visualizzazione sull’OLED. Gli errori del sensore e del display sono gestiti separatamente.
+
 ## Obiettivo e prerequisiti
 
 Visualizzare temperatura e soglia regolabile 15–35 °C e comandare un LED con semibanda di isteresi 0,5 °C, mantenendo separati gli errori dei dispositivi. Leggi la [guida associata](../../04-Temperatura-soglia-ed-errori.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

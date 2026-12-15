@@ -1,5 +1,7 @@
 # LED e resistenza
 
+> Un LED con la sua resistenza mantenuto acceso da un GPIO. L’uscita stabile permette di misurare tensioni e corrente del ramo con il multimetro e di collegare la luminosità del LED alla corrente che lo attraversa.
+
 ## Obiettivo e prerequisiti
 
 Osservare un’uscita stabile e collegare la luminosità alla corrente del ramo LED. Leggi prima la [guida associata](../../01-Circuiti-LED-e-resistenze.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

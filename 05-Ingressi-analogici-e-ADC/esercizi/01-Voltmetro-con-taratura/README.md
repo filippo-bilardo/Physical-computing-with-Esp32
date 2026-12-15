@@ -1,5 +1,7 @@
 # Esercizio 01 – Voltmetro con taratura
 
+> Un esercizio guidato che trasforma l’ESP32 in un voltmetro didattico: media di 16 campioni, conversione in millivolt con una taratura a due punti ricavata dalle proprie misure e confronto con la conversione calibrata della piattaforma.
+
 **Livello:** base · **Durata indicativa:** 2 ore · **Guide di riferimento:** [01](../../01-Potenziometro-e-ADC.md), [02](../../02-Risoluzione-attenuazione-e-misura.md), [03](../../03-Campionamento-rumore-e-filtri.md)
 
 ## Obiettivo

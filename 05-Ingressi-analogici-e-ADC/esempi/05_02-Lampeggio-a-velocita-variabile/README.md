@@ -1,5 +1,7 @@
 # Lampeggio a velocità variabile
 
+> La manopola regola la frequenza di lampeggio di un LED da 0,50 a 10,00 Hz. Lettura, commutazione e stampa sono tre attività non bloccanti nello stesso ciclo, quindi la nuova velocità ha effetto subito.
+
 ## Obiettivo e prerequisiti
 
 Regolare con il potenziometro la frequenza di lampeggio di un LED da 0,50 a 10,00 Hz, senza bloccare il programma. Leggi prima la [guida associata](../../05-Dal-potenziometro-alle-uscite.md) e, se non l'hai ancora fatto, la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

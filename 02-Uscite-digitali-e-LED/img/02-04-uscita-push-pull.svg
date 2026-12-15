@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Modello semplificato dell’uscita push-pull">
+<title>Modello semplificato dell’uscita push-pull</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="900" height="380" fill="#ffffff"/>
+<rect x="30.0" y="30.0" width="330.0" height="320.0" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="46.0" y="54.0" font-size="12" fill="#666666" text-anchor="start" font-weight="bold">stadio d’uscita del GPIO</text>
+<line x1="138.0" y1="80.0" x2="162.0" y2="80.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<text x="150.0" y="72.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">3,3 V</text>
+<line x1="150.0" y1="80.0" x2="150.0" y2="101.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="150.0" y1="129.0" x2="150.0" y2="150.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="150.0" cy="101.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="150.0" cy="129.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="150.0" y1="101.0" x2="150.0" y2="129.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<polyline points="150.0,150.0 150.0,160.0 141.0,162.5 159.0,167.5 141.0,172.5 159.0,177.5 141.0,182.5 159.0,187.5 150.0,190.0 150.0,200.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="134.0" y="179.0" font-size="12" fill="#666666" text-anchor="end">R_int</text>
+<line x1="150.0" y1="200.0" x2="150.0" y2="215.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="150.0" cy="215.0" r="3.5" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<polyline points="150.0,230.0 150.0,240.0 141.0,242.5 159.0,247.5 141.0,252.5 159.0,257.5 141.0,262.5 159.0,267.5 150.0,270.0 150.0,280.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="134.0" y="259.0" font-size="12" fill="#666666" text-anchor="end">R_int</text>
+<line x1="150.0" y1="215.0" x2="150.0" y2="230.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="150.0" y1="280.0" x2="150.0" y2="295.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="150.0" y1="315.0" x2="150.0" y2="330.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="150.0" cy="295.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="150.0" cy="315.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="150.0" y1="315.0" x2="134.0" y2="299.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="150.0" y1="330.0" x2="150.0" y2="340.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="138.0" y1="340.0" x2="162.0" y2="340.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="142.0" y1="345.0" x2="158.0" y2="345.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="146.0" y1="350.0" x2="154.0" y2="350.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="180.0" y="120.0" font-size="12" fill="#257de0" text-anchor="start" font-weight="bold">chiuso con HIGH</text>
+<text x="180.0" y="312.0" font-size="12" fill="#666666" text-anchor="start">chiuso con LOW</text>
+<line x1="150.0" y1="215.0" x2="360.0" y2="215.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="360.0" cy="215.0" r="5.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<text x="360.0" y="240.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">pin</text>
+<line x1="365.0" y1="215.0" x2="440.0" y2="215.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="440.0,215.0 460.0,215.0 465.0,206.0 475.0,224.0 485.0,206.0 495.0,224.0 505.0,206.0 515.0,224.0 520.0,215.0 540.0,215.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490.0" y="199.0" font-size="12" fill="#666666" text-anchor="middle">220 Ω</text>
+<line x1="540.0" y1="215.0" x2="600.0" y2="215.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M606,203 L630,215 L606,227 Z" fill="#e5484d" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="630.0" y1="203.0" x2="630.0" y2="227.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="630.0" y1="215.0" x2="700.0" y2="215.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="700.0" y1="215.0" x2="700.0" y2="225.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="688.0" y1="225.0" x2="712.0" y2="225.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="692.0" y1="230.0" x2="708.0" y2="230.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="696.0" y1="235.0" x2="704.0" y2="235.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M175,160 L175,200 L260,200" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<text x="200.0" y="190.0" font-size="11" fill="#f47230" text-anchor="start">source</text>
+<text x="560.0" y="70.0" font-size="13" fill="#191919" text-anchor="start">R_int indicativa:</text>
+<text x="560.0" y="90.0" font-size="13" fill="#191919" text-anchor="start">DRIVE_0 ≈ 130 Ω</text>
+<text x="560.0" y="110.0" font-size="13" fill="#191919" text-anchor="start">DRIVE_1 ≈ 60 Ω</text>
+<text x="560.0" y="130.0" font-size="13" fill="#191919" text-anchor="start">DRIVE_2 ≈ 30 Ω</text>
+<text x="560.0" y="150.0" font-size="13" fill="#191919" text-anchor="start">DRIVE_3 ≈ 15 Ω</text>
+<text x="30.0" y="372.0" font-size="11" fill="#666666" text-anchor="start">Modello approssimato: il drive strength cambia i transistor dello stadio, rappresentati qui da R_int; la 220 Ω esterna limita il ramo.</text>
+</svg>

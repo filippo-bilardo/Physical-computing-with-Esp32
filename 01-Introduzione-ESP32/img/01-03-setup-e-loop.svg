@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Configurazione una volta, ciclo ripetuto">
+<title>Configurazione una volta, ciclo ripetuto</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="760" height="450" fill="#ffffff"/>
+<rect x="290.0" y="20.0" width="180.0" height="44.0" rx="22" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+<text x="380.0" y="47.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Avvio o riavvio</text>
+<line x1="380.0" y1="64.0" x2="380.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="270.0" y="92.0" width="220.0" height="60.0" rx="8" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="380.0" y="117.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">setup()</text>
+<text x="380.0" y="135.6" font-size="12" fill="#666666" text-anchor="middle">Serial.begin, pinMode: una volta</text>
+<line x1="380.0" y1="152.0" x2="380.0" y2="198.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="120.0" y="185.0" width="520.0" height="230.0" rx="12" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="120" y="185" width="520" height="230" rx="12" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="136.0" y="210.0" font-size="12" fill="#666666" text-anchor="start" font-weight="bold">loop(): chiamata di continuo</text>
+<rect x="170.0" y="225.0" width="180.0" height="64.0" rx="8" fill="#fdeee6" stroke="#f47230" stroke-width="1.5"/>
+<text x="260.0" y="252.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">LED acceso</text>
+<text x="260.0" y="270.6" font-size="12" fill="#666666" text-anchor="middle">digitalWrite(…, HIGH)</text>
+<rect x="410.0" y="225.0" width="180.0" height="64.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="500.0" y="252.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Attendi ON_MS</text>
+<text x="500.0" y="270.6" font-size="12" fill="#666666" text-anchor="middle">500 ms</text>
+<rect x="410.0" y="325.0" width="180.0" height="64.0" rx="8" fill="#fdeee6" stroke="#f47230" stroke-width="1.5"/>
+<text x="500.0" y="352.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">LED spento</text>
+<text x="500.0" y="370.6" font-size="12" fill="#666666" text-anchor="middle">digitalWrite(…, LOW)</text>
+<rect x="170.0" y="325.0" width="180.0" height="64.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="260.0" y="352.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Attendi OFF_MS</text>
+<text x="260.0" y="370.6" font-size="12" fill="#666666" text-anchor="middle">500 ms</text>
+<line x1="350.0" y1="257.0" x2="408.0" y2="257.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="500.0" y1="289.0" x2="500.0" y2="323.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="410.0" y1="357.0" x2="352.0" y2="357.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="260.0" y1="325.0" x2="260.0" y2="289.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="260.0" y1="325.0" x2="260.0" y2="291.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="380.0" y="440.0" font-size="12" fill="#666666" text-anchor="middle">In MicroPython: istruzioni iniziali al posto di setup(), poi while True: al posto di loop().</text>
+</svg>

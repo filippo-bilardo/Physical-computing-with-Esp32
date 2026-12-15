@@ -1,5 +1,7 @@
 # Architettura di ESP32
 
+> La guida presenta l’ESP32 come un piccolo sistema di elaborazione: scheda di sviluppo, modulo e chip, con CPU, memorie e periferiche. Segue il percorso di un programma dal sorgente al pin che accende il LED e mostra che cosa succede all’avvio e a ogni riavvio, distinguendo ciò che resta nella Flash da ciò che si perde nella RAM.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: variabili, cicli e funzioni. Al termine saprai distinguere scheda, modulo e microcontrollore, seguire il percorso dal programma al LED e spiegare perché una variabile ordinaria non sopravvive allo spegnimento.
@@ -9,6 +11,10 @@ Prerequisiti: variabili, cicli e funzioni. Al termine saprai distinguere scheda,
 ### Un piccolo sistema di elaborazione
 
 Un **microcontrollore** integra elaborazione, memoria e periferiche per interagire con dispositivi esterni. Nel nostro caso il chip ESP32 si trova nel **modulo** ESP32-WROOM-32, che comprende anche componenti necessari al suo funzionamento, come memoria Flash e sezione radio. La **scheda di sviluppo** aggiunge connettore USB, alimentazione e contatti accessibili: è l’oggetto che colleghiamo al computer.
+
+![Scheda di sviluppo, modulo ESP32-WROOM-32 e chip ESP32 uno dentro l’altro](img/01-01-scheda-modulo-chip.svg)
+
+*Figura 1 – la scheda contiene il modulo, il modulo contiene il chip con CPU, RAM e periferiche.*
 
 Il nome ESP32 indica anche una famiglia di prodotti. Queste prime esercitazioni sono progettate per l’ESP32 classico su DevKit WROOM: i numeri dei pin e le scelte hardware non si trasferiscono automaticamente a C3, S2 o S3.
 
@@ -33,9 +39,17 @@ Programma → API Arduino / MicroPython → periferica GPIO → resistenza → L
 
 Il LED si accende perché scorre corrente nel circuito esterno. Un valore 1 nella RAM non produce luce da solo: occorre configurare il GPIO e realizzare un circuito chiuso. La CPU decide il comando, la periferica mantiene il livello e l’alimentazione fornisce energia.
 
+![Percorso dal programma al LED attraverso API, registro GPIO, pin e resistenza](img/01-01-dal-sorgente-al-pin.svg)
+
+*Figura 2 – il comando nasce nel software, la periferica tiene il livello, la luce richiede un circuito chiuso.*
+
 ### Avvio, esecuzione e riavvio
 
 Dopo un riavvio il firmware riparte. `setup()` in Arduino e le istruzioni iniziali di `main.py` ricreano lo stato del programma. I dati ordinari in RAM non sono un archivio permanente. Un file nella Flash può restare disponibile, ma una variabile non viene automaticamente salvata in quel file.
+
+![Contenuto di Flash e RAM prima e dopo un riavvio](img/01-01-flash-e-ram-al-riavvio.svg)
+
+*Figura 3 – dopo un riavvio la Flash conserva programma e file, la RAM riparte da zero.*
 
 L’ESP32 può ospitare più attività software e diverse periferiche; in queste lezioni scriviamo un solo flusso applicativo. Avere hardware capace di lavorare in parallelo non rende automaticamente concorrente ogni istruzione del nostro programma.
 

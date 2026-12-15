@@ -1,5 +1,7 @@
 # Ingressi digitali, pull-up e pull-down
 
+> Un ingresso digitale osserva una tensione: la guida mostra perché un pin lasciato flottante dà letture casuali e come le resistenze di pull-up e pull-down fissano lo stato di riposo. Confronta i collegamenti attivi bassi e attivi alti e spiega come orientare i quattro terminali del pulsante.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: esercitazioni 01 e 02. Obiettivi: leggere un pulsante, evitare ingressi flottanti e confrontare collegamenti attivi bassi e attivi alti.
@@ -11,6 +13,10 @@ Prerequisiti: esercitazioni 01 e 02. Obiettivi: leggere un pulsante, evitare ing
 Un GPIO configurato come ingresso rileva un livello senza imporlo come farebbe un’uscita. La sua **alta impedenza** significa che assorbe poca corrente. Questo è utile per non alterare troppo il circuito osservato, ma un ingresso scollegato può assumere tensioni variabili per effetto di disturbi: è un ingresso **flottante**.
 
 Un contatto aperto, da solo, non stabilisce necessariamente uno zero logico. Occorre una resistenza che dia al nodo un livello definito quando il pulsante non collega altro.
+
+![Tensione di un ingresso flottante confrontata con un ingresso con pull-up](img/03-01-flottante-e-pull-up.svg)
+
+*Figura 1 – senza resistenza di pull l’ingresso non ha un livello definito; con il pull-up resta a 3,3 V finché non si preme.*
 
 ### Pull-up: riposo alto, pressione bassa
 
@@ -27,11 +33,19 @@ Una resistenza di **pull-down** collega il nodo a massa. Nel secondo esempio usi
 | Pull-up interno | INPUT_PULLUP / Pin.PULL_UP | 1 | 0 | lettura == 0 |
 | Pull-down esterno 10 kΩ | INPUT / Pin.IN | 0 | 1 | lettura == 1 |
 
+![Schemi del pulsante con pull-up interno e con pull-down esterno da 10 kΩ](img/03-01-pull-up-e-pull-down.svg)
+
+*Figura 2 – pull-up interno (attivo basso) e pull-down esterno da 10 kΩ (attivo alto) sul GPIO 23.*
+
 Il LED deve accendersi durante la pressione in entrambi i casi. Per ottenere lo stesso risultato visibile occorre cambiare sia collegamenti sia interpretazione della lettura.
 
 ### I quattro terminali del pulsante
 
 Il pulsante Wokwi ha due contatti, ciascuno riportato su due terminali: `1.l`/`1.r` e `2.l`/`2.r`. La pressione unisce il gruppo 1 al gruppo 2. Usa un terminale per ciascun gruppo; collegarne due dello stesso gruppo produrrebbe una connessione permanente. Il [riferimento Wokwi](https://docs.wokwi.com/parts/wokwi-pushbutton) mostra pin e attributi. Sul componente reale individua le coppie con una prova di continuità a circuito scollegato.
+
+![Terminali 1.l, 1.r, 2.l e 2.r del pulsante con un collegamento corretto e uno errato](img/03-01-terminali-pulsante.svg)
+
+*Figura 3 – i terminali 1.l e 1.r sono sempre uniti, come 2.l e 2.r: usa un terminale per gruppo.*
 
 ### Collegamento con l’architettura
 

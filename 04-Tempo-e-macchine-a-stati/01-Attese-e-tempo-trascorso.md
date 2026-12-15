@@ -1,5 +1,7 @@
 # Attese e tempo trascorso
 
+> La guida confronta l’attesa bloccante con il controllo di una scadenza: invece di aspettare, il programma ricorda quando è successo qualcosa e verifica il tempo trascorso a ogni giro. Spiega anche come gestire il ritorno a zero del contatore dei millisecondi e il rapporto fra reattività e precisione.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: lampeggio, lettura del pulsante e misura temporale del debounce dell'esercitazione 03. Imparerai a distinguere attesa e controllo di una scadenza, e a mantenere disponibile il ciclo principale.
@@ -12,6 +14,10 @@ Prerequisiti: lampeggio, lettura del pulsante e misura temporale del debounce de
 
 Nell'[esempio bloccante](esempi/01_01-Attesa-bloccante/README.md) il programma legge il pulsante una volta, accende il LED rosso per 1 s e lo spegne per 1 s. Torna poi alla lettura: tra due campioni passano circa 2 s. Una pressione e un rilascio interamente compresi tra quei campioni possono passare inosservati. Inoltre il LED giallo conserva l'ultimo livello letto fino al campione successivo.
 
+![Diagramma temporale dell’esempio bloccante con una pressione persa fra due letture](img/04-01-attesa-bloccante.svg)
+
+*Figura 1 – con le attese bloccanti il pulsante viene letto ogni 2 s circa e una pressione breve si perde.*
+
 ### Ricordare quando, invece di aspettare
 
 La versione con [lampeggio senza lunghe attese](esempi/01_02-Lampeggio-non-bloccante/README.md) conserva due dati in RAM: il livello del LED e l'istante del suo ultimo cambiamento. Ogni giro legge il pulsante e controlla se è trascorso l'intervallo. Se non è trascorso, prosegue con le altre istruzioni.
@@ -22,6 +28,10 @@ La versione con [lampeggio senza lunghe attese](esempi/01_02-Lampeggio-non-blocc
 | Riferimento | `lastToggle` | Istante dell'ultimo cambiamento |
 | Durata | `INTERVAL_MS = 1000` | Intervallo da attendere fra due cambiamenti |
 | Tempo trascorso | `now - lastToggle` | Durata già passata, con le cautele sul tipo |
+
+![Schema di un giro del ciclo non bloccante](img/04-01-ciclo-non-bloccante.svg)
+
+*Figura 2 – ogni giro legge il contatore, controlla la scadenza e prosegue senza aspettarla.*
 
 Il contatore deriva dal riferimento temporale del sistema; la CPU controlla la condizione e aggiorna il GPIO. Non introduciamo un timer hardware dedicato o un interrupt scritto dall'utente.
 
@@ -58,6 +68,10 @@ Il LED parte spento. Il primo cambio arriva dopo 1000 ms: un secondo acceso e un
 Su ESP32 Arduino `unsigned long` è a 32 bit: `millis()` ricomincia dopo circa 49,7 giorni. Usa la sottrazione tra valori unsigned, non `now >= lastToggle + INTERVAL_MS`: la somma della scadenza può superare il massimo. La differenza funziona attraverso il ritorno a zero purché non si lasci passare un intero giro del contatore fra riferimento e controllo.
 
 Per ragionare a mano, immagina un contatore a 8 bit: il riferimento è 250 e il tempo corrente, dopo il ritorno a zero, è 14. La differenza modulo 256 è 20, non una durata negativa. Il timer reale è più ampio; l'idea è la stessa.
+
+![Contatore circolare a 8 bit con riferimento 250 e tempo corrente 14](img/04-01-contatore-8-bit.svg)
+
+*Figura 3 – da 250 a 14 passando per lo zero sono trascorsi 20 passi.*
 
 In MicroPython usa `ticks_diff(now, last_toggle)`, senza sottrarre o confrontare direttamente i tick. La differenza è valida soltanto se i due istanti distano meno di metà del periodo del contatore. I nostri intervalli sono brevi e il ciclo li controlla frequentemente. Se vuoi calcolare scadenze esplicite, la funzione dedicata è `ticks_add()`.
 

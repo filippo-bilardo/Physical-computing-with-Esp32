@@ -1,5 +1,7 @@
 # Scanner I²C
 
+> Uno scanner che prova gli indirizzi del bus I²C e stampa quelli che rispondono, attesi 0x3C per l’OLED e 0x77 per il BMP180. La scansione ripetuta aiuta a verificare il cablaggio prima di scrivere il resto del programma.
+
 ## Obiettivo e prerequisiti
 
 Rilevare BMP180 e OLED sul bus comune, distinguendo la presenza all’indirizzo dall’identità e dalla validità delle misure. Leggi la [guida associata](../../01-Bus-I2C-e-indirizzi.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

@@ -1,5 +1,7 @@
 # Dal potenziometro alle uscite
 
+> La guida usa il codice ADC per comandare le uscite: mappatura lineare, barra di tre LED divisa in zone con isteresi su più soglie, lampeggio a velocità variabile senza bloccare il programma. Si chiude confrontando la mappatura lineare nel tempo e nella frequenza e mostrando un primo uso del PWM per regolare la luminosità del LED.
+
 ## Obiettivi e prerequisiti
 
 **Prerequisiti:** guide [01](01-Potenziometro-e-ADC.md)–[04](04-Soglia-regolabile-e-isteresi.md); LED e resistenze del capitolo 02; temporizzazioni indipendenti del capitolo 04.
@@ -156,7 +158,7 @@ halfPeriodMs = 50000L / frequencyChz;   // 1000 ms / (2 · f), con f in cHz
 
 ### Oltre i 50 Hz: verso il PWM
 
-Se il semiperiodo scende a pochi millisecondi, l'occhio non distingue più i singoli lampi: il LED sembra acceso fisso, con luminosità ridotta. È la **persistenza della visione**, e la sfrutta il **PWM** (*Pulse Width Modulation*) per regolare la luminosità, come vedrai nel [capitolo 06](../06-Output-analogici-e-DAC/README.md). Puoi provarlo nell'[esercizio 03](esercizi/03-Lampeggiatore-con-due-manopole/README.md), che regola anche il rapporto fra tempo acceso e periodo, il *duty cycle*.
+Se il semiperiodo scende a pochi millisecondi, l'occhio non distingue più i singoli lampi: il LED sembra acceso fisso, con luminosità ridotta. È la **persistenza della visione**, e la sfrutta il **PWM** (*Pulse Width Modulation*) per regolare la luminosità, come vedrai nel [capitolo 06](../06-Output-analogici-e-DAC/README.md). L'[esempio 05_03](esempi/05_03-Luminosita-con-potenziometro/README.md) ne dà un primo assaggio: la manopola regola la luminosità del LED. Puoi provarlo nell'[esercizio 03](esercizi/03-Lampeggiatore-con-due-manopole/README.md), che regola anche il rapporto fra tempo acceso e periodo, il *duty cycle*.
 
 ## Esempi commentati
 
@@ -189,6 +191,18 @@ if ticks_diff(now, last_toggle) >= half_period_ms:
     last_toggle = now
     led_on = not led_on
     led.value(1 if led_on else 0)
+```
+
+L'[esempio 05_03](esempi/05_03-Luminosita-con-potenziometro/README.md) usa lo stesso circuito per regolare la **luminosità** del LED. Il codice viene riscalato su 8 bit e affidato alla periferica PWM, che commuta il pin 5000 volte al secondo anche durante `delay()`:
+
+```cpp
+const int duty = (long)code * 255 / 4095;  // Da 0..4095 a 0..255.
+ledcWrite(LED_PIN, duty);
+```
+
+```text
+codice,duty,percentuale
+2048,127,49
 ```
 
 ## Buone pratiche e debug

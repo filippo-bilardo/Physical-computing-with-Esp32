@@ -1,5 +1,7 @@
 # Wokwi: simulare ESP32, con un’introduzione a Tinkercad
 
+> La guida mostra come usare Wokwi per simulare l’ESP32: interfaccia, diagramma, console e importazione degli esempi del corso in C++ e in MicroPython. Chiudono un accenno a Tinkercad Circuits e una riflessione su ciò che una simulazione può e non può verificare rispetto alla scheda reale.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01 e 02, nozioni di LED, resistenza e GPIO. Questa guida approfondisce la simulazione e può essere consultata durante la preparazione del primo programma della guida 03.
@@ -63,6 +65,10 @@ Questo estratto del diagramma unisce il GPIO del modello DevKit v1 alla resisten
 
 Nel programma il numero del GPIO è **18**; per questo modello Wokwi il terminale del diagramma si chiama **D18**. Il nome del terminale dipende dal componente simulato, non da una regola universale per tutte le schede.
 
+![Corrispondenza fra LED_PIN nel codice, connessioni del diagram.json e circuito](img/01-06-codice-e-diagramma.svg)
+
+*Figura 1 – il GPIO 18 del codice corrisponde al terminale D18 del diagramma.*
+
 Per cambiare un montaggio, arresta la simulazione, modifica i fili nell’editor o il JSON e verifica la corrispondenza col codice. I file forniti nel corso costituiscono un punto di partenza riproducibile: conserva una copia prima di sperimentare.
 
 ## Esempi commentati
@@ -99,6 +105,10 @@ Per una prima esplorazione apri la sezione Circuits di Tinkercad, scegli un’at
 ## Limiti della simulazione e debug
 
 Wokwi permette di studiare il programma e le periferiche supportate, ma il comportamento analogico, le tolleranze, l’alimentazione e i consumi richiedono prove reali. In particolare il [drive strength](../02-Uscite-digitali-e-LED/04-Drive-strength-dei-GPIO.md) non va valutato dalla sola luminosità simulata.
+
+![Che cosa verifica Wokwi e che cosa richiede la scheda reale](img/01-06-simulazione-e-realta.svg)
+
+*Figura 2 – la simulazione verifica programma e collegamenti; l’elettronica reale va provata sulla scheda.*
 
 | Sintomo | Controllo |
 | --- | --- |

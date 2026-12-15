@@ -1,5 +1,7 @@
 # Polling, stato e fronti
 
+> La guida spiega come leggere periodicamente un ingresso (polling) e perché "se premuto, inverti il LED" non funziona. Introduce la lettura precedente per riconoscere i fronti, cioè gli eventi, distinguendoli dai livelli, e mostra ciò che un campionamento periodico può perdere.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 01, variabili booleane e condizioni. Obiettivi: distinguere livello ed evento, usare una lettura precedente e comprendere cosa può sfuggire a un campionamento periodico.
@@ -12,9 +14,17 @@ Il **polling** è la lettura ripetuta di una periferica da parte del programma. 
 
 Un **livello** descrive lo stato rilevato in un momento. Un **fronte** descrive un cambiamento fra due letture: 1 → 0 è un fronte di discesa, 0 → 1 un fronte di salita. Con il nostro pull-up, la pressione corrisponde alla discesa e il rilascio alla salita.
 
+![Andamento del pulsante con campioni ogni 10 ms, fronti di discesa e salita e un impulso perso](img/03-02-livelli-e-fronti.svg)
+
+*Figura 1 – il programma vede solo i campioni: i fronti si riconoscono al campione successivo, un impulso fra due campioni si perde.*
+
 ### Perché non basta “se premuto, inverti il LED”
 
 Se invertissimo il LED ogni volta che il tasto risulta premuto, una pressione di due secondi potrebbe produrre centinaia di inversioni. Per eseguire una sola azione sul nuovo evento dobbiamo confrontare presente e passato.
+
+![Confronto fra reazione al livello e reazione al fronte durante una pressione lunga](img/03-02-livello-o-fronte.svg)
+
+*Figura 2 – reagire al livello inverte il LED a ogni giro; reagire al fronte lo inverte una sola volta.*
 
 | Lettura precedente | Lettura attuale | Interpretazione con pull-up |
 | --- | --- | --- |

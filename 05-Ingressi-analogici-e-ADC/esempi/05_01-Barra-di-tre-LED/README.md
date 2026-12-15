@@ -1,5 +1,7 @@
 # Barra di tre LED
 
+> Un indicatore a barra: uno, due o tre LED si accendono in base alla posizione del potenziometro. Ogni soglia ha un’isteresi di 40 codici e il programma stampa solo i cambiamenti di livello.
+
 ## Obiettivo e prerequisiti
 
 Accendere uno, due o tre LED in base alla posizione del potenziometro, con un'isteresi di 40 codici su ogni soglia. Leggi prima la [guida associata](../../05-Dal-potenziometro-alle-uscite.md) e, se non l'hai ancora fatto, la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

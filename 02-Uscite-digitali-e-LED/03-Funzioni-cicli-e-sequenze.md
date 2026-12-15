@@ -1,5 +1,7 @@
 # Funzioni, cicli e sequenze luminose
 
+> La guida sostituisce le istruzioni ripetute con i dati: i GPIO dei LED raccolti in un array, letti con un ciclo e comandati da una funzione con un compito preciso. Il risultato è una sequenza luminosa più breve da scrivere e più facile da modificare.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 02 e nozioni iniziali di funzioni. Obiettivi: usare una collezione di GPIO, indicizzare correttamente i dati e separare una funzione di comando dalla sequenza temporale.
@@ -18,11 +20,19 @@ L’**indice** è la posizione nella collezione e parte da zero. Per tre element
 | 1 | 19 | Giallo |
 | 2 | 21 | Verde |
 
+![Corrispondenza fra indice, valore di LED_PINS e colore del LED](img/02-03-indici-e-gpio.svg)
+
+*Figura 1 – l’indice seleziona la posizione, il valore è il numero del GPIO; l’indice 3 è fuori dall’array.*
+
 ### Una funzione con un compito preciso
 
 `showOnly(selected)` / `show_only(selected)` riceve l’indice da accendere. Prima spegne tutti i LED, poi accende quello selezionato. La **precondizione**, cioè la condizione necessaria prima della chiamata, è che l’indice sia valido. Il codice didattico non valida input esterni: il ciclo interno garantisce indici da 0 a 2.
 
 La funzione non aspetta: decide soltanto le uscite. Il ciclo principale sceglie l’ordine, stampa l’indice e aspetta. Questa separazione consente di cambiare ordine e durata senza riscrivere il controllo di ciascun pin.
+
+![Diagramma temporale della sequenza di tre LED con passi di 300 ms](img/02-03-sequenza-tre-led.svg)
+
+*Figura 2 – la sequenza dell’esempio 03_01: un LED per volta, 300 ms ciascuno.*
 
 ### Come leggere i cicli
 

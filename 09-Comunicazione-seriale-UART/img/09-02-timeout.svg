@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 260" width="940" height="260" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Timeout fra i byte di una riga">
+<title>Timeout fra i byte di una riga</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="940" height="260" fill="#ffffff"/>
+<text x="140.0" y="64.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Byte in arrivo</text>
+<rect x="150.0" y="40.0" width="770.0" height="38.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="150.0" y="43.0" width="15.4" height="32.0" rx="3" fill="#257de0" stroke="none" stroke-width="0"/>
+<rect x="766.0" y="43.0" width="10.3" height="32.0" rx="3" fill="#257de0" stroke="none" stroke-width="0"/>
+<text x="140.0" y="116.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Ricevitore</text>
+<rect x="150.0" y="92.0" width="770.0" height="38.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="150.0" y="95.0" width="272.1" height="32.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<text x="286.0" y="115.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">accumulo</text>
+<rect x="422.1" y="95.0" width="354.2" height="32.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<text x="599.2" y="115.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">scarto (timeout)</text>
+<rect x="776.3" y="95.0" width="143.7" height="32.0" rx="3" fill="#2fb344" stroke="none" stroke-width="0"/>
+<text x="848.1" y="115.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">pronto</text>
+<text x="140.0" y="168.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Risposta</text>
+<rect x="150.0" y="144.0" width="770.0" height="38.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="776.3" y="147.0" width="143.7" height="32.0" rx="3" fill="#2fb344" stroke="none" stroke-width="0"/>
+<text x="848.1" y="167.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ERR TIMEOUT</text>
+<line x1="150.0" y1="190.0" x2="920.0" y2="190.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="150.0" y1="190.0" x2="150.0" y2="195.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="150.0" y="210.0" font-size="12" fill="#666666" text-anchor="middle">0 ms</text>
+<line x1="278.3" y1="190.0" x2="278.3" y2="195.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="278.3" y="210.0" font-size="12" fill="#666666" text-anchor="middle">500 ms</text>
+<line x1="406.7" y1="190.0" x2="406.7" y2="195.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="406.7" y="210.0" font-size="12" fill="#666666" text-anchor="middle">1000 ms</text>
+<line x1="535.0" y1="190.0" x2="535.0" y2="195.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="535.0" y="210.0" font-size="12" fill="#666666" text-anchor="middle">1500 ms</text>
+<line x1="663.3" y1="190.0" x2="663.3" y2="195.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="663.3" y="210.0" font-size="12" fill="#666666" text-anchor="middle">2000 ms</text>
+<line x1="791.7" y1="190.0" x2="791.7" y2="195.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="791.7" y="210.0" font-size="12" fill="#666666" text-anchor="middle">2500 ms</text>
+<line x1="920.0" y1="190.0" x2="920.0" y2="195.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="920.0" y="210.0" font-size="12" fill="#666666" text-anchor="middle">3000 ms</text>
+<text x="171.4" y="63.0" font-size="11" fill="#191919" text-anchor="start">L E D (frammento)</text>
+<text x="760.0" y="63.0" font-size="11" fill="#191919" text-anchor="end" font-weight="bold">LF</text>
+<line x1="165.4" y1="30.0" x2="422.1" y2="30.0" stroke="#191919" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="165.4" y1="24.0" x2="165.4" y2="36.0" stroke="#191919" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="422.1" y1="24.0" x2="422.1" y2="36.0" stroke="#191919" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="293.7" y="24.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="bold">1000 ms senza byte</text>
+<text x="20.0" y="245.0" font-size="12" fill="#666666" text-anchor="start">Allo scadere la riga è solo marcata da scartare: l’errore parte quando arriva il LF. Senza LF il ricevitore resta in scarto.</text>
+</svg>

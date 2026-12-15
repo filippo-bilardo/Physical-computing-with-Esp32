@@ -1,5 +1,7 @@
 # Eco dei byte su UART2
 
+> La scheda restituisce su UART2 gli stessi byte che riceve da un terminale collegato con un adattatore USB-UART. È la prova più semplice del collegamento: trasporta byte, ma non interpreta ancora comandi.
+
 ## Obiettivo e prerequisiti
 
 Restituire gli stessi byte ricevuti su UART2, distinguendo il trasporto dei byte da un protocollo a comandi. Consulta la [guida associata](../../01-UART-collegamenti-e-loopback.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

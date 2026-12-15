@@ -1,5 +1,7 @@
 # Temperatura dal BMP180
 
+> Il driver locale del BMP180 legge la temperatura compensata in decimi di °C circa una volta al secondo. Se il sensore non risponde o i dati non sono validi, il programma stampa ERR BMP180 invece di una temperatura falsa.
+
 ## Obiettivo e prerequisiti
 
 Leggere la temperatura compensata in decimi di °C e segnalarne l’assenza senza trasformare l’errore in una temperatura falsa. Leggi la [guida associata](../../02-Registri-e-temperatura-BMP180.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

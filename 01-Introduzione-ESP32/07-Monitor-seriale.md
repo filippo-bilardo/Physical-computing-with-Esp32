@@ -1,5 +1,7 @@
 # Il monitor seriale
 
+> Il monitor seriale è la finestra di dialogo fra computer e scheda. La guida spiega come aprirlo in Arduino IDE, Thonny e Wokwi, come scegliere la velocità corretta, come inviare comandi alla scheda e come trasformare i valori stampati in un grafico con il plotter.
+
 ## Obiettivi e prerequisiti
 
 **Prerequisiti:** [guida 04](04-Arduino-IDE-e-DOIT-DevKit-V1.md) (Arduino IDE e scheda DEVKIT V1), [guida 05](05-Driver-USB-seriale.md) (driver USB-seriale) e un primo programma caricato.

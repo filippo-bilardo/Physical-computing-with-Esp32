@@ -1,5 +1,7 @@
 # Cinque livelli DAC
 
+> Il DAC del GPIO 25 produce in sequenza cinque livelli, da 0 a 255, ciascuno mantenuto per 2 s. Con il multimetro si confronta la tensione comandata con quella misurata.
+
 ## Obiettivo e prerequisiti
 
 Impostare cinque codici sul DAC e misurare la tensione, distinguendo valore comandato e valore reale. Leggi la [guida associata](../../01-Uscite-analogiche-PWM-e-DAC.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

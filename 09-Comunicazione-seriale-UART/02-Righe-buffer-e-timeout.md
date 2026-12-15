@@ -1,5 +1,7 @@
 # Righe, buffer e timeout
 
+> I byte non arrivano necessariamente tutti insieme. La guida costruisce un ricevitore che ricompone le righe terminate da LF in un buffer di dimensione limitata, scarta le righe troppo lunghe, non ASCII o interrotte da un timeout e risponde con un solo errore per riga.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 01, stringhe e stato in RAM. Imparerai a ricomporre un comando arrivato in più parti, limitare l’occupazione del buffer e riprendere dopo una riga errata.
@@ -9,6 +11,10 @@ Prerequisiti: guida 01, stringhe e stato in RAM. Imparerai a ricomporre un coman
 ### I byte non arrivano necessariamente tutti insieme
 
 Una scrittura del terminale può essere letta in più parti; due scritture possono essere già accodate nello stesso buffer. Non usare una singola `read()` come se fosse automaticamente un messaggio completo. Il [ricevitore a righe](esempi/02_01-Comandi-LED/README.md) accumula byte fino a **LF**, ASCII 10, rappresentato da `\n`.
+
+![Il comando LED 1 arriva in tre letture e viene ricomposto nel buffer della riga](img/09-02-riga-a-pezzi.svg)
+
+*Figura 1 – il comando arriva in tre letture; il ricevitore lo esegue solo al LF.*
 
 Accettiamo anche un unico CR immediatamente prima di LF, cioè CRLF. Un CR all'interno della riga è un errore, non uno spazio da cancellare. Sono ammessi caratteri ASCII stampabili, con comandi maiuscoli e spazi esatti. Le righe vuote vengono ignorate.
 
@@ -29,7 +35,15 @@ La CPU riceve in polling al massimo 32 byte per giro; la periferica UART e i buf
 
 Dopo un errore, il ricevitore non esegue la coda come un altro comando. Se una riga troppo lunga termina con `LED 1`, quel suffisso non deve accendere il LED. Il primo errore rilevato resta associato alla riga fino a LF; lì viene inviata una sola risposta e il parser si ripristina.
 
+![Diagramma a stati del ricevitore con accumulo e scarto](img/09-02-stati-ricevitore.svg)
+
+*Figura 2 – i due stati del ricevitore: dopo un errore si scarta fino al LF.*
+
 Il timeout misura l'inattività fra byte di una riga parziale. Non si usa un lungo delay di un secondo. Allo scadere il parser marca la riga da scartare; **l'errore è trasmesso quando arriva LF**, non appena scade il tempo. Se non arriva mai LF, non arriva neppure la risposta e il ricevitore rimane in scarto. Per risincronizzare invia LF, attendi l'errore e poi invia un nuovo comando.
+
+![Diagramma temporale del timeout di 1000 ms con risposta ERR TIMEOUT al LF](img/09-02-timeout.svg)
+
+*Figura 3 – il timeout marca la riga da scartare; ERR TIMEOUT parte solo quando arriva il LF.*
 
 I file locali `line_receiver.h` e `line_receiver.py` implementano queste regole. Puoi iniziare dal main, che riceve soltanto righe complete già validate.
 

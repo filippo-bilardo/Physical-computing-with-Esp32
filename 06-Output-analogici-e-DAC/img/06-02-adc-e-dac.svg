@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Riscalatura da ADC a DAC">
+<title>Riscalatura da ADC a DAC</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="880" height="400" fill="#ffffff"/>
+<line x1="90.0" y1="280.0" x2="510.0" y2="280.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="219.8" x2="510.0" y2="219.8" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="159.5" x2="510.0" y2="159.5" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="99.3" x2="510.0" y2="99.3" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="40.0" x2="510.0" y2="40.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="280.0" x2="510.0" y2="280.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="40.0" x2="90.0" y2="280.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="280.0" x2="90.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="90.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="195.0" y1="280.0" x2="195.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="195.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">1024</text>
+<line x1="300.1" y1="280.0" x2="300.1" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="300.1" y="300.0" font-size="12" fill="#666666" text-anchor="middle">2048</text>
+<line x1="405.1" y1="280.0" x2="405.1" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="405.1" y="300.0" font-size="12" fill="#666666" text-anchor="middle">3072</text>
+<line x1="510.0" y1="280.0" x2="510.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="510.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">4095</text>
+<text x="82.0" y="284.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<text x="82.0" y="223.8" font-size="12" fill="#666666" text-anchor="end">64</text>
+<text x="82.0" y="163.5" font-size="12" fill="#666666" text-anchor="end">128</text>
+<text x="82.0" y="103.3" font-size="12" fill="#666666" text-anchor="end">192</text>
+<text x="82.0" y="44.0" font-size="12" fill="#666666" text-anchor="end">255</text>
+<text x="510.0" y="320.0" font-size="12" fill="#666666" text-anchor="end">codice ADC (12 bit)</text>
+<text x="90.0" y="28.0" font-size="12" fill="#666666" text-anchor="start">codice DAC (8 bit)</text>
+<polyline points="90.0,280.0 510.0,40.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.0" cy="280.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="100.0" y="258.0" font-size="12" fill="#191919" text-anchor="start">0 → 0</text>
+<circle cx="300.1" cy="160.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="288.1" y="150.5" font-size="12" fill="#191919" text-anchor="end">2048 → 127</text>
+<circle cx="510.0" cy="40.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="498.0" y="30.0" font-size="12" fill="#191919" text-anchor="end">4095 → 255</text>
+<line x1="600.0" y1="280.0" x2="840.0" y2="280.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="600.0" y1="232.0" x2="840.0" y2="232.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="600.0" y1="184.0" x2="840.0" y2="184.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="600.0" y1="136.0" x2="840.0" y2="136.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="600.0" y1="88.0" x2="840.0" y2="88.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="600.0" y1="40.0" x2="840.0" y2="40.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="600.0" y1="280.0" x2="840.0" y2="280.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="600.0" y1="40.0" x2="600.0" y2="280.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="600.0" y1="280.0" x2="600.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="600.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">2000</text>
+<line x1="720.0" y1="280.0" x2="720.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="720.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">2050</text>
+<line x1="840.0" y1="280.0" x2="840.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="840.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">2100</text>
+<text x="592.0" y="284.0" font-size="12" fill="#666666" text-anchor="end">122</text>
+<text x="592.0" y="236.0" font-size="12" fill="#666666" text-anchor="end">124</text>
+<text x="592.0" y="188.0" font-size="12" fill="#666666" text-anchor="end">126</text>
+<text x="592.0" y="140.0" font-size="12" fill="#666666" text-anchor="end">128</text>
+<text x="592.0" y="92.0" font-size="12" fill="#666666" text-anchor="end">130</text>
+<text x="592.0" y="44.0" font-size="12" fill="#666666" text-anchor="end">132</text>
+<text x="840.0" y="320.0" font-size="12" fill="#666666" text-anchor="end">codice ADC (zoom)</text>
+<polyline points="600.0,232.0 619.2,232.0 619.2,208.0 657.6,208.0 657.6,184.0 696.0,184.0 696.0,160.0 734.4,160.0 734.4,136.0 772.8,136.0 772.8,112.0 811.2,112.0 811.2,88.0 840.0,88.0" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="720.0" y="345.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">circa 16 codici ADC</text>
+<text x="720.0" y="361.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">per ogni codice DAC</text>
+<text x="90.0" y="388.0" font-size="12" fill="#666666" text-anchor="start">codice_DAC = codice_ADC × 255 / 4095, con divisione intera: 2048 dà 127, non 128.</text>
+</svg>

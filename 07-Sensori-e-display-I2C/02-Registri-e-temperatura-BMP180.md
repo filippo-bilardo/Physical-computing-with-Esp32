@@ -1,5 +1,7 @@
 # Registri e temperatura del BMP180
 
+> La guida spiega la differenza fra indirizzo del dispositivo e registro interno, usando il BMP180. Segue la sequenza del driver fornito (identificativo, coefficienti di calibrazione, conversione, lettura del dato grezzo, compensazione) e mostra come segnalare gli errori senza inventare una temperatura.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 01 e scala delle misure. Imparerai a distinguere indirizzo del dispositivo e registro, avviare una conversione e usare i coefficienti di calibrazione.
@@ -20,11 +22,19 @@ Il BMP180 è un sensore di pressione che misura anche la temperatura del proprio
 
 Per una lettura di registro, il controller comunica prima quale registro vuole leggere e poi acquisisce i byte. Un indirizzo o una dimensione errati possono restituire byte senza il significato desiderato.
 
+![Sequenza di byte per leggere i registri 0xF6 e 0xF7 del BMP180](img/07-02-lettura-registro.svg)
+
+*Figura 1 – leggere un registro richiede due fasi: scrivere il numero del registro, poi leggere i byte.*
+
 ### Dal dato grezzo alla temperatura compensata
 
 UT non è una temperatura in gradi. Il driver locale applica la compensazione Bosch usando i coefficienti del singolo sensore. La divisione intera con valori negativi richiede attenzione: C++ tronca verso zero, mentre `//` in Python arrotonda verso il basso. Il modulo Python riproduce esplicitamente il comportamento del calcolo C++.
 
 I file `bmp180_temperature.h` e `bmp180_temperature.py` sono forniti negli esempi: puoi usare l'interfaccia prima di studiarne tutti i passaggi. Non serve installare una libreria BMP085/BMP180 esterna. Il driver legge ID e coefficienti, avvia la conversione, attende **5 ms** e restituisce un intero in decimi di °C. Questa piccola attesa è sincrona; il polling a un secondo non rende ogni operazione non bloccante.
+
+![Passi del driver BMP180 dall’identificativo alla temperatura in decimi di grado](img/07-02-sequenza-misura.svg)
+
+*Figura 2 – i passi del driver locale, dall’identificativo alla temperatura compensata.*
 
 ### Errore e validità del dato
 

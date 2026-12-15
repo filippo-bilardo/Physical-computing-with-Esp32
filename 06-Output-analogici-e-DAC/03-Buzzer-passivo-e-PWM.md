@@ -1,5 +1,7 @@
 # Buzzer passivo e PWM
 
+> La guida usa il PWM per generare un tono con un piezo passivo collegato tramite una resistenza. Distingue frequenza, duty cycle e durata del suono e spiega perché un’onda quadra, ricca di armoniche, ha un timbro diverso da una sinusoide.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 01, frequenza e temporizzazioni. Riprodurrai un tono con un piccolo piezo passivo e distinguerai frequenza, duty cycle e durata del suono.
@@ -16,11 +18,23 @@ Un **buzzer attivo** contiene un oscillatore: alimentandolo emette il proprio su
 | Altro capo della resistenza | Positivo del piezo |
 | Negativo del piezo | GND |
 
+![GPIO 18, resistenza da 1 kΩ, piezo passivo e GND](img/06-03-collegamento-piezo.svg)
+
+*Figura 1 – il piezo passivo con la resistenza da 1 kΩ in serie.*
+
 La resistenza limita i transitori di carica del piezo e può ridurre il volume. Non determina una corrente continua costante: il piezo è prevalentemente capacitivo. Verifica il componente reale e non attribuire al circuito una potenza audio non misurata.
 
 ### Frequenza, durata e timbro
 
 Il tono dell’[esempio](esempi/03_01-Buzzer-con-PWM/README.md) è a 440 Hz, circa la nota LA4. Il periodo vale `1/440 ≈ 2,27 ms`; con duty vicino al 50% le due semionde durano circa 1,14 ms ciascuna. Il segnale rettangolare contiene armoniche: il timbro non è quello di una sinusoide pura.
+
+![Onda quadra a 440 Hz e alternanza di un secondo di tono e uno di silenzio](img/06-03-tono-440-hz.svg)
+
+*Figura 2 – in alto il dettaglio dell’onda a 440 Hz, in basso l’alternanza di suono e silenzio dell’esempio.*
+
+![Spettro di un’onda quadra a 440 Hz con le armoniche dispari](img/06-03-armoniche.svg)
+
+*Figura 3 – un’onda quadra contiene anche le armoniche dispari: per questo il suono è “ruvido”.*
 
 Un timer hardware genera le commutazioni. Il programma gestisce soltanto l’alternanza di un secondo di suono e uno di silenzio. Non bisogna alternare digitalWrite() con attese di mezzo periodo: così la CPU resterebbe impegnata nella generazione di ogni ciclo.
 

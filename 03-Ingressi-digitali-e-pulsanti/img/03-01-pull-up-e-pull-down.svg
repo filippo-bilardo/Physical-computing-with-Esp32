@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Pull-up interno e pull-down esterno">
+<title>Pull-up interno e pull-down esterno</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="920" height="370" fill="#ffffff"/>
+<text x="30.0" y="30.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">Pull-up interno · attivo basso</text>
+<rect x="30" y="50" width="230" height="230" rx="10" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="45.0" y="72.0" font-size="12" fill="#257de0" text-anchor="start" font-weight="bold">ESP32</text>
+<line x1="108.0" y1="100.0" x2="132.0" y2="100.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<text x="120.0" y="92.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">3,3 V</text>
+<polyline points="120.0,100.0 120.0,115.0 111.0,118.8 129.0,126.2 111.0,133.8 129.0,141.2 111.0,148.8 129.0,156.2 120.0,160.0 120.0,175.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136.0" y="141.5" font-size="12" fill="#666666" text-anchor="start">pull-up interna</text>
+<line x1="120.0" y1="175.0" x2="120.0" y2="195.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="120.0" cy="195.0" r="3.5" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="120.0" y1="195.0" x2="260.0" y2="195.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="260.0" cy="195.0" r="5.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<text x="270.0" y="185.0" font-size="12" fill="#191919" text-anchor="start" font-weight="bold">GPIO 23</text>
+<line x1="265.0" y1="195.0" x2="360.0" y2="195.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="360.0" y1="195.0" x2="360.0" y2="213.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="360.0" y1="237.0" x2="360.0" y2="255.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="360.0" cy="213.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="360.0" cy="237.0" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="360.0" y1="237.0" x2="344.0" y2="217.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="360.0" y1="255.0" x2="360.0" y2="265.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="348.0" y1="265.0" x2="372.0" y2="265.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="352.0" y1="270.0" x2="368.0" y2="270.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="356.0" y1="275.0" x2="364.0" y2="275.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="378.0" y="228.0" font-size="12" fill="#666666" text-anchor="start">pulsante</text>
+<text x="30.0" y="315.0" font-size="13" fill="#191919" text-anchor="start">rilasciato → 1 · premuto → 0</text>
+<text x="30.0" y="337.0" font-size="13" fill="#191919" text-anchor="start">INPUT_PULLUP / Pin.PULL_UP</text>
+<text x="480.0" y="30.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">Pull-down esterno 10 kΩ · attivo alto</text>
+<rect x="480" y="50" width="150" height="230" rx="10" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="495.0" y="72.0" font-size="12" fill="#257de0" text-anchor="start" font-weight="bold">ESP32</text>
+<text x="495.0" y="100.0" font-size="12" fill="#666666" text-anchor="start">nessun pull</text>
+<text x="495.0" y="116.0" font-size="12" fill="#666666" text-anchor="start">interno</text>
+<circle cx="630.0" cy="195.0" r="5.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<text x="620.0" y="185.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">GPIO 23</text>
+<line x1="635.0" y1="195.0" x2="760.0" y2="195.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="760.0" cy="195.0" r="3.5" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="748.0" y1="100.0" x2="772.0" y2="100.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<text x="760.0" y="92.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">3V3</text>
+<line x1="760.0" y1="100.0" x2="760.0" y2="128.5" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="760.0" y1="166.5" x2="760.0" y2="195.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="760.0" cy="128.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<circle cx="760.0" cy="166.5" r="3.0" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="760.0" y1="166.5" x2="744.0" y2="132.5" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<text x="778.0" y="150.0" font-size="12" fill="#666666" text-anchor="start">pulsante</text>
+<polyline points="760.0,195.0 760.0,210.0 751.0,213.8 769.0,221.2 751.0,228.8 769.0,236.2 751.0,243.8 769.0,251.2 760.0,255.0 760.0,270.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="776.0" y="236.5" font-size="12" fill="#666666" text-anchor="start">10 kΩ</text>
+<line x1="760.0" y1="270.0" x2="760.0" y2="280.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="748.0" y1="280.0" x2="772.0" y2="280.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="752.0" y1="285.0" x2="768.0" y2="285.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="756.0" y1="290.0" x2="764.0" y2="290.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="480.0" y="315.0" font-size="13" fill="#191919" text-anchor="start">rilasciato → 0 · premuto → 1</text>
+<text x="480.0" y="337.0" font-size="13" fill="#191919" text-anchor="start">INPUT / Pin.IN</text>
+</svg>

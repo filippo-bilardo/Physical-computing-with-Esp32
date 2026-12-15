@@ -1,5 +1,7 @@
 # Rilevamento del fronte senza debounce
 
+> Il programma confronta la lettura attuale con quella precedente per riconoscere il momento della pressione, invece del semplice stato. Senza debounce, il conteggio delle pressioni mostra gli effetti dei rimbalzi del contatto.
+
 ## Obiettivo e prerequisiti
 
 Distinguere pressione mantenuta e nuovo fronte di pressione, osservando i limiti della lettura grezza. Leggi prima la [guida associata](../../02-Polling-stato-e-fronti.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

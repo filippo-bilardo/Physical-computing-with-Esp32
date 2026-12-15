@@ -1,5 +1,7 @@
 # Protocollo LED e ADC
 
+> Il progetto del capitolo: un protocollo testuale a richiesta e risposta per comandare il LED e leggere il potenziometro, con un client Python che dialoga con la scheda dal PC.
+
 ## Obiettivo e prerequisiti
 
 Comandare il LED e chiedere misure nuove del potenziometro mediante un protocollo ASCII richiesta/risposta e un client Python sul PC. Consulta la [guida associata](../../03-Protocollo-LED-e-misure.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

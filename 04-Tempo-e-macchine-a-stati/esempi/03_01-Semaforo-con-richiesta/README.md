@@ -1,5 +1,7 @@
 # Semaforo con richiesta pedonale
 
+> Un semaforo pedonale realizzato come macchina a stati: quattro stati temporizzati, un pulsante con debounce e una prenotazione della richiesta. Il programma stampa le transizioni e permette di confrontare il comportamento con la tabella della guida.
+
 ## Obiettivo e prerequisiti
 
 Integrare quattro stati temporizzati, una prenotazione e un pulsante con debounce di 30 ms. È un modello didattico: LED verde pedoni spento significa che non si attraversa. Leggi la [guida associata](../../03-Macchine-a-stati-e-semaforo.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

@@ -1,5 +1,7 @@
 # Loopback locale UART2
 
+> Un ponticello collega TX2 a RX2 della stessa scheda: il programma invia il byte A ogni secondo e controlla che torni entro 200 ms. La diagnostica viaggia su UART0, così si vede subito quando il ponticello manca.
+
 ## Obiettivo e prerequisiti
 
 Inviare il byte A su TX2 e rileggerlo sul proprio RX2 tramite un ponticello, con timeout di risposta e diagnostica separata su UART0. Consulta la [guida associata](../../01-UART-collegamenti-e-loopback.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

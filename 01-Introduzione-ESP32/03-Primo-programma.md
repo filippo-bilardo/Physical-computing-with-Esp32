@@ -1,5 +1,7 @@
 # Primo programma: LED lampeggiante
 
+> Il primo programma del corso: un LED con la sua resistenza, collegato a un GPIO, che lampeggia. La guida spiega la divisione fra configurazione iniziale e ciclo ripetuto, il legame fra tempo di accensione e periodo, e confronta la stessa soluzione in C++ e in MicroPython.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01 e 02, ambiente configurato. Obiettivi: montare un ramo LED, riconoscere configurazione e ciclo, modificare tempi e confrontare i due linguaggi.
@@ -12,11 +14,19 @@ La **tensione** è una differenza di potenziale tra due punti; la **corrente** �
 
 Per questa prova usa un LED rosso con resistenza da **330 Ω**: GPIO 18 → resistenza → anodo; catodo → GND. La resistenza può stare prima o dopo il LED purché sia nello stesso ramo in serie. Il suo dimensionamento sarà approfondito nell’esercitazione 02. Non eliminarla durante le prove.
 
+![Circuito: GPIO 18, resistenza da 330 Ω, LED rosso e GND](img/01-03-circuito-led.svg)
+
+*Figura 1 – il ramo del primo lampeggio: GPIO 18 → 330 Ω → anodo, catodo → GND.*
+
 Monta a USB scollegata. Verifica la sigla del GPIO sulla scheda, i collegamenti della breadboard e l’assenza di contatti accidentali. I livelli dei GPIO sono a 3,3 V: il pin 5V/VIN della scheda non è un livello logico da applicare ai GPIO. Usiamo un LED esterno per non dipendere dalla presenza e dal cablaggio del LED integrato.
 
 ### Configurare una volta, ripetere molte volte
 
 In Arduino `setup()` viene eseguita una volta all’avvio; il framework chiama `loop()` in continuazione. In MicroPython le istruzioni iniziali vengono eseguite in ordine e poi un `while True` ripete il corpo indefinitamente. `True` è il valore booleano vero.
+
+![Schema di flusso di setup e loop del lampeggio](img/01-03-setup-e-loop.svg)
+
+*Figura 2 – setup() configura una volta; loop() ripete accensione, attesa, spegnimento e attesa.*
 
 Le **costanti** assegnano un nome a valori che il programma non modifica. `const` esprime questa intenzione in C++; in Python i nomi maiuscoli sono una convenzione, non un vincolo imposto dal linguaggio. Sostituire 500 con un nome come `ON_MS` chiarisce l’unità di misura.
 
@@ -32,6 +42,10 @@ f = 1 / T, con T espresso in secondi
 ```
 
 Con 500 ms acceso e 500 ms spento, T = 1 s e f = 1 Hz. Con 200 ms acceso e 800 ms spento il periodo resta 1 s, ma il LED è acceso soltanto per il 20% del ciclo. I valori sono nominali: stampe e gestione del runtime aggiungono tempo.
+
+![Confronto fra lampeggio 500 + 500 ms e 200 + 800 ms](img/01-03-periodo.svg)
+
+*Figura 3 – stesso periodo di 1 s, frazione accesa del 50 % e del 20 %.*
 
 ### Architettura in azione
 

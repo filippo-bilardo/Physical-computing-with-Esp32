@@ -1,5 +1,7 @@
 # Display OLED e framebuffer
 
+> La guida spiega come un display OLED 128 × 64 viene disegnato in RAM, in un framebuffer da 1024 byte, e poi trasferito al pannello. Descrive le librerie C++ e il modulo MicroPython del corso e stima il tempo che il trasferimento richiede sul bus.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01–02. Imparerai a distinguere il disegno in RAM dal trasferimento al display, installare le dipendenze C++ e usare il modulo MicroPython fornito.
@@ -9,6 +11,10 @@ Prerequisiti: guide 01–02. Imparerai a distinguere il disegno in RAM dal trasf
 ### Un’immagine monocromatica in RAM
 
 Il display SSD1306 scelto ha 128 × 64 pixel a un bit per pixel. Il solo framebuffer occupa `128 × 64 / 8 = 1024 byte`, oltre agli oggetti e agli altri dati del programma. Cancellare o scrivere testo nel buffer non modifica automaticamente il pannello: serve il trasferimento esplicito.
+
+![Framebuffer 128 × 64 diviso in otto pagine, con un byte che rappresenta otto pixel in colonna](img/07-03-framebuffer.svg)
+
+*Figura 1 – il framebuffer: 8 pagine da 128 byte, ogni byte rappresenta 8 pixel verticali.*
 
 C++ usa Adafruit SSD1306 con Adafruit GFX e Adafruit BusIO. MicroPython usa il modulo locale **oled12864.py**, basato su `framebuf`, già incluso nel firmware. Questo driver didattico supporta SSD1306 I²C 128×64; non è un driver generico per SH1106, display SPI o pannelli 128×32.
 
@@ -25,6 +31,10 @@ Nell'[esempio completo](esempi/03_01-Testo-su-OLED/README.md) si ridisegnano qua
 ### Il costo della comunicazione
 
 Con 1024 byte e almeno nove impulsi di clock per byte, il solo contenuto richiede circa 92 ms a 100 kHz, più indirizzi e comandi. Un aggiornamento sincrono non è istantaneo. Non trasferire l'intero buffer in ogni giro del ciclo principale: qui un aggiornamento al secondo è sufficiente.
+
+![Passi di aggiornamento del display e tempo di trasferimento a 100 e 400 kHz](img/07-03-dal-buffer-al-pannello.svg)
+
+*Figura 2 – disegnare in RAM è rapido; il trasferimento del buffer richiede decine di millisecondi.*
 
 Il programma verifica la presenza del dispositivo. La libreria C++ `display()` non restituisce una conferma dell'immagine visualizzata: un ACK prima del trasferimento non prova che ogni byte successivo sia arrivato. Il driver MicroPython controlla le scritture e solleva `OSError`; nessuna delle due prove software sostituisce l'osservazione del pannello.
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Soglia regolata dal potenziometro">
+<title>Soglia regolata dal potenziometro</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="880" height="360" fill="#ffffff"/>
+<line x1="90.0" y1="250.0" x2="790.0" y2="250.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="200.0" x2="790.0" y2="200.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="150.0" x2="790.0" y2="150.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="100.0" x2="790.0" y2="100.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="50.0" x2="790.0" y2="50.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="260.0" x2="790.0" y2="260.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="40.0" x2="90.0" y2="260.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="260.0" x2="90.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="90.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="265.0" y1="260.0" x2="265.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="265.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">1024</text>
+<line x1="440.1" y1="260.0" x2="440.1" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="440.1" y="280.0" font-size="12" fill="#666666" text-anchor="middle">2048</text>
+<line x1="615.1" y1="260.0" x2="615.1" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="615.1" y="280.0" font-size="12" fill="#666666" text-anchor="middle">3072</text>
+<line x1="790.0" y1="260.0" x2="790.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="790.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">4095</text>
+<text x="82.0" y="254.0" font-size="12" fill="#666666" text-anchor="end">15</text>
+<text x="82.0" y="204.0" font-size="12" fill="#666666" text-anchor="end">20</text>
+<text x="82.0" y="154.0" font-size="12" fill="#666666" text-anchor="end">25</text>
+<text x="82.0" y="104.0" font-size="12" fill="#666666" text-anchor="end">30</text>
+<text x="82.0" y="54.0" font-size="12" fill="#666666" text-anchor="end">35</text>
+<text x="790.0" y="300.0" font-size="12" fill="#666666" text-anchor="end">codice ADC del potenziometro</text>
+<text x="90.0" y="28.0" font-size="12" fill="#666666" text-anchor="start">soglia (°C)</text>
+<polyline points="90.0,250.0 790.0,50.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.0" cy="250.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="100.0" y="228.0" font-size="12" fill="#191919" text-anchor="start">0 → 15,0 °C</text>
+<circle cx="440.1" cy="150.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="428.1" y="140.0" font-size="12" fill="#191919" text-anchor="end">2048 → 25,0 °C</text>
+<circle cx="790.0" cy="50.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="778.0" y="40.0" font-size="12" fill="#191919" text-anchor="end">4095 → 35,0 °C</text>
+<text x="90.0" y="325.0" font-size="12" fill="#666666" text-anchor="start">soglia_dC = 150 + codice_ADC × 200 / 4095 (divisione intera): da 15,0 a 35,0 °C.</text>
+<text x="90.0" y="343.0" font-size="12" fill="#666666" text-anchor="start">L’ADC può saturare vicino agli estremi: la soglia stampata fa fede, non la posizione della manopola.</text>
+</svg>

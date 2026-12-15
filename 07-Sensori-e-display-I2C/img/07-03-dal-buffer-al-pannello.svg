@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 300" width="940" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Dal buffer al pannello">
+<title>Dal buffer al pannello</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="940" height="300" fill="#ffffff"/>
+<rect x="20.0" y="40.0" width="200.0" height="66.0" rx="8" fill="#eaf2fc" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="120.0" y="68.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Pulisci</text>
+<text x="120.0" y="86.5" font-size="12" fill="#666666" text-anchor="middle">clearDisplay() · fill(0)</text>
+<rect x="256.0" y="40.0" width="200.0" height="66.0" rx="8" fill="#eaf2fc" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="356.0" y="68.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Scrivi nel buffer</text>
+<text x="356.0" y="86.5" font-size="12" fill="#666666" text-anchor="middle">print() · text()</text>
+<line x1="220.0" y1="73.0" x2="254.0" y2="73.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="492.0" y="40.0" width="200.0" height="66.0" rx="8" fill="#fdeee6" stroke="#f47230" stroke-width="1.5"/>
+<text x="592.0" y="68.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Trasferisci</text>
+<text x="592.0" y="86.5" font-size="12" fill="#666666" text-anchor="middle">display() · show()</text>
+<line x1="456.0" y1="73.0" x2="490.0" y2="73.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="728.0" y="40.0" width="200.0" height="66.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="828.0" y="68.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Pannello</text>
+<text x="828.0" y="86.5" font-size="12" fill="#666666" text-anchor="middle">mostra l’immagine</text>
+<line x1="692.0" y1="73.0" x2="726.0" y2="73.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="238.0" y="130.0" font-size="12" fill="#257de0" text-anchor="middle" font-weight="bold">operazioni in RAM: rapide</text>
+<text x="592.0" y="130.0" font-size="12" fill="#f47230" text-anchor="middle" font-weight="bold">≈ 92 ms a 100 kHz</text>
+<line x1="220.0" y1="235.0" x2="780.0" y2="235.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="220.0" y1="175.0" x2="220.0" y2="235.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="220.0" y1="235.0" x2="220.0" y2="240.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="220.0" y="255.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="360.0" y1="235.0" x2="360.0" y2="240.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="360.0" y="255.0" font-size="12" fill="#666666" text-anchor="middle">25</text>
+<line x1="500.0" y1="235.0" x2="500.0" y2="240.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="500.0" y="255.0" font-size="12" fill="#666666" text-anchor="middle">50</text>
+<line x1="640.0" y1="235.0" x2="640.0" y2="240.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="640.0" y="255.0" font-size="12" fill="#666666" text-anchor="middle">75</text>
+<line x1="780.0" y1="235.0" x2="780.0" y2="240.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="780.0" y="255.0" font-size="12" fill="#666666" text-anchor="middle">100</text>
+<text x="780.0" y="275.0" font-size="12" fill="#666666" text-anchor="end">tempo minimo per 1024 byte (ms)</text>
+<rect x="220.0" y="180.0" width="516.3" height="20.0" rx="3" fill="#f47230" stroke="none" stroke-width="0"/>
+<text x="210.0" y="195.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">100 kHz</text>
+<text x="742.3" y="195.0" font-size="12" fill="#191919" text-anchor="start">92,2 ms</text>
+<rect x="220.0" y="208.0" width="128.8" height="20.0" rx="3" fill="#257de0" stroke="none" stroke-width="0"/>
+<text x="210.0" y="223.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">400 kHz</text>
+<text x="354.8" y="223.0" font-size="12" fill="#191919" text-anchor="start">23,0 ms</text>
+<text x="20.0" y="290.0" font-size="12" fill="#666666" text-anchor="start">Stima: 1024 byte × 9 impulsi di clock; indirizzi e comandi allungano il tempo. Il corso usa 100 kHz.</text>
+</svg>

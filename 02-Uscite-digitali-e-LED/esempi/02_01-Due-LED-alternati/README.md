@@ -1,5 +1,7 @@
 # Due LED alternati
 
+> Due LED, ciascuno sul proprio GPIO, che si accendono alternativamente. L’esempio mostra come gestire due uscite indipendenti e come l’ordine delle istruzioni determina le combinazioni che compaiono, anche solo per un istante.
+
 ## Obiettivo e prerequisiti
 
 Gestire due uscite indipendenti e prevedere l’effetto dell’ordine delle istruzioni. Leggi prima la [guida associata](../../02-GPIO-e-uscite-digitali.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

@@ -1,5 +1,7 @@
 # Comandi LED a righe
 
+> Un ricevitore a righe che esegue i comandi LED 0, LED 1 e GET solo dopo una riga ASCII completa. Righe troppo lunghe, caratteri non validi e frammenti interrotti producono un solo messaggio d’errore e il ricevitore si risincronizza.
+
 ## Obiettivo e prerequisiti
 
 Eseguire LED 0, LED 1 e GET soltanto dopo una riga ASCII completa, con limite di lunghezza e risincronizzazione dopo errore. Consulta la [guida associata](../../02-Righe-buffer-e-timeout.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

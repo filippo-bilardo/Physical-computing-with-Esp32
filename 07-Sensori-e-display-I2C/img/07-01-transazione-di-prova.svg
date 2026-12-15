@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 300" width="940" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Una transazione di prova all’indirizzo 0x77">
+<title>Una transazione di prova all’indirizzo 0x77</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="940" height="300" fill="#ffffff"/>
+<text x="130.0" y="95.0" font-size="13" fill="#257de0" text-anchor="end" font-weight="bold">SDA</text>
+<text x="130.0" y="185.0" font-size="13" fill="#f47230" text-anchor="end" font-weight="bold">SCL</text>
+<polyline points="140.0,160.0 155.0,160.0 155.0,200.0 172.0,200.0 172.0,160.0 202.0,160.0 202.0,200.0 242.0,200.0 242.0,160.0 272.0,160.0 272.0,200.0 312.0,200.0 312.0,160.0 342.0,160.0 342.0,200.0 382.0,200.0 382.0,160.0 412.0,160.0 412.0,200.0 452.0,200.0 452.0,160.0 482.0,160.0 482.0,200.0 522.0,200.0 522.0,160.0 552.0,160.0 552.0,200.0 592.0,200.0 592.0,160.0 622.0,160.0 622.0,200.0 662.0,200.0 662.0,160.0 692.0,160.0 692.0,200.0 732.0,200.0 732.0,160.0 762.0,160.0 762.0,200.0 800.0,200.0 800.0,160.0 860.0,160.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="140.0,70.0 145.0,70.0 145.0,110.0 155.0,110.0 155.0,70.0 225.0,70.0 295.0,70.0 365.0,70.0 365.0,70.0 365.0,110.0 435.0,110.0 435.0,110.0 435.0,70.0 505.0,70.0 575.0,70.0 645.0,70.0 645.0,70.0 645.0,110.0 715.0,110.0 785.0,110.0 820.0,110.0 820.0,70.0 860.0,70.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="192.0" y="56.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<text x="262.0" y="56.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<text x="332.0" y="56.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<text x="402.0" y="56.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+<text x="472.0" y="56.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<text x="542.0" y="56.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<text x="612.0" y="56.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<text x="682.0" y="56.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="bold">0</text>
+<text x="752.0" y="56.0" font-size="12" fill="#2fb344" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="155.0" y="228.0" width="490.0" height="26.0" rx="4" fill="#eaf2fc" stroke="none" stroke-width="0"/>
+<text x="400.0" y="246.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">indirizzo 0x77 = 1110111</text>
+<rect x="645.0" y="228.0" width="70.0" height="26.0" rx="4" fill="#f3f4f6" stroke="none" stroke-width="0"/>
+<text x="680.0" y="246.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">W = 0</text>
+<rect x="715.0" y="228.0" width="70.0" height="26.0" rx="4" fill="#e6f6ea" stroke="none" stroke-width="0"/>
+<text x="750.0" y="246.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">ACK</text>
+<text x="145.0" y="278.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">START</text>
+<text x="820.0" y="278.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">STOP</text>
+<text x="750.0" y="130.0" font-size="10" fill="#2fb344" text-anchor="middle">SDA basso:</text>
+<text x="750.0" y="143.0" font-size="10" fill="#2fb344" text-anchor="middle">il dispositivo risponde</text>
+</svg>

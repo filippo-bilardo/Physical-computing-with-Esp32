@@ -1,5 +1,7 @@
 # Melodie e audio con DAC
 
+> La guida costruisce una breve melodia a partire da una tabella di note e durate, suonata con il PWM e con una pausa di articolazione fra le note. La confronta poi con la generazione di una forma d’onda campione per campione sul DAC, mostrandone limiti e costo in tempo di CPU.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide precedenti, array e macchine a stati. Riprodurrai una breve melodia con PWM e confronterai questa tecnica con la generazione di campioni sul DAC.
@@ -20,6 +22,10 @@ L’[esempio melodia](esempi/04_01-Melodia-con-buzzer/README.md) usa due array p
 | FA4 | 349 Hz | 300 ms |
 | SOL4 | 392 Hz | 600 ms |
 | Pausa | 0, convenzione della tabella | 1000 ms |
+
+![Note della melodia nel tempo con tono e silenzio di articolazione](img/06-04-melodia.svg)
+
+*Figura 1 – la tabella come partitura: ogni nota suona per l’80 % della sua durata.*
 
 Sono frequenze arrotondate per una sequenza didattica, non una registrazione musicale. Ogni evento sonoro tiene il tono per l’80% della durata e lascia silenzio per il restante 20%: per 300 ms sono 240 ms di suono e 60 ms di articolazione. Il ciclo nominale dura 3400 ms. Dopo la pausa riparte dall’inizio.
 
@@ -58,6 +64,10 @@ Nell’[esempio audio DAC](esempi/04_02-Audio-con-DAC/README.md) il piezo viene 
 ```
 
 La tabella approssima un periodo sinusoidale, centrato a 128 con ampiezza di 64 codici. Tra una scrittura e la seguente attende 250 µs: trascurando il costo del codice, otto campioni occupano 2 ms, ossia circa 500 Hz con frequenza di aggiornamento di 4 kcampioni/s. Sul pin si osservano gradini, non una sinusoide filtrata ideale.
+
+![Otto campioni DAC a gradini confrontati con una sinusoide](img/06-04-campioni-dac.svg)
+
+*Figura 2 – otto campioni ogni 250 µs disegnano una sinusoide a gradini di circa 500 Hz.*
 
 Ogni venti periodi viene aggiunta una pausa di 1 ms per cedere tempo al sistema. Si ripetono 500 periodi e poi si mantiene il codice 128 per un secondo. Le attese esplicite del blocco sonoro sommano **1025 ms**, a cui si aggiunge il tempo di esecuzione: il tono ha interruzioni e jitter, con risultati diversi fra C++ e MicroPython. Non è una sorgente calibrata a 500 Hz. Il silenzio al codice 128 deriva dall’assenza di variazione, non da un’uscita a zero volt; i passaggi possono produrre clic.
 

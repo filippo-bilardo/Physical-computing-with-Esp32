@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Stati del ricevitore a righe">
+<title>Stati del ricevitore a righe</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="940" height="400" fill="#ffffff"/>
+<rect x="60.0" y="150.0" width="200.0" height="64.0" rx="10" fill="#eaf2fc" stroke="#257de0" stroke-width="1.8"/>
+<text x="160.0" y="178.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">ACCUMULO</text>
+<text x="160.0" y="197.0" font-size="11" fill="#666666" text-anchor="middle">byte ASCII nel buffer</text>
+<rect x="640.0" y="150.0" width="220.0" height="64.0" rx="10" fill="#fdeee6" stroke="#f47230" stroke-width="1.8"/>
+<text x="750.0" y="178.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">SCARTO</text>
+<text x="750.0" y="197.0" font-size="11" fill="#666666" text-anchor="middle">errore memorizzato</text>
+<path d="M260,170 C 400,120 500,120 640,170" fill="none" stroke="#f47230" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<text x="450.0" y="112.0" font-size="12" fill="#f47230" text-anchor="middle" font-weight="bold">più di 32 byte · byte non ASCII · 1000 ms senza byte</text>
+<path d="M640,200 C 500,250 400,250 260,200" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a191919)"/>
+<text x="450.0" y="258.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">LF: invia ERR LONG / ERR ASCII / ERR TIMEOUT</text>
+<path d="M100,150 C 80,70 240,70 220,150" fill="none" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a257de0)"/>
+<text x="160.0" y="66.0" font-size="12" fill="#257de0" text-anchor="middle">byte valido</text>
+<path d="M100,214 C 80,300 240,300 220,214" fill="none" stroke="#2fb344" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a2fb344)"/>
+<text x="160.0" y="312.0" font-size="12" fill="#2fb344" text-anchor="middle" font-weight="bold">LF: esegue il comando</text>
+<text x="160.0" y="328.0" font-size="11" fill="#666666" text-anchor="middle">(riga vuota: ignorata)</text>
+<path d="M690,150 C 670,70 830,70 810,150" fill="none" stroke="#f47230" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#af47230)"/>
+<text x="750.0" y="66.0" font-size="12" fill="#f47230" text-anchor="middle">altri byte: ignorati</text>
+<text x="20.0" y="380.0" font-size="12" fill="#666666" text-anchor="start">Dopo un errore la coda della riga non viene mai eseguita: una sola risposta al LF, poi il parser riparte da ACCUMULO.</text>
+</svg>

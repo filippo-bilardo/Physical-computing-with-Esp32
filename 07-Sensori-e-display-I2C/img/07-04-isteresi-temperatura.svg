@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Allarme con isteresi di 0,5 °C">
+<title>Allarme con isteresi di 0,5 °C</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="900" height="420" fill="#ffffff"/>
+<line x1="130.0" y1="240.0" x2="790.0" y2="240.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="130.0" y1="190.0" x2="790.0" y2="190.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="130.0" y1="140.0" x2="790.0" y2="140.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="130.0" y1="90.0" x2="790.0" y2="90.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="130.0" y1="40.0" x2="790.0" y2="40.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="130.0" y1="260.0" x2="790.0" y2="260.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="130.0" y1="40.0" x2="130.0" y2="260.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="130.0" y1="260.0" x2="130.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="130.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="180.8" y1="260.0" x2="180.8" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="180.8" y="280.0" font-size="12" fill="#666666" text-anchor="middle">1</text>
+<line x1="231.5" y1="260.0" x2="231.5" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="231.5" y="280.0" font-size="12" fill="#666666" text-anchor="middle">2</text>
+<line x1="282.3" y1="260.0" x2="282.3" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="282.3" y="280.0" font-size="12" fill="#666666" text-anchor="middle">3</text>
+<line x1="333.1" y1="260.0" x2="333.1" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="333.1" y="280.0" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<line x1="383.8" y1="260.0" x2="383.8" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="383.8" y="280.0" font-size="12" fill="#666666" text-anchor="middle">5</text>
+<line x1="434.6" y1="260.0" x2="434.6" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="434.6" y="280.0" font-size="12" fill="#666666" text-anchor="middle">6</text>
+<line x1="485.4" y1="260.0" x2="485.4" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="485.4" y="280.0" font-size="12" fill="#666666" text-anchor="middle">7</text>
+<line x1="536.2" y1="260.0" x2="536.2" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="536.2" y="280.0" font-size="12" fill="#666666" text-anchor="middle">8</text>
+<line x1="586.9" y1="260.0" x2="586.9" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="586.9" y="280.0" font-size="12" fill="#666666" text-anchor="middle">9</text>
+<line x1="637.7" y1="260.0" x2="637.7" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="637.7" y="280.0" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<line x1="688.5" y1="260.0" x2="688.5" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="688.5" y="280.0" font-size="12" fill="#666666" text-anchor="middle">11</text>
+<line x1="739.2" y1="260.0" x2="739.2" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="739.2" y="280.0" font-size="12" fill="#666666" text-anchor="middle">12</text>
+<line x1="790.0" y1="260.0" x2="790.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="790.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">13</text>
+<text x="122.0" y="244.0" font-size="12" fill="#666666" text-anchor="end">24,0</text>
+<text x="122.0" y="194.0" font-size="12" fill="#666666" text-anchor="end">24,5</text>
+<text x="122.0" y="144.0" font-size="12" fill="#666666" text-anchor="end">25,0</text>
+<text x="122.0" y="94.0" font-size="12" fill="#666666" text-anchor="end">25,5</text>
+<text x="122.0" y="44.0" font-size="12" fill="#666666" text-anchor="end">26,0</text>
+<text x="790.0" y="300.0" font-size="12" fill="#666666" text-anchor="end">campione (circa uno al secondo)</text>
+<text x="130.0" y="28.0" font-size="12" fill="#666666" text-anchor="start">temperatura (°C)</text>
+<rect x="130.0" y="90.0" width="660.0" height="100.0" rx="0" fill="#fdeee6" stroke="none" stroke-width="0"/>
+<line x1="130.0" y1="140.0" x2="790.0" y2="140.0" stroke="#f47230" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<text x="796.0" y="144.0" font-size="11" fill="#f47230" text-anchor="start">soglia 25,0</text>
+<text x="796.0" y="94.0" font-size="11" fill="#191919" text-anchor="start">25,5 accende</text>
+<text x="796.0" y="194.0" font-size="11" fill="#191919" text-anchor="start">24,5 spegne</text>
+<polyline points="130.0,220.0 180.8,180.0 231.5,140.0 282.3,110.0 333.1,80.0 383.8,100.0 434.6,130.0 485.4,160.0 536.2,180.0 586.9,200.0 637.7,170.0 688.5,120.0 739.2,90.0 790.0,70.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130.0" cy="220.0" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="180.8" cy="180.0" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="231.5" cy="140.0" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="282.3" cy="110.0" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="333.1" cy="80.0" r="4.0" fill="#e5484d" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="383.8" cy="100.0" r="4.0" fill="#e5484d" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.6" cy="130.0" r="4.0" fill="#e5484d" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="485.4" cy="160.0" r="4.0" fill="#e5484d" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="536.2" cy="180.0" r="4.0" fill="#e5484d" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="586.9" cy="200.0" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="637.7" cy="170.0" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="688.5" cy="120.0" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="739.2" cy="90.0" r="4.0" fill="#e5484d" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="790.0" cy="70.0" r="4.0" fill="#e5484d" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="108.0" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5e7eb" stroke="none" stroke-width="0"/>
+<text x="130.0" y="346.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="158.8" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5e7eb" stroke="none" stroke-width="0"/>
+<text x="180.8" y="346.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="209.5" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5e7eb" stroke="none" stroke-width="0"/>
+<text x="231.5" y="346.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="260.3" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5e7eb" stroke="none" stroke-width="0"/>
+<text x="282.3" y="346.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="311.1" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="333.1" y="346.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ON</text>
+<rect x="361.8" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="383.8" y="346.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ON</text>
+<rect x="412.6" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="434.6" y="346.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ON</text>
+<rect x="463.4" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="485.4" y="346.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ON</text>
+<rect x="514.2" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="536.2" y="346.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ON</text>
+<rect x="564.9" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5e7eb" stroke="none" stroke-width="0"/>
+<text x="586.9" y="346.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="615.7" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5e7eb" stroke="none" stroke-width="0"/>
+<text x="637.7" y="346.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="666.5" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5e7eb" stroke="none" stroke-width="0"/>
+<text x="688.5" y="346.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="bold">OFF</text>
+<rect x="717.2" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="739.2" y="346.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ON</text>
+<rect x="768.0" y="330.0" width="44.0" height="24.0" rx="4" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="790.0" y="346.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">ON</text>
+<text x="100.0" y="346.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">allarme</text>
+<text x="130.0" y="395.0" font-size="12" fill="#666666" text-anchor="start">Sequenza di esempio: nella banda colorata lo stato non cambia; il LED segue lo stato dell’allarme.</text>
+</svg>

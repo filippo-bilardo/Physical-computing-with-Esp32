@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" width="940" height="540" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Diagnosi del collegamento USB">
+<title>Diagnosi del collegamento USB</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="940" height="540" fill="#ffffff"/>
+<rect x="30.0" y="20.0" width="450.0" height="56.0" rx="28" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="255.0" y="53.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Collegando la scheda compare un nuovo dispositivo USB?</text>
+<line x1="480.0" y1="48.0" x2="558.0" y2="48.0" stroke="#e5484d" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#ae5484d)"/>
+<text x="520.0" y="40.0" font-size="11" fill="#e5484d" text-anchor="middle">no</text>
+<rect x="560.0" y="18.0" width="360.0" height="60.0" rx="8" fill="#fdecec" stroke="#f3a5a7" stroke-width="1.5"/>
+<text x="740.0" y="43.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Cavo dati, connettore</text>
+<text x="740.0" y="61.5" font-size="12" fill="#666666" text-anchor="middle">e porta USB del computer</text>
+<line x1="255.0" y1="76.0" x2="255.0" y2="110.0" stroke="#2fb344" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a2fb344)"/>
+<text x="263.0" y="98.0" font-size="11" fill="#666666" text-anchor="start">sì</text>
+<rect x="30.0" y="112.0" width="450.0" height="56.0" rx="28" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="255.0" y="145.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Compare una porta seriale (COM o /dev/…)?</text>
+<line x1="480.0" y1="140.0" x2="558.0" y2="140.0" stroke="#e5484d" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#ae5484d)"/>
+<text x="520.0" y="132.0" font-size="11" fill="#e5484d" text-anchor="middle">no</text>
+<rect x="560.0" y="110.0" width="360.0" height="60.0" rx="8" fill="#fdecec" stroke="#f3a5a7" stroke-width="1.5"/>
+<text x="740.0" y="135.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Driver del convertitore</text>
+<text x="740.0" y="153.6" font-size="12" fill="#666666" text-anchor="middle">identifica prima il chip</text>
+<line x1="255.0" y1="168.0" x2="255.0" y2="202.0" stroke="#2fb344" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a2fb344)"/>
+<text x="263.0" y="190.0" font-size="11" fill="#666666" text-anchor="start">sì</text>
+<rect x="30.0" y="204.0" width="450.0" height="56.0" rx="28" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="255.0" y="237.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">L’IDE riesce ad aprire la porta?</text>
+<line x1="480.0" y1="232.0" x2="558.0" y2="232.0" stroke="#e5484d" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#ae5484d)"/>
+<text x="520.0" y="224.0" font-size="11" fill="#e5484d" text-anchor="middle">no</text>
+<rect x="560.0" y="202.0" width="360.0" height="60.0" rx="8" fill="#fdecec" stroke="#f3a5a7" stroke-width="1.5"/>
+<text x="740.0" y="227.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Accesso negato: permessi</text>
+<text x="740.0" y="245.6" font-size="12" fill="#666666" text-anchor="middle">porta occupata: chiudi l’altra app</text>
+<line x1="255.0" y1="260.0" x2="255.0" y2="294.0" stroke="#2fb344" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a2fb344)"/>
+<text x="263.0" y="282.0" font-size="11" fill="#666666" text-anchor="start">sì</text>
+<rect x="30.0" y="296.0" width="450.0" height="56.0" rx="28" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="255.0" y="329.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Il caricamento arriva alla fine?</text>
+<line x1="480.0" y1="324.0" x2="558.0" y2="324.0" stroke="#e5484d" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#ae5484d)"/>
+<text x="520.0" y="316.0" font-size="11" fill="#e5484d" text-anchor="middle">no</text>
+<rect x="560.0" y="294.0" width="360.0" height="60.0" rx="8" fill="#fdecec" stroke="#f3a5a7" stroke-width="1.5"/>
+<text x="740.0" y="319.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Board selezionata</text>
+<text x="740.0" y="337.6" font-size="12" fill="#666666" text-anchor="middle">e sequenza BOOT/EN (guida 04)</text>
+<line x1="255.0" y1="352.0" x2="255.0" y2="386.0" stroke="#2fb344" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a2fb344)"/>
+<text x="263.0" y="374.0" font-size="11" fill="#666666" text-anchor="start">sì</text>
+<rect x="30.0" y="388.0" width="450.0" height="56.0" rx="28" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="255.0" y="421.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Il testo del monitor è leggibile?</text>
+<line x1="480.0" y1="416.0" x2="558.0" y2="416.0" stroke="#e5484d" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#ae5484d)"/>
+<text x="520.0" y="408.0" font-size="11" fill="#e5484d" text-anchor="middle">no</text>
+<rect x="560.0" y="386.0" width="360.0" height="60.0" rx="8" fill="#fdecec" stroke="#f3a5a7" stroke-width="1.5"/>
+<text x="740.0" y="411.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Baud del monitor</text>
+<text x="740.0" y="429.6" font-size="12" fill="#666666" text-anchor="middle">uguale a Serial.begin</text>
+<line x1="255.0" y1="444.0" x2="255.0" y2="478.0" stroke="#2fb344" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a2fb344)"/>
+<text x="263.0" y="466.0" font-size="11" fill="#666666" text-anchor="start">sì</text>
+<rect x="155.0" y="480.0" width="200.0" height="44.0" rx="22" fill="#e6f6ea" stroke="#2fb344" stroke-width="1.5"/>
+<text x="255.0" y="507.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Collegamento funzionante</text>
+</svg>

@@ -1,5 +1,7 @@
 # Risoluzione, attenuazione e misura
 
+> La guida spiega che cosa rappresenta un codice ADC: risoluzione e LSB, attenuazione e caratteristica reale dell’ESP32. Mostra come esprimere un campione come codice, percentuale e millivolt usando solo numeri interi, e come migliorare la misura con il multimetro e una taratura a due punti.
+
 ## Obiettivi e prerequisiti
 
 **Prerequisiti:** [guida 01](01-Potenziometro-e-ADC.md): potenziometro, pin ADC1 e lettura del codice.

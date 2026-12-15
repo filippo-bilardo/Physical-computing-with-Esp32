@@ -1,5 +1,7 @@
 # Drive strength: capacità di pilotaggio dei GPIO
 
+> La guida esamina il circuito di uscita push-pull dei GPIO e i quattro livelli di drive strength dell’ESP32. Con misure di corrente mostra perché questa impostazione non sostituisce la resistenza in serie al LED e in che cosa differisce dal PWM e dai pull-up.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01–03 dell’esercitazione, legge di Ohm, uscite digitali, funzioni e cicli. Al termine saprai configurare il drive strength, distinguerlo dalla regolazione di corrente e dal PWM, e dimensionare una resistenza in serie al LED. Tutti gli esempi collegano il LED tramite una resistenza da 220 Ω.
@@ -13,6 +15,10 @@ Il **drive strength** è la capacità di pilotaggio dello stadio elettrico di us
 Un’uscita **push-pull** può fornire corrente al carico quando è alta (*source*) e assorbirla verso massa quando è bassa (*sink*). Nel collegamento GPIO → resistenza → LED → GND usiamo il primo caso. Il GPIO reale non è una sorgente di tensione ideale: sotto carico la tensione alta può scendere rispetto all’alimentazione, mentre quella bassa può salire rispetto a GND.
 
 Un modello utile rappresenta il pilotaggio con una **resistenza interna equivalente**. Aumentare il drive strength riduce in genere tale resistenza e permette di sostenere meglio il livello sotto carico. Non viene aggiunta una resistenza discreta al circuito: il parametro agisce sui transistor dello stadio d’uscita. È un modello approssimato, non un componente lineare esatto.
+
+![Modello dell’uscita push-pull con resistenze interne e ramo LED esterno](img/02-04-uscita-push-pull.svg)
+
+*Figura 1 – modello semplificato: l’uscita alta collega il pin a 3,3 V attraverso una resistenza interna.*
 
 ### I quattro livelli sull’ESP32 classico
 
@@ -49,6 +55,10 @@ DRIVE_3: I ≈ 1,3 / (220 + 15) A ≈ 5,5 mA
 
 Sono stime illustrative basate su 3,3 V, LED con caduta di circa 2 V, resistenza esterna nominale da 220 Ω e resistenza interna approssimata: non valori obbligatori da ritrovare al multimetro. La caduta del LED cambia con la corrente e il modello interno varia con chip e condizioni operative. In particolare, la stima DRIVE_3 non è un invito a scegliere il massimo: verifica sempre i limiti del datasheet e usa la resistenza esterna come limitatore progettato. Con un carico leggero le differenze possono essere piccole; la sola vista non è uno strumento di misura affidabile.
 
+![Corrente stimata nel LED per i quattro livelli di drive strength](img/02-04-corrente-per-livello.svg)
+
+*Figura 2 – la corrente stimata cresce poco: è la resistenza da 220 Ω a limitare il ramo.*
+
 ### Drive strength, PWM e pull-up
 
 | Impostazione | Cosa modifica | Cosa non garantisce |
@@ -69,6 +79,10 @@ Il pilotaggio influenza anche la carica e scarica delle capacità presenti sui c
 ## Esempi commentati
 
 Nel [confronto dei quattro livelli da 5, 10, 20 e 40 mA](esempi/04_01-Confronto-drive-strength/README.md) il GPIO 18 viene configurato a LED spento, poi mantenuto alto per cinque secondi e basso per uno.
+
+![Sequenza temporale dell’esempio 04_01 con i quattro livelli](img/02-04-sequenza-esempio.svg)
+
+*Figura 3 – i quattro livelli dell’esempio 04_01: 5 s alto e 1 s basso per ciascuno.*
 
 ```cpp
 #include "driver/gpio.h"

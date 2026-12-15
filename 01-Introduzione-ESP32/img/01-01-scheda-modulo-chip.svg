@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Scheda, modulo e chip">
+<title>Scheda, modulo e chip</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="900" height="460" fill="#ffffff"/>
+<rect x="20.0" y="20.0" width="860.0" height="420.0" rx="14" fill="#f8fafc" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="40.0" y="50.0" font-size="15" fill="#191919" text-anchor="start" font-weight="bold">Scheda di sviluppo DOIT ESP32 DEVKIT V1</text>
+<rect x="40.0" y="80.0" width="210.0" height="64.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="145.0" y="107.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Connettore USB</text>
+<text x="145.0" y="125.5" font-size="12" fill="#666666" text-anchor="middle">alimentazione e dati</text>
+<rect x="40.0" y="165.0" width="210.0" height="64.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="145.0" y="192.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Convertitore USB-UART</text>
+<text x="145.0" y="210.6" font-size="12" fill="#666666" text-anchor="middle">per esempio CP2102 o CH340</text>
+<rect x="40.0" y="250.0" width="210.0" height="64.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="145.0" y="277.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Regolatore 3,3 V</text>
+<text x="145.0" y="295.6" font-size="12" fill="#666666" text-anchor="middle">dai 5 V dell’USB</text>
+<rect x="40.0" y="335.0" width="210.0" height="64.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="145.0" y="362.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Pulsanti EN e BOOT</text>
+<text x="145.0" y="380.6" font-size="12" fill="#666666" text-anchor="middle">riavvio e caricamento</text>
+<rect x="270.0" y="70.0" width="590.0" height="350.0" rx="12" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="290.0" y="96.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">Modulo ESP32-WROOM-32</text>
+<rect x="705.0" y="115.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="775.0" y="145.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Memoria Flash</text>
+<text x="775.0" y="163.6" font-size="12" fill="#666666" text-anchor="middle">programma e file</text>
+<rect x="705.0" y="210.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="775.0" y="240.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Quarzo</text>
+<text x="775.0" y="258.6" font-size="12" fill="#666666" text-anchor="middle">clock di riferimento</text>
+<rect x="705.0" y="305.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="775.0" y="335.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Antenna</text>
+<text x="775.0" y="353.6" font-size="12" fill="#666666" text-anchor="middle">Wi-Fi e Bluetooth</text>
+<rect x="290.0" y="112.0" width="400.0" height="292.0" rx="10" fill="#ffffff" stroke="#f47230" stroke-width="1.5"/>
+<text x="306.0" y="138.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">Chip ESP32</text>
+<rect x="306.0" y="156.0" width="175.0" height="64.0" rx="8" fill="#fdf6f1" stroke="#f4b48f" stroke-width="1.5"/>
+<text x="393.5" y="183.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">CPU</text>
+<text x="393.5" y="201.6" font-size="12" fill="#666666" text-anchor="middle">2 core, fino a 240 MHz</text>
+<rect x="496.0" y="156.0" width="175.0" height="64.0" rx="8" fill="#fdf6f1" stroke="#f4b48f" stroke-width="1.5"/>
+<text x="583.5" y="183.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">RAM</text>
+<text x="583.5" y="201.6" font-size="12" fill="#666666" text-anchor="middle">memoria di lavoro</text>
+<rect x="306.0" y="236.0" width="175.0" height="64.0" rx="8" fill="#fdf6f1" stroke="#f4b48f" stroke-width="1.5"/>
+<text x="393.5" y="263.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">GPIO</text>
+<text x="393.5" y="281.6" font-size="12" fill="#666666" text-anchor="middle">livelli sui pin</text>
+<rect x="496.0" y="236.0" width="175.0" height="64.0" rx="8" fill="#fdf6f1" stroke="#f4b48f" stroke-width="1.5"/>
+<text x="583.5" y="263.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">UART</text>
+<text x="583.5" y="281.6" font-size="12" fill="#666666" text-anchor="middle">comunicazione seriale</text>
+<rect x="306.0" y="316.0" width="175.0" height="64.0" rx="8" fill="#fdf6f1" stroke="#f4b48f" stroke-width="1.5"/>
+<text x="393.5" y="343.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">ADC, DAC, PWM</text>
+<text x="393.5" y="361.6" font-size="12" fill="#666666" text-anchor="middle">segnali analogici</text>
+<rect x="496.0" y="316.0" width="175.0" height="64.0" rx="8" fill="#fdf6f1" stroke="#f4b48f" stroke-width="1.5"/>
+<text x="583.5" y="343.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Radio</text>
+<text x="583.5" y="361.6" font-size="12" fill="#666666" text-anchor="middle">Wi-Fi e Bluetooth</text>
+</svg>

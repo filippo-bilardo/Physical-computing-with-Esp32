@@ -1,5 +1,7 @@
 # Pulsante con pull-up interno
 
+> Un pulsante collegato verso GND con il pull-up interno attivo: a riposo il pin legge HIGH, premendo legge LOW. Il LED resta acceso finché il pulsante è premuto, così si osserva direttamente la logica attiva bassa.
+
 ## Obiettivo e prerequisiti
 
 Leggere un pulsante attivo basso e accendere il LED finché rimane premuto. Leggi prima la [guida associata](../../01-Ingressi-pull-up-e-pull-down.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

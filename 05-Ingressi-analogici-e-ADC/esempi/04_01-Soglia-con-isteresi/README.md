@@ -1,5 +1,7 @@
 # Soglia regolabile con isteresi
 
+> Due potenziometri: il primo simula il segnale da controllare, il secondo regola la soglia. Un LED di allarme si accende e si spegne con un’isteresi di 100 codici, senza sfarfallare vicino alla soglia.
+
 ## Obiettivo e prerequisiti
 
 Accendere un LED di allarme quando il segnale di P1 supera una soglia regolata con P2, con un'isteresi di 100 codici. Leggi prima la [guida associata](../../04-Soglia-regolabile-e-isteresi.md) e, se non l'hai ancora fatto, la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

@@ -1,5 +1,7 @@
 # Esercizio 02 – Barra di LED con modalità
 
+> Un esercizio guidato che estende la barra di LED a quattro elementi e aggiunge un pulsante per passare dalla modalità barra alla modalità punto. Unisce soglie con isteresi, debounce e uscite calcolate da una tabella.
+
 **Livello:** intermedio · **Durata indicativa:** 2 ore · **Guide di riferimento:** [04](../../04-Soglia-regolabile-e-isteresi.md), [05](../../05-Dal-potenziometro-alle-uscite.md); debounce del capitolo 03
 
 ## Obiettivo

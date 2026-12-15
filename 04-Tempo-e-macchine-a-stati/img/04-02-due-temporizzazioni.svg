@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Due LED con intervalli indipendenti">
+<title>Due LED con intervalli indipendenti</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="900" height="280" fill="#ffffff"/>
+<text x="160.0" y="62.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Rosso · GPIO 18</text>
+<rect x="170.0" y="40.0" width="710.0" height="34.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="219.3" y="43.0" width="49.3" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="317.9" y="43.0" width="49.3" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="416.5" y="43.0" width="49.3" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="515.1" y="43.0" width="49.3" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="613.8" y="43.0" width="49.3" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="712.4" y="43.0" width="49.3" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<rect x="811.0" y="43.0" width="49.3" height="28.0" rx="3" fill="#e5484d" stroke="none" stroke-width="0"/>
+<text x="160.0" y="110.0" font-size="13" fill="#191919" text-anchor="end" font-weight="bold">Giallo · GPIO 19</text>
+<rect x="170.0" y="88.0" width="710.0" height="34.0" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="308.1" y="91.0" width="138.1" height="28.0" rx="3" fill="#f2c12e" stroke="none" stroke-width="0"/>
+<rect x="584.2" y="91.0" width="138.1" height="28.0" rx="3" fill="#f2c12e" stroke="none" stroke-width="0"/>
+<rect x="860.3" y="91.0" width="19.7" height="28.0" rx="3" fill="#f2c12e" stroke="none" stroke-width="0"/>
+<line x1="170.0" y1="130.0" x2="880.0" y2="130.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="170.0" y1="130.0" x2="170.0" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="170.0" y="150.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="268.6" y1="130.0" x2="268.6" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="268.6" y="150.0" font-size="12" fill="#666666" text-anchor="middle">500</text>
+<line x1="367.2" y1="130.0" x2="367.2" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="367.2" y="150.0" font-size="12" fill="#666666" text-anchor="middle">1000</text>
+<line x1="465.8" y1="130.0" x2="465.8" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="465.8" y="150.0" font-size="12" fill="#666666" text-anchor="middle">1500</text>
+<line x1="564.4" y1="130.0" x2="564.4" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="564.4" y="150.0" font-size="12" fill="#666666" text-anchor="middle">2000</text>
+<line x1="663.1" y1="130.0" x2="663.1" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="663.1" y="150.0" font-size="12" fill="#666666" text-anchor="middle">2500</text>
+<line x1="761.7" y1="130.0" x2="761.7" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="761.7" y="150.0" font-size="12" fill="#666666" text-anchor="middle">3000</text>
+<line x1="860.3" y1="130.0" x2="860.3" y2="135.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="860.3" y="150.0" font-size="12" fill="#666666" text-anchor="middle">3500</text>
+<text x="880.0" y="170.0" font-size="12" fill="#666666" text-anchor="end">tempo (ms)</text>
+<line x1="860.3" y1="30.0" x2="860.3" y2="130.0" stroke="#191919" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
+<text x="860.3" y="24.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">entrambi a 3500 ms</text>
+<text x="170.0" y="220.0" font-size="12" fill="#666666" text-anchor="start">Rosso: cambia ogni 250 ms (periodo 500 ms). Giallo: cambia ogni 700 ms (periodo 1400 ms).</text>
+<text x="170.0" y="237.0" font-size="12" fill="#666666" text-anchor="start">I riquadri colorati indicano il LED acceso.</text>
+</svg>

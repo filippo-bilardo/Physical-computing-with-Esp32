@@ -36,7 +36,7 @@ Al termine saprai:
 | Scheda **ESP32 DEVKIT V1** (ESP32-WROOM-32) e cavo USB dati | 1 | tutto il capitolo |
 | Breadboard (meglio due affiancate) e cavetti | — | tutto il capitolo |
 | Potenziometro lineare da 10 kΩ (B10K) | 2 | esempi 01–05, esercizi |
-| LED (verde, giallo, rosso) | 4 | esempi 04_01, 05_01, 05_02, esercizi 02–04 |
+| LED (verde, giallo, rosso) | 4 | esempi 04_01, 05_01, 05_02, 05_03, esercizi 02–04 |
 | Resistenze da 220 Ω | 4 | una per ogni LED |
 | Pulsante normalmente aperto | 1 | esercizio 02 |
 | Multimetro digitale | 1 | guida 02, esempio 02_01, esercizio 01 |
@@ -77,6 +77,7 @@ Ogni guida contiene teoria con figure e schemi, frammenti C++ e MicroPython, tab
 | [Soglia regolabile con isteresi](esempi/04_01-Soglia-con-isteresi/README.md) | 04 | P1, P2, 1 LED | C++ e MicroPython |
 | [Barra di tre LED](esempi/05_01-Barra-di-tre-LED/README.md) | 05 | P1, 3 LED | C++ e MicroPython |
 | [Lampeggio a velocità variabile](esempi/05_02-Lampeggio-a-velocita-variabile/README.md) | 05 | P1, 1 LED | C++ e MicroPython |
+| [Luminosità del LED con il potenziometro](esempi/05_03-Luminosita-con-potenziometro/README.md) | 05 | P1, 1 LED | C++ e MicroPython |
 
 Ogni esempio include `diagram.json` per Wokwi, lo schema di collegamento, le istruzioni per Wokwi e per la scheda reale e una prova guidata con il risultato atteso.
 

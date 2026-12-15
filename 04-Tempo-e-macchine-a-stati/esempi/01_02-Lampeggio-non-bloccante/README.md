@@ -1,5 +1,7 @@
 # Lampeggio senza lunghe attese
 
+> Lo stesso circuito dell’esempio bloccante, riscritto controllando il tempo trascorso invece di aspettare. Il LED rosso mantiene il suo lampeggio e il giallo segue il pulsante senza ritardi percepibili.
+
 ## Obiettivo e prerequisiti
 
 Conservare il lampeggio da 1 s per fase mentre il giallo segue continuamente il pulsante. Usa lo stesso circuito dell'esempio bloccante. Leggi la [guida associata](../../01-Attese-e-tempo-trascorso.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

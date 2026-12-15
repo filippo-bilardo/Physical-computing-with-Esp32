@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Codice DAC e tensione nella scala didattica">
+<title>Codice DAC e tensione nella scala didattica</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="860" height="360" fill="#ffffff"/>
+<line x1="90.0" y1="280.0" x2="790.0" y2="280.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="219.6" x2="790.0" y2="219.6" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="159.3" x2="790.0" y2="159.3" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="99.6" x2="790.0" y2="99.6" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="40.0" x2="790.0" y2="40.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="280.0" x2="790.0" y2="280.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="40.0" x2="90.0" y2="280.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="280.0" x2="90.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="90.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="265.7" y1="280.0" x2="265.7" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="265.7" y="300.0" font-size="12" fill="#666666" text-anchor="middle">64</text>
+<line x1="441.4" y1="280.0" x2="441.4" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="441.4" y="300.0" font-size="12" fill="#666666" text-anchor="middle">128</text>
+<line x1="617.1" y1="280.0" x2="617.1" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="617.1" y="300.0" font-size="12" fill="#666666" text-anchor="middle">192</text>
+<line x1="790.0" y1="280.0" x2="790.0" y2="285.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="790.0" y="300.0" font-size="12" fill="#666666" text-anchor="middle">255</text>
+<text x="82.0" y="284.0" font-size="12" fill="#666666" text-anchor="end">0,00</text>
+<text x="82.0" y="223.6" font-size="12" fill="#666666" text-anchor="end">0,83</text>
+<text x="82.0" y="163.3" font-size="12" fill="#666666" text-anchor="end">1,66</text>
+<text x="82.0" y="103.6" font-size="12" fill="#666666" text-anchor="end">2,48</text>
+<text x="82.0" y="44.0" font-size="12" fill="#666666" text-anchor="end">3,30</text>
+<text x="790.0" y="320.0" font-size="12" fill="#666666" text-anchor="end">codice DAC (8 bit)</text>
+<text x="90.0" y="28.0" font-size="12" fill="#666666" text-anchor="start">tensione ideale (V)</text>
+<polyline points="90.0,280.0 790.0,40.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.0" cy="280.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="100.0" y="258.0" font-size="12" fill="#191919" text-anchor="start">0 → 0,00 V</text>
+<circle cx="265.7" cy="219.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="253.7" y="209.8" font-size="12" fill="#191919" text-anchor="end">64 → 0,83 V</text>
+<circle cx="441.4" cy="159.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="429.4" y="149.5" font-size="12" fill="#191919" text-anchor="end">128 → 1,66 V</text>
+<circle cx="617.1" cy="99.3" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="605.1" y="89.3" font-size="12" fill="#191919" text-anchor="end">192 → 2,48 V</text>
+<circle cx="790.0" cy="40.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="778.0" y="30.0" font-size="12" fill="#191919" text-anchor="end">255 → 3,30 V</text>
+<rect x="560.0" y="210.0" width="220.0" height="54.0" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="572.0" y="232.0" font-size="12" fill="#191919" text-anchor="start">un passo ≈ 3,3 V / 255 ≈ 13 mV</text>
+<text x="572.0" y="252.0" font-size="12" fill="#666666" text-anchor="start">256 codici, da 0 a 255</text>
+<text x="90.0" y="340.0" font-size="12" fill="#666666" text-anchor="start">V_ideale ≈ 3,3 × codice / 255: scala didattica, non una calibrazione del chip.</text>
+</svg>

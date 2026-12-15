@@ -1,5 +1,7 @@
 # LED lampeggiante
 
+> Il primo esempio completo del corso: un LED esterno con resistenza su un GPIO che si accende e si spegne a intervalli regolari. Il programma, in C++ e in MicroPython, mostra la divisione fra configurazione iniziale e ciclo principale, e si prova sia in Wokwi sia sulla scheda reale.
+
 ## Obiettivo e prerequisiti
 
 Pilotare un LED esterno e riconoscere configurazione iniziale e ciclo principale. Leggi prima la [guida associata](../../03-Primo-programma.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

@@ -1,5 +1,7 @@
 # Temperatura, soglia e gestione degli errori
 
+> La guida integra sensore, display, potenziometro e LED in un piccolo allarme di temperatura, che non è un dispositivo di sicurezza. Si concentra sulla soglia regolabile con isteresi e sulla separazione fra misura valida, allarme ed errore di ciascun dispositivo.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01–03, ADC e isteresi dell’esercitazione 05. Integrerai sensore, display, potenziometro e LED mantenendo distinti dati validi ed errori.
@@ -18,9 +20,17 @@ soglia_dC = 150 + codice_ADC × 200 / 4095
 
 La divisione è intera: la regolazione copre 15,0–35,0 °C. L'ADC ha gli stessi limiti studiati nella 05: la manopola non è una misura calibrata di posizione e può saturare vicino agli estremi.
 
+![Soglia di temperatura in funzione del codice ADC del potenziometro](img/07-04-soglia-potenziometro.svg)
+
+*Figura 1 – la manopola regola la soglia da 15,0 a 35,0 °C.*
+
 ### Stato dell’allarme
 
 La semibanda è di 5 decimi, cioè 0,5 °C. Un allarme spento si accende quando la temperatura raggiunge o supera soglia + 0,5 °C; uno acceso si spegne quando raggiunge o scende sotto soglia − 0,5 °C. Nella banda mantiene il valore precedente. Con soglia visualizzata 25,0 °C, i due limiti sono 24,5 e 25,5 °C.
+
+![Sequenza di temperature con banda di isteresi da 24,5 a 25,5 °C e stato dell’allarme](img/07-04-isteresi-temperatura.svg)
+
+*Figura 2 – con soglia 25,0 °C l’allarme si accende a 25,5 °C e si spegne a 24,5 °C.*
 
 Il programma acquisisce circa ogni secondo. La lettura sincrona del sensore e l'aggiornamento OLED occupano parte del ciclo: il sistema non promette di rilevare un evento breve fra due campioni.
 

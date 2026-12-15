@@ -1,5 +1,7 @@
 # Confronto del drive strength con un LED
 
+> Un LED con resistenza da 220 Ω sul GPIO 18 pilotato in sequenza con i quattro livelli di drive strength, da 5 a 40 mA. Le misure di corrente e la luminosità osservata mostrano quanto poco cambia il risultato quando la corrente è già limitata dalla resistenza.
+
 ## Obiettivo e prerequisiti
 
 Osservare in sequenza i livelli di pilotaggio 5, 10, 20 e 40 mA richiesti al GPIO 18, mantenendo una resistenza limitatrice da 220 Ω in serie al LED. Leggi la [guida al drive strength](../../04-Drive-strength-dei-GPIO.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

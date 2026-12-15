@@ -1,5 +1,7 @@
 # Protocollo testuale per LED e misure
 
+> La guida definisce un semplice protocollo testuale a richiesta e risposta per comandare un LED e leggere il potenziometro. Presenta comandi, risposte e limiti del protocollo e un client Python che dialoga con la scheda dal computer.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01–02 e ADC dell’esercitazione 05. Definirai comandi, risposte, unità e limiti di un semplice dialogo richiesta/risposta, con un client Python sul PC.
@@ -9,6 +11,10 @@ Prerequisiti: guide 01–02 e ADC dell’esercitazione 05. Definirai comandi, ri
 ### Una grammatica condivisa
 
 Il [progetto completo](esempi/03_01-Protocollo-LED-e-ADC/README.md) riusa il ricevitore a righe e aggiunge un potenziometro da 10 kΩ su GPIO 34. Il LED resta sul GPIO 18 con 220 Ω. Non serve I²C o SPI per questa attività.
+
+![Potenziometro sul GPIO 34, LED sul GPIO 18 e UART2 verso l’adattatore USB-UART](img/09-03-collegamenti.svg)
+
+*Figura 1 – i collegamenti del progetto: misura, uscita e UART2 verso il PC.*
 
 | Richiesta, seguita da LF | Risposta, seguita da LF | Effetto |
 | --- | --- | --- |
@@ -26,6 +32,10 @@ La lettura n è un codice **0–4095**, non volt. C++ imposta 12 bit; MicroPytho
 ### Richiesta e risposta, senza carico continuo
 
 Il client invia una riga e aspetta la risposta prima di proseguire. Le scritture UART possono bloccare o risultare incomplete se i buffer si saturano; il firmware didattico non implementa coda di ritrasmissione, numeri di sequenza, CRC o controllo di flusso. Il suo contratto è l'uso interattivo, non un flusso continuo di comandi.
+
+![Diagramma di sequenza delle richieste e risposte fra client PC ed ESP32](img/09-03-dialogo.svg)
+
+*Figura 2 – ogni richiesta riceve una sola risposta prima della successiva.*
 
 Il programma legge al massimo 32 byte per giro e non aggiunge telemetria periodica sulla stessa UART. Questo rende chiaro a quale richiesta appartiene una risposta. Il timeout di due secondi del client PC è distinto dal timeout fra byte della riga sul dispositivo.
 

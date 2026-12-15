@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Corrente del LED al variare della resistenza">
+<title>Corrente del LED al variare della resistenza</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="860" height="330" fill="#ffffff"/>
+<line x1="90.0" y1="260.0" x2="790.0" y2="260.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="228.6" x2="790.0" y2="228.6" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="197.1" x2="790.0" y2="197.1" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="165.7" x2="790.0" y2="165.7" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="134.3" x2="790.0" y2="134.3" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="102.9" x2="790.0" y2="102.9" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="71.4" x2="790.0" y2="71.4" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="40.0" x2="790.0" y2="40.0" stroke="#e5e7eb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="90.0" y1="260.0" x2="790.0" y2="260.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="40.0" x2="90.0" y2="260.0" stroke="#666666" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="90.0" y1="260.0" x2="90.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="90.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">100</text>
+<line x1="205.0" y1="260.0" x2="205.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="205.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">330</text>
+<line x1="290.0" y1="260.0" x2="290.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="290.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">500</text>
+<line x1="540.0" y1="260.0" x2="540.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="540.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">1000</text>
+<line x1="790.0" y1="260.0" x2="790.0" y2="265.0" stroke="#666666" stroke-width="1" stroke-linecap="butt"/>
+<text x="790.0" y="280.0" font-size="12" fill="#666666" text-anchor="middle">1500</text>
+<text x="82.0" y="264.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<text x="82.0" y="232.6" font-size="12" fill="#666666" text-anchor="end">2</text>
+<text x="82.0" y="201.1" font-size="12" fill="#666666" text-anchor="end">4</text>
+<text x="82.0" y="169.7" font-size="12" fill="#666666" text-anchor="end">6</text>
+<text x="82.0" y="138.3" font-size="12" fill="#666666" text-anchor="end">8</text>
+<text x="82.0" y="106.9" font-size="12" fill="#666666" text-anchor="end">10</text>
+<text x="82.0" y="75.4" font-size="12" fill="#666666" text-anchor="end">12</text>
+<text x="82.0" y="44.0" font-size="12" fill="#666666" text-anchor="end">14</text>
+<text x="790.0" y="300.0" font-size="12" fill="#666666" text-anchor="end">resistenza in serie (Ω)</text>
+<text x="90.0" y="28.0" font-size="12" fill="#666666" text-anchor="start">corrente stimata (mA)</text>
+<polyline points="90.0,55.7 95.0,74.3 100.0,89.8 105.0,102.9 110.0,114.1 115.0,123.8 120.0,132.3 125.0,139.8 130.0,146.5 135.0,152.5 140.0,157.9 145.0,162.7 150.0,167.1 155.0,171.2 160.0,174.9 165.0,178.3 170.0,181.4 175.0,184.3 180.0,187.0 185.0,189.6 190.0,191.9 195.0,194.1 200.0,196.2 205.0,198.1 210.0,199.9 215.0,201.6 220.0,203.3 225.0,204.8 230.0,206.2 235.0,207.6 240.0,208.9 245.0,210.2 250.0,211.4 255.0,212.5 260.0,213.6 265.0,214.6 270.0,215.6 275.0,216.5 280.0,217.4 285.0,218.3 290.0,219.1 295.0,219.9 300.0,220.7 305.0,221.5 310.0,222.2 315.0,222.9 320.0,223.5 325.0,224.2 330.0,224.8 335.0,225.4 340.0,226.0 345.0,226.5 350.0,227.1 355.0,227.6 360.0,228.1 365.0,228.6 370.0,229.0 375.0,229.5 380.0,230.0 385.0,230.4 390.0,230.8 395.0,231.2 400.0,231.6 405.0,232.0 410.0,232.4 415.0,232.8 420.0,233.1 425.0,233.5 430.0,233.8 435.0,234.1 440.0,234.5 445.0,234.8 450.0,235.1 455.0,235.4 460.0,235.7 465.0,236.0 470.0,236.2 475.0,236.5 480.0,236.8 485.0,237.0 490.0,237.3 495.0,237.6 500.0,237.8 505.0,238.0 510.0,238.3 515.0,238.5 520.0,238.7 525.0,238.9 530.0,239.2 535.0,239.4 540.0,239.6 545.0,239.8 550.0,240.0 555.0,240.2 560.0,240.4 565.0,240.5 570.0,240.7 575.0,240.9 580.0,241.1 585.0,241.3 590.0,241.4 595.0,241.6 600.0,241.8 605.0,241.9 610.0,242.1 615.0,242.2 620.0,242.4 625.0,242.5 630.0,242.7 635.0,242.8 640.0,243.0 645.0,243.1 650.0,243.3 655.0,243.4 660.0,243.5 665.0,243.7 670.0,243.8 675.0,243.9 680.0,244.0 685.0,244.2 690.0,244.3 695.0,244.4 700.0,244.5 705.0,244.6 710.0,244.8 715.0,244.9 720.0,245.0 725.0,245.1 730.0,245.2 735.0,245.3 740.0,245.4 745.0,245.5 750.0,245.6 755.0,245.7 760.0,245.8 765.0,245.9 770.0,246.0 775.0,246.1 780.0,246.2 785.0,246.3 790.0,246.4" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="205.0" cy="198.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="215.0" y="188.1" font-size="12" fill="#191919" text-anchor="start">330 Ω → 3,9 mA</text>
+<circle cx="540.0" cy="239.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="540.0" y="225.6" font-size="12" fill="#191919" text-anchor="middle">1 kΩ → 1,3 mA</text>
+<text x="90.0" y="318.0" font-size="12" fill="#666666" text-anchor="start">Stima con 3,3 V e caduta del LED di 2,0 V: I = 1,3 V / R. Più resistenza, meno corrente e meno luce.</text>
+</svg>

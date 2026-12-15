@@ -1,5 +1,7 @@
 # Esercizio 03 – Lampeggiatore con due manopole
 
+> Un esercizio guidato con due potenziometri: uno regola la frequenza di lampeggio, l’altro il duty cycle, cioè la frazione di periodo in cui il LED resta acceso. È il passo che collega il lampeggio al PWM del capitolo 06.
+
 **Livello:** intermedio · **Durata indicativa:** 2 ore · **Guide di riferimento:** [03](../../03-Campionamento-rumore-e-filtri.md), [05](../../05-Dal-potenziometro-alle-uscite.md); temporizzazioni del capitolo 04
 
 ## Obiettivo

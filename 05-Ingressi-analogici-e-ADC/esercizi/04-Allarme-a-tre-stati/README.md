@@ -1,5 +1,7 @@
 # Esercizio 04 – Allarme a tre stati
 
+> Un esercizio guidato in cui un potenziometro simula il livello di un serbatoio. Una macchina a stati con isteresi e tempo di conferma passa fra NORMALE, PREALLARME e ALLARME, ognuno con la propria segnalazione luminosa.
+
 **Livello:** avanzato · **Durata indicativa:** 3 ore · **Guide di riferimento:** [04](../../04-Soglia-regolabile-e-isteresi.md), [05](../../05-Dal-potenziometro-alle-uscite.md); macchine a stati del capitolo 04
 
 ## Obiettivo

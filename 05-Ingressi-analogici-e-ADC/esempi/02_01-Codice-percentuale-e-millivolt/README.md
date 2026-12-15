@@ -1,5 +1,7 @@
 # Codice, percentuale e millivolt
 
+> Lo stesso campione del potenziometro espresso in quattro modi: codice, percentuale della scala, millivolt ideali e millivolt calibrati dalla piattaforma. Il confronto con il multimetro mostra quanto si discostano dalla tensione reale.
+
 ## Obiettivo e prerequisiti
 
 Esprimere lo stesso campione come codice, percentuale della scala, millivolt ideali e millivolt calibrati dalla piattaforma. Leggi prima la [guida associata](../../02-Risoluzione-attenuazione-e-misura.md) e, se non l'hai ancora fatto, la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

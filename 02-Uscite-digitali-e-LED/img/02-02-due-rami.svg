@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Due rami indipendenti">
+<title>Due rami indipendenti</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="900" height="300" fill="#ffffff"/>
+<text x="30.0" y="30.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">Corretto: una resistenza per ramo</text>
+<circle cx="420.0" cy="25.0" r="13.0" fill="#2fb344" stroke="#2fb344" stroke-width="1.5"/>
+<path d="M414,25 L419,30 L427,19" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="82.0" y="94.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">GPIO 18</text>
+<circle cx="90.0" cy="90.0" r="4.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<line x1="94.0" y1="90.0" x2="130.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="130.0,90.0 148.0,90.0 152.5,81.0 161.5,99.0 170.5,81.0 179.5,99.0 188.5,81.0 197.5,99.0 202.0,90.0 220.0,90.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="175.0" y="74.0" font-size="12" fill="#666666" text-anchor="middle">220 Ω</text>
+<line x1="220.0" y1="90.0" x2="258.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M264,78 L288,90 L264,102 Z" fill="#e5484d" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="288.0" y1="78.0" x2="288.0" y2="102.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="288.0" y1="90.0" x2="350.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="82.0" y="174.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">GPIO 19</text>
+<circle cx="90.0" cy="170.0" r="4.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<line x1="94.0" y1="170.0" x2="130.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="130.0,170.0 148.0,170.0 152.5,161.0 161.5,179.0 170.5,161.0 179.5,179.0 188.5,161.0 197.5,179.0 202.0,170.0 220.0,170.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="220.0" y1="170.0" x2="258.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M264,158 L288,170 L264,182 Z" fill="#f2c12e" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="288.0" y1="158.0" x2="288.0" y2="182.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="288.0" y1="170.0" x2="350.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="350.0" y1="90.0" x2="350.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="350.0" cy="170.0" r="3.5" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="350.0" y1="170.0" x2="350.0" y2="200.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="350.0" y1="200.0" x2="350.0" y2="210.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="338.0" y1="210.0" x2="362.0" y2="210.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="342.0" y1="215.0" x2="358.0" y2="215.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="346.0" y1="220.0" x2="354.0" y2="220.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="460.0" y="30.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">Da evitare: resistenza in comune</text>
+<circle cx="850.0" cy="25.0" r="13.0" fill="#e5484d" stroke="#e5484d" stroke-width="1.5"/>
+<line x1="845.0" y1="20.0" x2="855.0" y2="30.0" stroke="#ffffff" stroke-width="2.6" stroke-linecap="butt"/>
+<line x1="845.0" y1="30.0" x2="855.0" y2="20.0" stroke="#ffffff" stroke-width="2.6" stroke-linecap="butt"/>
+<text x="512.0" y="94.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">GPIO 18</text>
+<circle cx="520.0" cy="90.0" r="4.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<line x1="524.0" y1="90.0" x2="560.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="560.0" y1="90.0" x2="688.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M694,78 L718,90 L694,102 Z" fill="#e5484d" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="718.0" y1="78.0" x2="718.0" y2="102.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="718.0" y1="90.0" x2="750.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="512.0" y="174.0" font-size="12" fill="#191919" text-anchor="end" font-weight="bold">GPIO 19</text>
+<circle cx="520.0" cy="170.0" r="4.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<line x1="524.0" y1="170.0" x2="560.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="560.0" y1="170.0" x2="688.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M694,158 L718,170 L694,182 Z" fill="#f2c12e" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="718.0" y1="158.0" x2="718.0" y2="182.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="718.0" y1="170.0" x2="750.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="750.0" y1="90.0" x2="750.0" y2="170.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<circle cx="750.0" cy="130.0" r="3.5" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<line x1="750.0" y1="130.0" x2="790.0" y2="130.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="790.0,130.0 790.0,146.0 781.0,150.0 799.0,158.0 781.0,166.0 799.0,174.0 781.0,182.0 799.0,190.0 790.0,194.0 790.0,210.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="806.0" y="175.0" font-size="11" fill="#e5484d" text-anchor="start">una sola</text>
+<line x1="790.0" y1="210.0" x2="790.0" y2="220.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="778.0" y1="220.0" x2="802.0" y2="220.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="782.0" y1="225.0" x2="798.0" y2="225.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="786.0" y1="230.0" x2="794.0" y2="230.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="30.0" y="265.0" font-size="12" fill="#666666" text-anchor="start">A sinistra ogni LED ha la sua corrente limitata. A destra la corrente di un ramo dipende da quanti LED sono accesi</text>
+<text x="30.0" y="282.0" font-size="12" fill="#666666" text-anchor="start">e i due LED si dividono la corrente in modo non controllato.</text>
+</svg>

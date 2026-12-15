@@ -1,5 +1,7 @@
 # Audio con DAC
 
+> Il DAC riproduce una tabella di otto campioni che approssima una sinusoide di circa 500 Hz. L’esempio confronta i gradini dell’uscita analogica con il tono a onda quadra del PWM.
+
 ## Obiettivo e prerequisiti
 
 Produrre audio dal vero DAC mediante una tabella di otto campioni, confrontando gradini analogici e tono PWM. Leggi la [guida associata](../../04-Melodie-e-audio-con-DAC.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

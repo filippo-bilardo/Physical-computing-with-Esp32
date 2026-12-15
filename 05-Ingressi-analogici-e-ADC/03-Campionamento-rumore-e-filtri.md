@@ -1,5 +1,7 @@
 # Campionamento, rumore e filtri
 
+> Ogni lettura analogica è una fotografia del segnale. La guida tratta il campionamento a intervalli regolari e la scelta del periodo, l’origine del rumore e tre filtri numerici (media a blocchi, media mobile, filtro esponenziale), confrontati per quanto riducono il rumore e per quanto ritardano la risposta.
+
 ## Obiettivi e prerequisiti
 
 **Prerequisiti:** guide [01](01-Potenziometro-e-ADC.md) e [02](02-Risoluzione-attenuazione-e-misura.md); temporizzazioni non bloccanti del capitolo 04.

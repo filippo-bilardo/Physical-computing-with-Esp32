@@ -1,5 +1,7 @@
 # Pulsante con pull-down esterno
 
+> Lo stesso comando del LED con un pulsante collegato verso 3V3 e una resistenza di pull-down esterna da 10 kΩ. Il confronto con l’esempio precedente mette in evidenza la differenza fra logica attiva bassa e attiva alta.
+
 ## Obiettivo e prerequisiti
 
 Confrontare il pull-up interno con un pull-down esterno da 10 kΩ. Leggi prima la [guida associata](../../01-Ingressi-pull-up-e-pull-down.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

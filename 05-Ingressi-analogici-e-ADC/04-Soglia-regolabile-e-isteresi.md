@@ -1,5 +1,7 @@
 # Soglia regolabile e isteresi
 
+> La guida trasforma una misura in una decisione sì/no. Mostra perché una soglia sola fa sfarfallare l’uscita in presenza di rumore e come lo risolve l’isteresi con due limiti e una memoria. Aggiunge una soglia regolabile con un secondo potenziometro e un tempo di conferma contro i picchi brevi.
+
 ## Obiettivi e prerequisiti
 
 **Prerequisiti:** guide [01](01-Potenziometro-e-ADC.md)–[03](03-Campionamento-rumore-e-filtri.md); macchine a stati del capitolo 04.

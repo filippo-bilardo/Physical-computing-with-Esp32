@@ -1,5 +1,7 @@
 # Ambienti di sviluppo e primo collegamento
 
+> La guida introduce i tre ambienti del corso: Wokwi per simulare senza hardware, Arduino IDE per il C++ e MicroPython con la REPL e il file main.py. Il filo conduttore è la distinzione fra tre operazioni diverse: compilare, caricare ed eseguire un programma.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 01 e capacità di installare applicazioni. Obiettivi: creare un progetto Wokwi, preparare Arduino IDE, installare MicroPython e distinguere compilazione, caricamento ed esecuzione.
@@ -11,6 +13,10 @@ Prerequisiti: guida 01 e capacità di installare applicazioni. Obiettivi: creare
 Un **editor** modifica il testo del programma. Un **compilatore** traduce il C++ in codice per la CPU. Il **caricamento** trasferisce il firmware sulla scheda; la **console seriale** mostra messaggi e, con MicroPython, consente anche una sessione interattiva chiamata REPL. Il pulsante “Verifica” di Arduino IDE controlla la compilazione: non dimostra da solo che il circuito funzioni.
 
 Wokwi simula un microcontrollore e dispositivi collegati. Un progetto comprende codice e `diagram.json`, il file che descrive componenti e connessioni. Il file JSON non viene caricato sulla scheda reale: rappresenta il montaggio da riprodurre.
+
+![Percorsi di Wokwi, Arduino IDE e MicroPython dal programma all’esecuzione](img/01-02-tre-percorsi.svg)
+
+*Figura 1 – tre percorsi dal sorgente all’esecuzione: simulazione, compilazione e caricamento, interprete.*
 
 Per istruzioni più dettagliate consulta [Arduino IDE e DOIT ESP32 DEVKIT V1](04-Arduino-IDE-e-DOIT-DevKit-V1.md), [driver USB-seriale](05-Driver-USB-seriale.md) e [Wokwi e Tinkercad](06-Wokwi-e-Tinkercad.md). Il [monitor seriale](07-Monitor-seriale.md) è descritto in una guida dedicata.
 
@@ -47,6 +53,10 @@ La procedura di installazione è descritta nella [documentazione Arduino-ESP32](
 8. Interrompi con Ctrl+C prima di sostituire il file; salva e riavvia nuovamente.
 
 `main.py` resta nel filesystem della Flash e viene eseguito all’avvio. Il firmware e gli oggetti in RAM hanno ruoli distinti: trasferire il sorgente non equivale a ricompilare tutto il firmware. Gli esempi usano API disponibili nelle release MicroPython 1.24 o successive; queste sono versioni di riferimento, non una dichiarazione di collaudo su tutte le release.
+
+![Contenuto della Flash con uno sketch Arduino e con MicroPython](img/01-02-contenuto-flash.svg)
+
+*Figura 2 – con Arduino la Flash contiene lo sketch compilato; con MicroPython l’interprete e un filesystem con main.py.*
 
 ### Registrare l’ambiente
 

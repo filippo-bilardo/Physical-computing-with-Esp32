@@ -1,5 +1,7 @@
 # Testo e contatore su OLED
 
+> Quattro righe di testo e un contatore disegnati nel framebuffer e trasferiti al display SSD1306 128 × 64 una volta al secondo. L’esempio usa le librerie Adafruit in C++ e il modulo locale oled12864.py in MicroPython.
+
 ## Obiettivo e prerequisiti
 
 Disegnare quattro righe in un framebuffer e trasferirle a un SSD1306 I²C 128×64, con un aggiornamento al secondo nominale. Leggi la [guida associata](../../03-Display-OLED-e-framebuffer.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

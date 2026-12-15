@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Circuito del primo lampeggio">
+<title>Circuito del primo lampeggio</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="760" height="220" fill="#ffffff"/>
+<rect x="20.0" y="60.0" width="190.0" height="90.0" rx="10" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="115.0" y="95.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">ESP32 DEVKIT V1</text>
+<text x="185.0" y="132.0" font-size="13" fill="#ffffff" text-anchor="end">GPIO 18</text>
+<circle cx="210.0" cy="128.0" r="4.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<line x1="214.0" y1="128.0" x2="300.0" y2="128.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="300.0,128.0 320.0,128.0 325.0,119.0 335.0,137.0 345.0,119.0 355.0,137.0 365.0,119.0 375.0,137.0 380.0,128.0 400.0,128.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350.0" y="112.0" font-size="12" fill="#666666" text-anchor="middle">330 Ω</text>
+<line x1="400.0" y1="128.0" x2="470.0" y2="128.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<path d="M476,116 L500,128 L476,140 Z" fill="#e5484d" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="500.0" y1="116.0" x2="500.0" y2="140.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<text x="488.0" y="106.0" font-size="12" fill="#666666" text-anchor="middle">LED rosso</text>
+<text x="470.0" y="160.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="bold">A</text>
+<text x="502.0" y="160.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="bold">C</text>
+<line x1="500.0" y1="128.0" x2="600.0" y2="128.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="600.0" y1="128.0" x2="600.0" y2="138.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="588.0" y1="138.0" x2="612.0" y2="138.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="592.0" y1="143.0" x2="608.0" y2="143.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="596.0" y1="148.0" x2="604.0" y2="148.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="616.0" y="150.0" font-size="12" fill="#666666" text-anchor="start">GND</text>
+<line x1="232.0" y1="110.0" x2="290.0" y2="110.0" stroke="#f47230" stroke-width="2" stroke-linecap="butt" marker-end="url(#af47230)"/>
+<text x="261.0" y="102.0" font-size="11" fill="#f47230" text-anchor="middle">corrente</text>
+<text x="20.0" y="195.0" font-size="12" fill="#666666" text-anchor="start">Anodo (A, gamba lunga) verso la resistenza, catodo (C) verso GND. Monta a USB scollegata.</text>
+</svg>

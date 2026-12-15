@@ -1,5 +1,7 @@
 # Più attività con temporizzazioni indipendenti
 
+> Più attività con ritmi diversi possono convivere nello stesso ciclo, ognuna con il proprio riferimento temporale. La guida distingue intervallo di cambio e periodo completo, analizza ritardi e scelta del riferimento e mostra i limiti di questa pianificazione cooperativa.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 01 e LED con resistenza. Imparerai a usare riferimenti temporali separati, a distinguere intervallo di cambio e periodo completo e a riconoscere i limiti della pianificazione cooperativa.
@@ -16,6 +18,10 @@ Con due riferimenti separati, ogni giro controlla invece due condizioni. La CPU 
 | --- | --- | --- | --- | --- |
 | Rosso | 18 | 250 ms | 500 ms | 2 Hz |
 | Giallo | 19 | 700 ms | 1400 ms | circa 0,714 Hz |
+
+![Diagramma temporale dei LED rosso e giallo con intervalli di 250 e 700 ms](img/04-02-due-temporizzazioni.svg)
+
+*Figura 1 – i due LED dell’esempio 02_01: ognuno segue il proprio intervallo; a 3500 ms cambiano nello stesso giro.*
 
 Ogni attività conserva il proprio livello e il proprio istante dell'ultimo cambiamento in RAM. Il valore `now` può invece essere letto una volta per giro e usato da entrambi i controlli.
 
@@ -65,6 +71,10 @@ Entrambi partono spenti. Nei primi 1000 ms ideali:
 Il codice assegna `last = now` quando cambia il LED. Se un giro arriva in ritardo di 10 ms, il cambiamento avviene in ritardo e il prossimo intervallo parte da quel momento. Non vengono riprodotti tutti i cambiamenti che sarebbero dovuti avvenire durante il ritardo.
 
 Per mantenere una fase prefissata si può avanzare un riferimento della durata dell'intervallo (`last += intervallo` in C++, `ticks_add()` in MicroPython), ma bisogna anche decidere cosa fare delle scadenze perse. Questa variante non è implementata: qui privilegiamo una sola azione per attività e per giro.
+
+![Confronto fra aggiornamento last = now e last += intervallo dopo un giro in ritardo](img/04-02-ritardo-e-fase.svg)
+
+*Figura 2 – dopo un giro in ritardo, last = now sposta la fase; last += intervallo la recupera.*
 
 ### Il tempo disponibile nel ciclo
 

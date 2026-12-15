@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 370" width="1010" height="370" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Tre percorsi dal programma alla scheda">
+<title>Tre percorsi dal programma alla scheda</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="1010" height="370" fill="#ffffff"/>
+<text x="150.0" y="70.0" font-size="14" fill="#191919" text-anchor="end" font-weight="bold">Wokwi</text>
+<rect x="170.0" y="30.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="260.0" y="60.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Codice</text>
+<text x="260.0" y="78.5" font-size="12" fill="#666666" text-anchor="middle">sketch.ino o main.py</text>
+<rect x="380.0" y="30.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="470.0" y="60.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">diagram.json</text>
+<text x="470.0" y="78.5" font-size="12" fill="#666666" text-anchor="middle">componenti e fili</text>
+<line x1="350.0" y1="65.0" x2="378.0" y2="65.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="590.0" y="30.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="680.0" y="60.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Simulatore</text>
+<text x="680.0" y="78.5" font-size="12" fill="#666666" text-anchor="middle">nel browser</text>
+<line x1="560.0" y1="65.0" x2="588.0" y2="65.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="800.0" y="30.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="890.0" y="60.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">LED e console</text>
+<text x="890.0" y="78.5" font-size="12" fill="#666666" text-anchor="middle">virtuali</text>
+<line x1="770.0" y1="65.0" x2="798.0" y2="65.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="150.0" y="180.0" font-size="14" fill="#191919" text-anchor="end" font-weight="bold">Arduino IDE</text>
+<rect x="170.0" y="140.0" width="180.0" height="70.0" rx="8" fill="#eaf2fc" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="260.0" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Sketch C++</text>
+<text x="260.0" y="188.6" font-size="12" fill="#666666" text-anchor="middle">cpp.ino</text>
+<rect x="380.0" y="140.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="470.0" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Verifica</text>
+<text x="470.0" y="188.6" font-size="12" fill="#666666" text-anchor="middle">compila il firmware</text>
+<line x1="350.0" y1="175.0" x2="378.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="590.0" y="140.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="680.0" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Carica</text>
+<text x="680.0" y="188.6" font-size="12" fill="#666666" text-anchor="middle">firmware nella Flash</text>
+<line x1="560.0" y1="175.0" x2="588.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="800.0" y="140.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="890.0" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Esecuzione</text>
+<text x="890.0" y="188.6" font-size="12" fill="#666666" text-anchor="middle">monitor a 115200 baud</text>
+<line x1="770.0" y1="175.0" x2="798.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="150.0" y="290.0" font-size="14" fill="#191919" text-anchor="end" font-weight="bold">MicroPython</text>
+<rect x="170.0" y="250.0" width="180.0" height="70.0" rx="8" fill="#fdeee6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="260.0" y="280.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Firmware</text>
+<text x="260.0" y="298.6" font-size="12" fill="#666666" text-anchor="middle">MicroPython, una volta</text>
+<rect x="380.0" y="250.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="470.0" y="280.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">main.py</text>
+<text x="470.0" y="298.6" font-size="12" fill="#666666" text-anchor="middle">salvato sulla scheda</text>
+<line x1="350.0" y1="285.0" x2="378.0" y2="285.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="590.0" y="250.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="680.0" y="280.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Interprete</text>
+<text x="680.0" y="298.6" font-size="12" fill="#666666" text-anchor="middle">lo esegue all’avvio</text>
+<line x1="560.0" y1="285.0" x2="588.0" y2="285.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="800.0" y="250.0" width="180.0" height="70.0" rx="8" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="890.0" y="280.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">REPL</text>
+<text x="890.0" y="298.6" font-size="12" fill="#666666" text-anchor="middle">prompt &gt;&gt;&gt; in console</text>
+<line x1="770.0" y1="285.0" x2="798.0" y2="285.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="170.0" y="355.0" font-size="12" fill="#666666" text-anchor="start">Il diagram.json descrive il montaggio da riprodurre: non viene caricato sulla scheda reale.</text>
+</svg>

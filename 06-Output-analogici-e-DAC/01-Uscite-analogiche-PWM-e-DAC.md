@@ -1,5 +1,7 @@
 # Uscite analogiche, PWM e DAC
 
+> La guida confronta tre modi di far uscire un segnale da un pin: livello digitale, PWM e DAC. Spiega perché un PWM ha un valore medio ma commuta sempre fra 0 e 3,3 V, come il DAC a 8 bit dei GPIO 25 e 26 produce livelli intermedi e con quale strumento osservare ciascun segnale.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: esercitazioni 01–05, tensione, GPIO e ADC. Distinguerai un livello digitale, un segnale PWM e una tensione prodotta dal DAC, scegliendo lo strumento con cui osservarli.
@@ -16,6 +18,10 @@ Prerequisiti: esercitazioni 01–05, tensione, GPIO e ADC. Distinguerai un livel
 
 Un duty cycle del 50% significa che il segnale rimane alto per metà periodo. Sul filo continuano a esserci commutazioni: il valore medio ideale di circa 1,65 V non descrive la forma d’onda. Un filtro passa-basso può ridurre l’ondulazione del PWM, introducendo ritardo; un tester può mostrare un valore medio senza dimostrare che l’uscita sia continua.
 
+![Confronto fra uscita digitale, PWM al 50 % e DAC al codice 128](img/06-01-tre-uscite.svg)
+
+*Figura 1 – stesso valore medio, segnali diversi: il PWM commuta, il DAC mantiene un livello.*
+
 Il DAC effettua la conversione opposta all’ADC: la CPU scrive un numero e la periferica imposta un livello. Sull’**ESP32 classico WROOM-32** ci sono due uscite DAC a **8 bit**, GPIO **25** e **26**, con codici **0–255**. Gli esempi usano GPIO 25. Una tensione mantenuta dal DAC non richiede che il programma ripeta continuamente la scrittura.
 
 ### Risoluzione e carico
@@ -29,6 +35,10 @@ Il DAC effettua la conversione opposta all’ADC: la CPU scrive un numero e la p
 | 128 | 1,66 V |
 | 192 | 2,48 V |
 | 255 | 3,30 V |
+
+![Retta della tensione ideale in funzione del codice DAC con i cinque livelli dell’esempio](img/06-01-codici-dac.svg)
+
+*Figura 2 – i cinque codici dell’esempio 01_01 sulla scala didattica 3,3 × codice / 255.*
 
 Il DAC è un’uscita di segnale: non alimenta un altoparlante da 8 Ω, un motore o un buzzer di potenza. Per le prime misure collega soltanto un multimetro ad alta impedenza fra GPIO 25 e GND. Non usare come carico un LED privo della propria resistenza.
 

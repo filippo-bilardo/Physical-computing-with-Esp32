@@ -1,5 +1,7 @@
 # Potenziometro e DAC
 
+> Il potenziometro letto dall’ADC comanda il DAC: il codice da 0 a 4095 viene riscalato in un codice da 0 a 255 e la tensione d’uscita sul GPIO 25 segue la manopola. La tensione d’uscita si misura con il tester.
+
 ## Obiettivo e prerequisiti
 
 Leggere il potenziometro ogni 20 ms nominali e trasformare il codice ADC 0–4095 in un codice DAC 0–255. Leggi la [guida associata](../../02-DAC-e-regolazione-della-tensione.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

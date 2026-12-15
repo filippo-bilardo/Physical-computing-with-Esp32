@@ -1,5 +1,7 @@
 # Attesa bloccante e pressioni perse
 
+> Un LED rosso lampeggia con lunghe attese bloccanti mentre un LED giallo dovrebbe seguire il pulsante. Poiché il pulsante viene letto solo ogni circa 2 s, molte pressioni brevi vanno perse: l’esempio rende visibile il limite dell’attesa bloccante.
+
 ## Obiettivo e prerequisiti
 
 Mostrare il limite di una lettura del pulsante ogni circa 2 s. Il LED rosso lampeggia con 1 s acceso e 1 s spento; il giallo conserva l'ultimo livello campionato del pulsante. Leggi la [guida associata](../../01-Attese-e-tempo-trascorso.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

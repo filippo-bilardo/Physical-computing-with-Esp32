@@ -1,5 +1,7 @@
 # Circuiti, LED e resistenze
 
+> La guida riprende il ramo del LED come circuito in serie: percorso chiuso della corrente, ripartizione delle tensioni e stima della resistenza con la legge di Ohm. Spiega come montarlo sulla breadboard e come misurarlo con il multimetro, distinguendo la simulazione logica dalla misura elettrica.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: esercitazione 01 completata. Obiettivi: leggere un circuito in serie, stimare la corrente del LED, usare la breadboard e distinguere simulazione logica e misura elettrica.
@@ -11,6 +13,10 @@ Prerequisiti: esercitazione 01 completata. Obiettivi: leggere un circuito in ser
 Un circuito deve collegare sorgente e ritorno attraverso i componenti. Nel nostro montaggio il GPIO alto fornisce corrente al ramo resistenza–LED e GND chiude il percorso. Se il catodo rimane scollegato, impostare HIGH non basta per accendere il LED.
 
 Due componenti sono **in serie** quando la stessa corrente li attraversa uno dopo l’altro. In una breadboard alcuni fori sono già uniti internamente: spesso gruppi di cinque costituiscono una riga elettrica, mentre le barre laterali distribuiscono alimentazione. La disposizione e le eventuali interruzioni delle barre vanno controllate sul modello reale. Mettere entrambi i terminali di un componente nella stessa riga lo può cortocircuitare.
+
+![Collegamenti interni della breadboard con un montaggio corretto e uno cortocircuitato](img/02-01-breadboard.svg)
+
+*Figura 1 – i fori di una colonna a–e formano un solo nodo: un componente va messo a cavallo di due colonne.*
 
 ### Stimare una resistenza
 
@@ -26,7 +32,15 @@ Potenza nella resistenza ≈ 1,3 V × 0,00394 A ≈ 0,0051 W
 
 Una resistenza da 330 Ω, 1/4 W è adeguata a questo esempio. Il calcolo è una stima: tensione di uscita, tolleranze e caratteristiche del LED influenzano la misura. Non usare questo risultato come limite di corrente universale per qualsiasi GPIO o scheda.
 
+![Tensioni e corrente nel ramo GPIO, resistenza da 330 Ω e LED rosso](img/02-01-tensioni-nel-ramo.svg)
+
+*Figura 2 – i 3,3 V del GPIO si dividono fra LED (circa 2,0 V) e resistenza (circa 1,3 V).*
+
 Con 1 kΩ la stima diventa 1,3 mA: la corrente diminuisce e normalmente diminuisce anche la luce emessa. Il LED non è una resistenza lineare; collegarlo direttamente fra GPIO e GND non controlla adeguatamente la corrente.
+
+![Grafico della corrente stimata del LED in funzione della resistenza](img/02-01-corrente-e-resistenza.svg)
+
+*Figura 3 – corrente stimata in funzione della resistenza in serie.*
 
 ### Misurare sulla scheda reale
 
@@ -37,6 +51,10 @@ Con 1 kΩ la stima diventa 1,3 mA: la corrente diminuisce e normalmente diminuis
 5. Scollega l’alimentazione prima di sostituire componenti.
 
 Il multimetro in modalità corrente va inserito in serie, non fra alimentazione e massa. Per queste attività basta ricavare la corrente dalla tensione sulla resistenza: evita di cambiare modalità senza conoscere il cablaggio richiesto.
+
+![Voltmetro collegato in parallelo alla resistenza da 330 Ω](img/02-01-misura-tensione.svg)
+
+*Figura 4 – dalla tensione sulla resistenza si ricava la corrente senza aprire il circuito.*
 
 ### Collegamento con l’architettura
 

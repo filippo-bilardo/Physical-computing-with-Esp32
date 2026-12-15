@@ -1,5 +1,7 @@
 # DAC e regolazione della tensione
 
+> Un potenziometro letto dall’ADC comanda la tensione del DAC. La guida spiega la riscalatura da 12 a 8 bit con aritmetica intera, i collegamenti fra GPIO 34 e GPIO 25 e la differenza fra copiare un numero e riprodurre fedelmente una tensione.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guida 01 e ADC dell’esercitazione 05. Trasformerai un ingresso in un comando DAC, distinguendo riscalatura numerica e riproduzione fedele di una tensione.
@@ -9,6 +11,10 @@ Prerequisiti: guida 01 e ADC dell’esercitazione 05. Trasformerai un ingresso i
 ### Dall’ADC al DAC
 
 L’[esempio completo](esempi/02_01-Potenziometro-e-DAC/README.md) collega il cursore di un potenziometro da 10 kΩ al GPIO 34. L’uscita DAC rimane sul GPIO 25; i due pin non sono collegati fra loro. Il tester misura GPIO 25 rispetto a GND.
+
+![Potenziometro collegato al GPIO 34 e tester sul GPIO 25](img/06-02-collegamenti.svg)
+
+*Figura 1 – il potenziometro entra nel GPIO 34, il DAC esce dal GPIO 25: i due pin non sono collegati.*
 
 Ogni 20 ms il programma acquisisce un codice nella scala comune 0–4095 e calcola:
 
@@ -21,6 +27,10 @@ codice_DAC = codice_ADC × 255 / 4095   (divisione intera)
 | 0 | 0 |
 | 2048 | 127 |
 | 4095 | 255 |
+
+![Conversione dei codici ADC a 12 bit in codici DAC a 8 bit con ingrandimento dei gradini](img/06-02-adc-e-dac.svg)
+
+*Figura 2 – da 4096 a 256 codici: ogni gradino del DAC raccoglie circa 16 codici dell’ADC.*
 
 Il punto centrale produce 127 per troncamento, non 128 per arrotondamento. Molti codici ADC producono lo stesso codice DAC: passare da dodici a otto bit elimina informazione. Non sono creati nuovi dettagli aumentando i numeri stampati.
 

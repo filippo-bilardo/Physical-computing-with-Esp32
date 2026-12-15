@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 300" width="990" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Dal sorgente al pin">
+<title>Dal sorgente al pin</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="990" height="300" fill="#ffffff"/>
+<rect x="10.0" y="20.0" width="324.0" height="250.0" rx="10" fill="#eaf2fc" stroke="none" stroke-width="0"/>
+<text x="22.0" y="40.0" font-size="12" fill="#257de0" text-anchor="start" font-weight="bold">software</text>
+<rect x="342.0" y="20.0" width="316.0" height="250.0" rx="10" fill="#fdeee6" stroke="none" stroke-width="0"/>
+<text x="354.0" y="40.0" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">hardware nel chip</text>
+<rect x="666.0" y="20.0" width="316.0" height="250.0" rx="10" fill="#e3f6f1" stroke="none" stroke-width="0"/>
+<text x="678.0" y="40.0" font-size="12" fill="#00866b" text-anchor="start" font-weight="bold">circuito esterno</text>
+<rect x="22.0" y="100.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="92.0" y="130.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Programma</text>
+<text x="92.0" y="148.6" font-size="12" fill="#666666" text-anchor="middle">sketch o main.py</text>
+<rect x="184.0" y="100.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="254.0" y="130.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">API</text>
+<text x="254.0" y="148.6" font-size="12" fill="#666666" text-anchor="middle">funzioni di libreria</text>
+<line x1="162.0" y1="135.0" x2="182.0" y2="135.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="346.0" y="100.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="416.0" y="130.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Registro GPIO</text>
+<text x="416.0" y="148.6" font-size="12" fill="#666666" text-anchor="middle">configurazione</text>
+<line x1="324.0" y1="135.0" x2="344.0" y2="135.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="508.0" y="100.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="578.0" y="130.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Pin GPIO 18</text>
+<text x="578.0" y="148.6" font-size="12" fill="#666666" text-anchor="middle">0 V o 3,3 V</text>
+<line x1="486.0" y1="135.0" x2="506.0" y2="135.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="670.0" y="100.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="740.0" y="130.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Resistenza</text>
+<text x="740.0" y="148.6" font-size="12" fill="#666666" text-anchor="middle">330 Ω</text>
+<line x1="648.0" y1="135.0" x2="668.0" y2="135.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="832.0" y="100.0" width="140.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="902.0" y="130.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">LED</text>
+<text x="902.0" y="148.6" font-size="12" fill="#666666" text-anchor="middle">verso GND</text>
+<line x1="810.0" y1="135.0" x2="830.0" y2="135.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="172.0" y="215.0" font-size="12" fill="#666666" text-anchor="middle">la CPU esegue le istruzioni</text>
+<text x="172.0" y="232.0" font-size="12" fill="#666666" text-anchor="middle">e decide il comando</text>
+<text x="500.0" y="215.0" font-size="12" fill="#666666" text-anchor="middle">la periferica mantiene</text>
+<text x="500.0" y="232.0" font-size="12" fill="#666666" text-anchor="middle">il livello sul pin</text>
+<text x="824.0" y="215.0" font-size="12" fill="#666666" text-anchor="middle">la luce richiede corrente</text>
+<text x="824.0" y="232.0" font-size="12" fill="#666666" text-anchor="middle">in un circuito chiuso</text>
+</svg>

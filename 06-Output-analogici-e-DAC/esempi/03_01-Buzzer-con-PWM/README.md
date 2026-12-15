@@ -1,5 +1,7 @@
 # Buzzer con PWM
 
+> Un piezo passivo con resistenza in serie sul GPIO 18 riproduce un tono a 440 Hz per un secondo, alternato a un secondo di silenzio. Il tono è generato da un timer hardware tramite il PWM.
+
 ## Obiettivo e prerequisiti
 
 Riprodurre un tono a 440 Hz per un secondo, seguito da un secondo di silenzio, usando un timer hardware. Leggi la [guida associata](../../03-Buzzer-passivo-e-PWM.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

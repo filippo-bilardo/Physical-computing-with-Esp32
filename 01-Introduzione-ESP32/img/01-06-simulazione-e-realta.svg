@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Che cosa verifica la simulazione">
+<title>Che cosa verifica la simulazione</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="900" height="300" fill="#ffffff"/>
+<rect x="20.0" y="20.0" width="420.0" height="250.0" rx="12" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="40.0" y="52.0" font-size="15" fill="#191919" text-anchor="start" font-weight="bold">Wokwi verifica</text>
+<circle cx="50.0" cy="92.0" r="5.0" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="66.0" y="97.0" font-size="14" fill="#191919" text-anchor="start">logica del programma e tempi nominali</text>
+<circle cx="50.0" cy="136.0" r="5.0" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="66.0" y="141.0" font-size="14" fill="#191919" text-anchor="start">corrispondenza fra codice e diagramma</text>
+<circle cx="50.0" cy="180.0" r="5.0" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="66.0" y="185.0" font-size="14" fill="#191919" text-anchor="start">messaggi del monitor seriale</text>
+<circle cx="50.0" cy="224.0" r="5.0" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="66.0" y="229.0" font-size="14" fill="#191919" text-anchor="start">periferiche supportate dal simulatore</text>
+<rect x="460.0" y="20.0" width="420.0" height="250.0" rx="12" fill="#fdeee6" stroke="#f47230" stroke-width="1.5"/>
+<text x="480.0" y="52.0" font-size="15" fill="#191919" text-anchor="start" font-weight="bold">Serve la scheda reale</text>
+<circle cx="490.0" cy="92.0" r="5.0" fill="#f47230" stroke="#f47230" stroke-width="1.5"/>
+<text x="506.0" y="97.0" font-size="14" fill="#191919" text-anchor="start">driver, porta e caricamento</text>
+<circle cx="490.0" cy="136.0" r="5.0" fill="#f47230" stroke="#f47230" stroke-width="1.5"/>
+<text x="506.0" y="141.0" font-size="14" fill="#191919" text-anchor="start">alimentazione, consumi e contatti</text>
+<circle cx="490.0" cy="180.0" r="5.0" fill="#f47230" stroke="#f47230" stroke-width="1.5"/>
+<text x="506.0" y="185.0" font-size="14" fill="#191919" text-anchor="start">tolleranze e comportamento analogico</text>
+<circle cx="490.0" cy="224.0" r="5.0" fill="#f47230" stroke="#f47230" stroke-width="1.5"/>
+<text x="506.0" y="229.0" font-size="14" fill="#191919" text-anchor="start">drive strength e luminosità reale</text>
+</svg>

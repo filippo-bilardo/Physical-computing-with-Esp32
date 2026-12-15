@@ -1,5 +1,7 @@
 # GPIO e uscite digitali
 
+> La guida spiega che cosa significano HIGH e LOW sul piano elettrico e applicativo, quali pin della DEVKIT V1 conviene usare come uscite e come comandare due LED in modo indipendente. Si impara a pianificare le combinazioni di LED come una sequenza di fasi.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: circuito LED e legge di Ohm della guida 01. Obiettivi: configurare più uscite, interpretare HIGH/LOW e pianificare transizioni fra combinazioni di LED.
@@ -16,11 +18,19 @@ In C++ `pinMode` configura la direzione e `digitalWrite` imposta il livello. In 
 
 Usiamo GPIO 18, 19 e 21 come uscite e riserviamo GPIO 23 al pulsante dell’esercitazione seguente. Sull’ESP32 classico GPIO 34–39 sono soltanto ingressi; alcuni altri GPIO servono a Flash, comunicazione seriale o configurazione dell’avvio. I pin di **strapping** vengono letti all’avvio per selezionare funzioni della scheda. Non sostituire i pin arbitrariamente: consulta la [tabella Espressif](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/gpio.html).
 
+![Mappa dei pin della DOIT DEVKIT V1 con i GPIO del corso, i pin di solo ingresso, di strapping e della UART0](img/02-02-pin-del-corso.svg)
+
+*Figura 1 – i pin usati nel corso e quelli da evitare sulla DOIT DEVKIT V1 a 30 pin.*
+
 Un numero come 18 identifica il GPIO, non il diciottesimo contatto del connettore. Sulle DevKit la scritta può essere `18` o `D18`: fa fede lo schema della scheda. Ogni esempio dichiara la corrispondenza precisa.
 
 ### Due uscite indipendenti
 
 Due LED richiedono due rami in parallelo rispetto alla massa, ciascuno con la propria resistenza. Non si mette una sola resistenza sul ritorno comune: i rami devono mantenere una limitazione di corrente indipendente.
+
+![Confronto fra due rami con resistenze separate e due LED con una resistenza in comune](img/02-02-due-rami.svg)
+
+*Figura 2 – ogni ramo LED ha la propria resistenza.*
 
 | Fase | GPIO 18, LED A | GPIO 19, LED B |
 | --- | --- | --- |
@@ -29,6 +39,10 @@ Due LED richiedono due rami in parallelo rispetto alla massa, ciascuno con la pr
 | B | LOW | HIGH |
 
 La sequenza delle scritture conta. Per passare da A a B spegni A prima di accendere B. Le istruzioni non vengono eseguite simultaneamente: esiste un piccolo intervallo con entrambi spenti. Nel nostro esercizio è accettabile e impedisce sovrapposizioni intenzionali.
+
+![Diagramma temporale dei due LED alternati ogni 500 ms](img/02-02-fasi-due-led.svg)
+
+*Figura 3 – le fasi A e B dell’esempio 02_01, con STEP_MS di 500 ms.*
 
 ### Collegamento con l’architettura
 

@@ -1,5 +1,7 @@
 # Variazione della temporizzazione
 
+> Lo stesso circuito del LED lampeggiante con tempi diversi di accensione e spegnimento. L’esempio aiuta a distinguere la durata dell’accensione dal periodo completo del ciclo, confrontando che cosa cambia nel lampeggio quando si modificano i due tempi.
+
 ## Obiettivo e prerequisiti
 
 Distinguere durata dell’accensione e durata di un ciclo completo. Leggi prima la [guida associata](../../03-Primo-programma.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

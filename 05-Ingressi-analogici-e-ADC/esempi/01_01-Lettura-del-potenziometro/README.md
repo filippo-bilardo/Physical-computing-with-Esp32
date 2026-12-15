@@ -1,5 +1,7 @@
 # Lettura del potenziometro
 
+> Il primo contatto con l’ADC: un potenziometro sul GPIO 34 e un programma che stampa ogni 200 ms il codice letto, da 0 a 4095. L’esempio si prova in Wokwi e sulla scheda reale, dove compaiono rumore e zona morta.
+
 ## Obiettivo e prerequisiti
 
 Leggere il potenziometro su GPIO 34 e stampare un codice da 0 a 4095 ogni 200 ms, nei due linguaggi. Leggi prima la [guida associata](../../01-Potenziometro-e-ADC.md) e, se non l'hai ancora fatto, la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

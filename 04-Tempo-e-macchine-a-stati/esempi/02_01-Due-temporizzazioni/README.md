@@ -1,5 +1,7 @@
 # Due temporizzazioni indipendenti
 
+> Due LED che cambiano stato con ritmi diversi, 250 ms e 700 ms, nello stesso ciclo principale. Ogni attività ha il proprio riferimento temporale, così i due lampeggi restano indipendenti.
+
 ## Obiettivo e prerequisiti
 
 Far cambiare il rosso ogni 250 ms e il giallo ogni 700 ms mediante due riferimenti temporali indipendenti. Leggi la [guida associata](../../02-Temporizzazioni-indipendenti.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

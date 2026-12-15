@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Dallo sketch alla Flash">
+<title>Dallo sketch alla Flash</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="1000" height="300" fill="#ffffff"/>
+<rect x="10.0" y="80.0" width="475.0" height="180.0" rx="10" fill="#eaf2fc" stroke="none" stroke-width="0"/>
+<text x="22.0" y="100.0" font-size="12" fill="#257de0" text-anchor="start" font-weight="bold">computer</text>
+<rect x="510.0" y="80.0" width="480.0" height="180.0" rx="10" fill="#fdeee6" stroke="none" stroke-width="0"/>
+<text x="522.0" y="100.0" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">scheda DevKit</text>
+<rect x="20.0" y="140.0" width="135.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="87.5" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Sketch C++</text>
+<text x="87.5" y="188.6" font-size="12" fill="#666666" text-anchor="middle">cpp.ino</text>
+<rect x="180.0" y="140.0" width="135.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="247.5" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Compilatore</text>
+<text x="247.5" y="188.6" font-size="12" fill="#666666" text-anchor="middle">core Arduino-ESP32</text>
+<line x1="155.0" y1="175.0" x2="178.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="340.0" y="140.0" width="135.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="407.5" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Firmware</text>
+<text x="407.5" y="188.6" font-size="12" fill="#666666" text-anchor="middle">file binario</text>
+<line x1="315.0" y1="175.0" x2="338.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="520.0" y="140.0" width="135.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="587.5" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">USB-UART</text>
+<text x="587.5" y="188.6" font-size="12" fill="#666666" text-anchor="middle">convertitore</text>
+<rect x="680.0" y="140.0" width="135.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="747.5" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Bootloader</text>
+<text x="747.5" y="188.6" font-size="12" fill="#666666" text-anchor="middle">nel chip ESP32</text>
+<line x1="655.0" y1="175.0" x2="678.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<rect x="840.0" y="140.0" width="135.0" height="70.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="907.5" y="170.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">Flash</text>
+<text x="907.5" y="188.6" font-size="12" fill="#666666" text-anchor="middle">firmware salvato</text>
+<line x1="815.0" y1="175.0" x2="838.0" y2="175.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="475.0" y1="175.0" x2="518.0" y2="175.0" stroke="#f47230" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#af47230)"/>
+<text x="497.5" y="167.0" font-size="11" fill="#f47230" text-anchor="middle">USB</text>
+<line x1="20.0" y1="60.0" x2="475.0" y2="60.0" stroke="#257de0" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="20.0" y1="55.0" x2="20.0" y2="65.0" stroke="#257de0" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="475.0" y1="55.0" x2="475.0" y2="65.0" stroke="#257de0" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="26.0" y="50.0" width="219.2" height="20.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="34.0" y="64.0" font-size="12" fill="#257de0" text-anchor="start" font-weight="bold">Verifica: solo compilazione</text>
+<line x1="20.0" y1="30.0" x2="975.0" y2="30.0" stroke="#f47230" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="20.0" y1="25.0" x2="20.0" y2="35.0" stroke="#f47230" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="975.0" y1="25.0" x2="975.0" y2="35.0" stroke="#f47230" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="26.0" y="20.0" width="287.6" height="20.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="34.0" y="34.0" font-size="12" fill="#f47230" text-anchor="start" font-weight="bold">Carica: compila e scrive nella Flash</text>
+<text x="20.0" y="285.0" font-size="12" fill="#666666" text-anchor="start">Il monitor seriale usa la stessa porta nel verso opposto: ESP32 → UART → convertitore → USB → computer.</text>
+</svg>

@@ -1,5 +1,7 @@
 # Installare Arduino IDE e la board DOIT ESP32 DEVKIT V1
 
+> Una procedura passo passo per installare Arduino IDE, aggiungere il core ESP32 e selezionare la scheda DOIT ESP32 DEVKIT V1. Si conclude con la compilazione e il caricamento del primo esempio e con i rimedi più comuni quando il caricamento resta fermo su Connecting.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: saper installare un’applicazione e riconoscere file e cartelle; aver letto le guide 01 e 02. Questa guida approfondisce la preparazione dell’ambiente: puoi consultarla prima di eseguire il primo programma della guida 03.
@@ -21,6 +23,10 @@ Sketch C++ → compilatore per ESP32 → firmware → USB del computer
 ```
 
 La CPU esegue il firmware dalla piattaforma ESP32; il convertitore USB-UART trasferisce dati, non compila lo sketch. Per driver e riconoscimento della porta usa la [guida USB-seriale](05-Driver-USB-seriale.md).
+
+![Passaggi dallo sketch alla Flash: compilatore, firmware, USB, convertitore, bootloader](img/01-04-dallo-sketch-alla-flash.svg)
+
+*Figura 1 – Verifica si ferma al firmware sul computer; Carica lo trasferisce nella Flash della scheda.*
 
 ## 1. Identificare la scheda e preparare il materiale
 
@@ -78,6 +84,10 @@ Il caricamento scrive firmware nella Flash: se la scheda eseguiva MicroPython, s
 ### Se il caricamento resta su Connecting
 
 Per una scheda che non entra automaticamente nel bootloader, prova la sequenza manuale: tieni premuto **BOOT**, premi e rilascia **EN/RESET**, avvia il caricamento e rilascia BOOT quando inizia la scrittura. Dopo il caricamento rilascia tutti i pulsanti e premi EN se necessario. BOOT controlla la condizione di avvio; EN riavvia il chip. La [documentazione esptool](https://docs.espressif.com/projects/esptool/en/latest/esp32/advanced-topics/boot-mode-selection.html) spiega il meccanismo.
+
+![Sequenza temporale dei pulsanti BOOT ed EN durante il caricamento](img/01-04-sequenza-boot-en.svg)
+
+*Figura 2 – BOOT resta premuto mentre EN riavvia il chip; si rilascia quando inizia la scrittura.*
 
 Non confondere velocità di upload e baud del monitor: sono impostazioni differenti. Se la comunicazione di upload è instabile, prova un altro cavo dati e una velocità di upload più bassa, ad esempio 115200, senza cambiare il codice.
 

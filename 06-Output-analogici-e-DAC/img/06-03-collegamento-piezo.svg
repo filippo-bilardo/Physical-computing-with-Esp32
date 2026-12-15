@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 230" width="820" height="230" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Collegamento del piezo passivo">
+<title>Collegamento del piezo passivo</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="820" height="230" fill="#ffffff"/>
+<rect x="20.0" y="60.0" width="180.0" height="100.0" rx="10" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<text x="110.0" y="86.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">ESP32</text>
+<circle cx="200.0" cy="130.0" r="4.0" fill="#d4a72c" stroke="#191919" stroke-width="1"/>
+<text x="190.0" y="134.0" font-size="12" fill="#ffffff" text-anchor="end">GPIO 18</text>
+<line x1="204.0" y1="130.0" x2="280.0" y2="130.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<polyline points="280.0,130.0 304.0,130.0 310.0,121.0 322.0,139.0 334.0,121.0 346.0,139.0 358.0,121.0 370.0,139.0 376.0,130.0 400.0,130.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340.0" y="114.0" font-size="12" fill="#666666" text-anchor="middle">1 kΩ</text>
+<line x1="400.0" y1="130.0" x2="470.0" y2="130.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="470.0" y1="130.0" x2="492.0" y2="130.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="508.0" y1="130.0" x2="530.0" y2="130.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<rect x="492.0" y="114.0" width="16.0" height="32.0" rx="2" fill="#ffffff" stroke="#191919" stroke-width="1.8"/>
+<line x1="486.0" y1="114.0" x2="486.0" y2="146.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<line x1="514.0" y1="114.0" x2="514.0" y2="146.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<text x="480.0" y="108.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">+</text>
+<text x="500.0" y="168.0" font-size="12" fill="#666666" text-anchor="middle">piezo passivo</text>
+<line x1="530.0" y1="130.0" x2="620.0" y2="130.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="620.0" y1="130.0" x2="620.0" y2="140.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="608.0" y1="140.0" x2="632.0" y2="140.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="612.0" y1="145.0" x2="628.0" y2="145.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<line x1="616.0" y1="150.0" x2="624.0" y2="150.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt"/>
+<text x="636.0" y="152.0" font-size="12" fill="#666666" text-anchor="start">GND</text>
+<text x="20.0" y="215.0" font-size="12" fill="#666666" text-anchor="start">Piccolo piezo passivo ad alta impedenza: + verso la resistenza, − verso GND. Niente altoparlanti da 8 Ω.</text>
+</svg>

@@ -1,5 +1,7 @@
 # Installare e verificare il driver USB-seriale
 
+> La guida aiuta a riconoscere il convertitore USB-seriale della scheda e a installarne il driver su Windows, macOS e Linux. Fornisce un percorso di diagnosi per distinguere un problema di driver da uno di cavo, di permessi o di caricamento, e una verifica finale con Arduino IDE e Thonny.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: nozioni di scheda, USB e porta seriale; computer e DOIT ESP32 DEVKIT V1 con cavo dati. Puoi usare questa guida durante l’[installazione di Arduino IDE](04-Arduino-IDE-e-DOIT-DevKit-V1.md).
@@ -15,6 +17,10 @@ Arduino IDE / Thonny → driver del sistema → USB → convertitore USB-UART �
 ```
 
 Il driver gira sul computer, il firmware sulla scheda. Installare il core ESP32 nell’IDE non equivale a installare il driver; installare un driver non carica uno sketch nella Flash. La porta serve sia al caricamento sia ai messaggi della console, usata da una sola applicazione alla volta.
+
+![Catena dal programma al firmware con il guasto tipico di ogni anello](img/01-05-catena-e-guasti.svg)
+
+*Figura 1 – ogni anello della catena ha un guasto tipico: individualo prima di reinstallare qualcosa.*
 
 ## 1. Identificare il convertitore
 
@@ -122,6 +128,10 @@ Il [primo esempio](esempi/03_01-LED-lampeggiante/README.md) contiene i programmi
 | Porta presente, risorsa occupata | Un’altra applicazione sta usando la seriale |
 | Porta disponibile, upload bloccato | Board selezionata, bootloader e sequenza BOOT/EN; vedi guida 04 |
 | Upload riuscito, testo illeggibile | Baud del monitor non coerente col programma |
+
+![Schema di diagnosi del collegamento USB a domande successive](img/01-05-diagnosi.svg)
+
+*Figura 2 – diagnosi in ordine: dispositivo, porta, accesso, caricamento, baud.*
 
 Non reinstallare il driver come primo rimedio per qualsiasi errore di compilazione: la compilazione avviene prima della comunicazione USB. Non sono state eseguite installazioni di driver sui sistemi degli studenti durante la preparazione di questa guida.
 

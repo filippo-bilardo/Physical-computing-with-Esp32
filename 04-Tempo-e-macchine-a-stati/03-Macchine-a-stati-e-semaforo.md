@@ -1,5 +1,7 @@
 # Macchine a stati e semaforo
 
+> La guida introduce le macchine a stati con un semaforo pedonale: stati, uscite associate, eventi del pulsante e condizioni temporali vengono descritti in una tabella delle transizioni. Una traccia temporale permette di seguire passo passo il comportamento del programma.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: guide 01–02 e debounce dell'esercitazione 03. Imparerai a separare stato, evento e condizione temporale, e a descrivere il programma con una tabella delle transizioni.
@@ -22,6 +24,10 @@ Nell'[esempio completo](esempi/03_01-Semaforo-con-richiesta/README.md) la CPU ri
 | `AUTO_GIALLO` | spento | acceso | spento | spento |
 | `PEDONI_VERDE` | acceso | spento | spento | acceso |
 | `PAUSA_ROSSA` | acceso | spento | spento | spento |
+
+![Diagramma degli stati del semaforo con le luci accese in ciascuno stato](img/04-03-stati-e-uscite.svg)
+
+*Figura 1 – i quattro stati con le uscite, le durate e le condizioni di transizione.*
 
 La funzione `enterState()` / `enter_state()` assegna le uscite e registra l'istante d'ingresso. Ripetere quell'assegnazione temporale a ogni giro impedirebbe la scadenza: si misurerebbe sempre da un istante appena aggiornato.
 
@@ -96,6 +102,10 @@ Supponi che la richiesta diventi stabile a 1030 ms dall'avvio, senza ritardi app
 | 7000 ms | `PEDONI_VERDE` |
 | 11000 ms | `PAUSA_ROSSA` |
 | 12000 ms | `AUTO_VERDE`, nuovo riferimento temporale |
+
+![Traccia temporale del semaforo con richiesta accettata a 1030 ms](img/04-03-traccia-temporale.svg)
+
+*Figura 2 – la traccia della tabella: stato, prenotazione, greenReady e verde pedoni nel tempo.*
 
 Un'altra pressione nel verde successivo avrà ancora il vincolo del nuovo intervallo minimo di 5 s. I tempi della tabella sono un modello nominale, non misure garantite del firmware.
 

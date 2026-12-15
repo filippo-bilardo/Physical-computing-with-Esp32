@@ -1,5 +1,7 @@
 # Pulsante con debounce temporale
 
+> Un comando a memoria: ogni pressione alterna lo stato del LED. La pressione viene accettata solo dopo 30 ms di letture stabili, misurati con il tempo trascorso e senza bloccare il programma.
+
 ## Obiettivo e prerequisiti
 
 Accettare una pressione dopo 30 ms di letture stabili e alternare il LED una sola volta. Leggi prima la [guida associata](../../03-Debounce-e-comando-a-memoria.md) e prepara gli ambienti seguendo la [guida di installazione](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

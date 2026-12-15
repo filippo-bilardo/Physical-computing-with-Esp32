@@ -1,5 +1,7 @@
 # Melodia con buzzer
 
+> Una breve melodia monofonica descritta da due tabelle, note e durate, e suonata con il PWM. Ogni nota suona per l’80 % della sua durata e il programma mantiene breve ogni giro del ciclo.
+
 ## Obiettivo e prerequisiti
 
 Riprodurre una breve sequenza monofonica con note, durata e articolazione, mantenendo breve il giro del programma. Leggi la [guida associata](../../04-Melodie-e-audio-con-DAC.md) e la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

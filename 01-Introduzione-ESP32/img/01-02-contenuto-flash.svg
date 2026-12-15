@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Contenuto della Flash con Arduino e con MicroPython">
+<title>Contenuto della Flash con Arduino e con MicroPython</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="880" height="280" fill="#ffffff"/>
+<text x="20.0" y="60.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">Arduino</text>
+<rect x="140.0" y="30.0" width="120.0" height="60.0" rx="6" fill="#f3f4f6" stroke="#ffffff" stroke-width="2"/>
+<text x="200.0" y="56.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">bootloader</text>
+<text x="200.0" y="75.0" font-size="11" fill="#666666" text-anchor="middle">avvio</text>
+<rect x="260.0" y="30.0" width="600.0" height="60.0" rx="6" fill="#fdeee6" stroke="#ffffff" stroke-width="2"/>
+<text x="560.0" y="56.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">firmware</text>
+<text x="560.0" y="75.0" font-size="11" fill="#666666" text-anchor="middle">sketch compilato con il core ESP32</text>
+<text x="20.0" y="150.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold">MicroPython</text>
+<rect x="140.0" y="120.0" width="120.0" height="60.0" rx="6" fill="#f3f4f6" stroke="#ffffff" stroke-width="2"/>
+<text x="200.0" y="146.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">bootloader</text>
+<text x="200.0" y="165.0" font-size="11" fill="#666666" text-anchor="middle">avvio</text>
+<rect x="260.0" y="120.0" width="330.0" height="60.0" rx="6" fill="#eaf2fc" stroke="#ffffff" stroke-width="2"/>
+<text x="425.0" y="146.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">firmware</text>
+<text x="425.0" y="165.0" font-size="11" fill="#666666" text-anchor="middle">interprete MicroPython</text>
+<rect x="590.0" y="120.0" width="270.0" height="60.0" rx="6" fill="#e3f6f1" stroke="#ffffff" stroke-width="2"/>
+<text x="725.0" y="146.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">filesystem</text>
+<text x="725.0" y="165.0" font-size="11" fill="#666666" text-anchor="middle">main.py e altri file</text>
+<text x="140.0" y="215.0" font-size="12" fill="#666666" text-anchor="start">Caricare uno sketch Arduino sostituisce il firmware MicroPython: per tornare serve reinstallarlo,</text>
+<text x="140.0" y="232.0" font-size="12" fill="#666666" text-anchor="start">e i file salvati sulla scheda possono andare persi. Copiali prima sul computer. Proporzioni indicative.</text>
+</svg>

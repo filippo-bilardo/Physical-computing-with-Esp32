@@ -1,5 +1,7 @@
 # Media mobile e filtro esponenziale
 
+> Un campionamento regolare ogni 20 ms con due filtri applicati agli stessi dati: media mobile di 8 campioni e filtro esponenziale con α = 1/8. Le tre colonne stampate si confrontano con il plotter seriale.
+
 ## Obiettivo e prerequisiti
 
 Campionare ogni 20 ms e confrontare sugli stessi dati il valore grezzo, la media mobile di 8 campioni e il filtro esponenziale con α = 1/8. Leggi prima la [guida associata](../../03-Campionamento-rumore-e-filtri.md) e, se non l'hai ancora fatto, la [guida agli ambienti](../../../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md).

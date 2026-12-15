@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Indici, numeri GPIO e LED">
+<title>Indici, numeri GPIO e LED</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="860" height="300" fill="#ffffff"/>
+<text x="30.0" y="60.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">indice i</text>
+<text x="30.0" y="130.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">LED_PINS[i]</text>
+<text x="30.0" y="210.0" font-size="13" fill="#191919" text-anchor="start" font-weight="bold">LED</text>
+<rect x="220.0" y="35.0" width="110.0" height="40.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="275.0" y="59.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">0</text>
+<rect x="220.0" y="105.0" width="110.0" height="44.0" rx="8" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="275.0" y="131.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">18</text>
+<line x1="275.0" y1="75.0" x2="275.0" y2="103.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="275.0" y1="149.0" x2="275.0" y2="184.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<path d="M263,193 L287,193 L275,217 Z" fill="#e5484d" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="263.0" y1="217.0" x2="287.0" y2="217.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<text x="275.0" y="248.0" font-size="12" fill="#666666" text-anchor="middle">rosso</text>
+<rect x="370.0" y="35.0" width="110.0" height="40.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="425.0" y="59.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">1</text>
+<rect x="370.0" y="105.0" width="110.0" height="44.0" rx="8" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="425.0" y="131.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">19</text>
+<line x1="425.0" y1="75.0" x2="425.0" y2="103.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="425.0" y1="149.0" x2="425.0" y2="184.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<path d="M413,193 L437,193 L425,217 Z" fill="#f2c12e" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="413.0" y1="217.0" x2="437.0" y2="217.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<text x="425.0" y="248.0" font-size="12" fill="#666666" text-anchor="middle">giallo</text>
+<rect x="520.0" y="35.0" width="110.0" height="40.0" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="575.0" y="59.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">2</text>
+<rect x="520.0" y="105.0" width="110.0" height="44.0" rx="8" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="575.0" y="131.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="bold">21</text>
+<line x1="575.0" y1="75.0" x2="575.0" y2="103.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<line x1="575.0" y1="149.0" x2="575.0" y2="184.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<path d="M563,193 L587,193 L575,217 Z" fill="#2fb344" stroke="#191919" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="563.0" y1="217.0" x2="587.0" y2="217.0" stroke="#191919" stroke-width="2.2" stroke-linecap="butt"/>
+<text x="575.0" y="248.0" font-size="12" fill="#666666" text-anchor="middle">verde</text>
+<rect x="670" y="35" width="110" height="40" rx="8" fill="#ffffff" stroke="#e5484d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="725.0" y="60.0" font-size="13" fill="#e5484d" text-anchor="middle" font-weight="bold">3</text>
+<text x="725.0" y="100.0" font-size="12" fill="#e5484d" text-anchor="middle">fuori dall’array</text>
+<text x="725.0" y="118.0" font-size="12" fill="#e5484d" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">i &lt; 3, non i &lt;= 3</text>
+<text x="30.0" y="285.0" font-size="12" fill="#666666" text-anchor="start">L’indice parte da 0 ed è la posizione nella collezione; il valore contenuto è il numero del GPIO.</text>
+</svg>

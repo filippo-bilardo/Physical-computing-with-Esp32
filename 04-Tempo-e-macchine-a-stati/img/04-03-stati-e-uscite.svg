@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Stati e uscite del semaforo">
+<title>Stati e uscite del semaforo</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="940" height="470" fill="#ffffff"/>
+<rect x="60.0" y="40.0" width="300.0" height="130.0" rx="12" fill="#ffffff" stroke="#257de0" stroke-width="1.8"/>
+<text x="76.0" y="70.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">AUTO_VERDE</text>
+<rect x="260.0" y="56.0" width="34.0" height="92.0" rx="8" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<circle cx="277.0" cy="73.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="277.0" cy="102.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="277.0" cy="131.0" r="10.0" fill="#2fb344" stroke="none" stroke-width="0"/>
+<circle cx="314.0" cy="131.0" r="10.0" fill="#d1d5db" stroke="none" stroke-width="0"/>
+<text x="314.0" y="160.0" font-size="10" fill="#666666" text-anchor="middle">pedoni</text>
+<rect x="560.0" y="40.0" width="300.0" height="130.0" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.8"/>
+<text x="576.0" y="70.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">AUTO_GIALLO</text>
+<rect x="760.0" y="56.0" width="34.0" height="92.0" rx="8" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<circle cx="777.0" cy="73.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="777.0" cy="102.0" r="10.0" fill="#f2c12e" stroke="none" stroke-width="0"/>
+<circle cx="777.0" cy="131.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="814.0" cy="131.0" r="10.0" fill="#d1d5db" stroke="none" stroke-width="0"/>
+<text x="814.0" y="160.0" font-size="10" fill="#666666" text-anchor="middle">pedoni</text>
+<rect x="560.0" y="280.0" width="300.0" height="130.0" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.8"/>
+<text x="576.0" y="310.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">PEDONI_VERDE</text>
+<rect x="760.0" y="296.0" width="34.0" height="92.0" rx="8" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<circle cx="777.0" cy="313.0" r="10.0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<circle cx="777.0" cy="342.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="777.0" cy="371.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="814.0" cy="371.0" r="10.0" fill="#2fb344" stroke="none" stroke-width="0"/>
+<text x="814.0" y="400.0" font-size="10" fill="#666666" text-anchor="middle">pedoni</text>
+<rect x="60.0" y="280.0" width="300.0" height="130.0" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.8"/>
+<text x="76.0" y="310.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold" font-family="DejaVu Sans Mono, monospace" xml:space="preserve">PAUSA_ROSSA</text>
+<rect x="260.0" y="296.0" width="34.0" height="92.0" rx="8" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<circle cx="277.0" cy="313.0" r="10.0" fill="#e5484d" stroke="none" stroke-width="0"/>
+<circle cx="277.0" cy="342.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="277.0" cy="371.0" r="10.0" fill="#4b5563" stroke="none" stroke-width="0"/>
+<circle cx="314.0" cy="371.0" r="10.0" fill="#d1d5db" stroke="none" stroke-width="0"/>
+<text x="314.0" y="400.0" font-size="10" fill="#666666" text-anchor="middle">pedoni</text>
+<text x="76.0" y="94.0" font-size="13" fill="#666666" text-anchor="start">almeno 5 s</text>
+<text x="576.0" y="94.0" font-size="13" fill="#666666" text-anchor="start">2 s</text>
+<text x="576.0" y="334.0" font-size="13" fill="#666666" text-anchor="start">4 s</text>
+<text x="76.0" y="334.0" font-size="13" fill="#666666" text-anchor="start">1 s</text>
+<text x="76.0" y="124.0" font-size="12" fill="#f47230" text-anchor="start">pressione: prenota</text>
+<text x="76.0" y="142.0" font-size="11" fill="#666666" text-anchor="start">(una sola, niente coda)</text>
+<line x1="360.0" y1="90.0" x2="556.0" y2="90.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="458.0" y="80.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">prenotazione e ≥ 5 s</text>
+<line x1="710.0" y1="170.0" x2="710.0" y2="276.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="722.0" y="228.0" font-size="12" fill="#191919" text-anchor="start" font-weight="bold">dopo 2 s</text>
+<line x1="556.0" y1="345.0" x2="364.0" y2="345.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="458.0" y="335.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">dopo 4 s</text>
+<line x1="210.0" y1="280.0" x2="210.0" y2="174.0" stroke="#191919" stroke-width="1.8" stroke-linecap="butt" marker-end="url(#a191919)"/>
+<text x="222.0" y="232.0" font-size="12" fill="#191919" text-anchor="start" font-weight="bold">dopo 1 s</text>
+<text x="30.0" y="450.0" font-size="12" fill="#666666" text-anchor="start">Rosso, giallo e verde auto su GPIO 18, 19 e 21; verde pedoni su GPIO 22. Le pressioni fuori dal verde auto sono ignorate.</text>
+</svg>

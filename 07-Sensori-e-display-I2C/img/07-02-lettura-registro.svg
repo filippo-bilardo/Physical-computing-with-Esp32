@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 260" width="940" height="260" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Lettura di un registro del BMP180">
+<title>Lettura di un registro del BMP180</title>
+<defs><marker id="a191919" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#191919"/></marker><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker><marker id="ae5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e5484d"/></marker><marker id="a2fb344" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fb344"/></marker></defs>
+<rect width="940" height="260" fill="#ffffff"/>
+<rect x="20.0" y="60.0" width="40.0" height="42.0" rx="4" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="40.0" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">S</text>
+<rect x="62.0" y="60.0" width="100.0" height="42.0" rx="4" fill="#eaf2fc" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="112.0" y="79.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">0x77 + W</text>
+<text x="112.0" y="94.0" font-size="10" fill="#666666" text-anchor="middle">indirizzo</text>
+<rect x="164.0" y="60.0" width="50.0" height="42.0" rx="4" fill="#e6f6ea" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="189.0" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="216.0" y="60.0" width="90.0" height="42.0" rx="4" fill="#fdeee6" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="261.0" y="79.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">0xF6</text>
+<text x="261.0" y="94.0" font-size="10" fill="#666666" text-anchor="middle">registro</text>
+<rect x="308.0" y="60.0" width="50.0" height="42.0" rx="4" fill="#e6f6ea" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="333.0" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="360.0" y="60.0" width="40.0" height="42.0" rx="4" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="380.0" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">Sr</text>
+<rect x="402.0" y="60.0" width="100.0" height="42.0" rx="4" fill="#eaf2fc" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="452.0" y="79.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">0x77 + R</text>
+<text x="452.0" y="94.0" font-size="10" fill="#666666" text-anchor="middle">indirizzo</text>
+<rect x="504.0" y="60.0" width="50.0" height="42.0" rx="4" fill="#e6f6ea" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="529.0" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="556.0" y="60.0" width="80.0" height="42.0" rx="4" fill="#e3f6f1" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="596.0" y="79.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">MSB</text>
+<text x="596.0" y="94.0" font-size="10" fill="#666666" text-anchor="middle">UT alto</text>
+<rect x="638.0" y="60.0" width="50.0" height="42.0" rx="4" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="663.0" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="690.0" y="60.0" width="80.0" height="42.0" rx="4" fill="#e3f6f1" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="730.0" y="79.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">LSB</text>
+<text x="730.0" y="94.0" font-size="10" fill="#666666" text-anchor="middle">UT basso</text>
+<rect x="772.0" y="60.0" width="55.0" height="42.0" rx="4" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="799.5" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">NACK</text>
+<rect x="829.0" y="60.0" width="40.0" height="42.0" rx="4" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="849.0" y="86.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="bold">P</text>
+<line x1="20.0" y1="125.0" x2="358.0" y2="125.0" stroke="#191919" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="20.0" y="145.0" font-size="12" fill="#191919" text-anchor="start">1. il controller scrive quale registro leggere</text>
+<line x1="360.0" y1="125.0" x2="871.0" y2="125.0" stroke="#191919" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="360.0" y="145.0" font-size="12" fill="#191919" text-anchor="start">2. ripartenza (Sr) e lettura dei due byte</text>
+<text x="20.0" y="190.0" font-size="12" fill="#666666" text-anchor="start">Riquadri blu: indirizzo del dispositivo (7 bit + lettura/scrittura). Arancione: registro. Verde: byte del sensore.</text>
+<text x="20.0" y="208.0" font-size="12" fill="#666666" text-anchor="start">S = start, Sr = start ripetuto, P = stop. Gli ACK verdi li invia il sensore, gli altri il controller.</text>
+</svg>

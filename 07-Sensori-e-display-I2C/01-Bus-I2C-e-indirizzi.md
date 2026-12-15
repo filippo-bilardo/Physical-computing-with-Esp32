@@ -1,5 +1,7 @@
 # Bus I²C e indirizzi
 
+> La guida introduce il bus I²C: due linee condivise (SDA e SCL), resistenze di pull-up e dispositivi riconosciuti da un indirizzo a 7 bit. Mostra come collegare il sensore BMP180 e il display OLED sugli stessi pin e come interpretare il risultato di uno scanner.
+
 ## Obiettivi e prerequisiti
 
 Prerequisiti: esercitazioni 01–05, GPIO e massa comune. Imparerai a collegare due dispositivi sullo stesso bus, riconoscere gli indirizzi a 7 bit e interpretare una scansione. La 06 non è necessaria per queste prove.
@@ -19,15 +21,27 @@ Le uscite del bus lavorano con linee aperte verso massa: le resistenze **pull-up
 | 3V3 | VCC del modulo compatibile a 3,3 V | VCC del modulo compatibile a 3,3 V |
 | GND | GND | GND |
 
+![Bus I²C con ESP32, resistenze di pull-up, BMP180 e display OLED](img/07-01-bus-i2c.svg)
+
+*Figura 1 – SDA e SCL collegano in parallelo tutti i dispositivi; i pull-up riportano le linee a 3,3 V.*
+
 I collegamenti SDA/SCL sono in parallelo, non incrociati. Non collegare a 5 V le resistenze del bus ESP32.
 
 ### Indirizzi e risposte
 
 Il BMP180 usa **0x77**; l'OLED dell'esempio usa **0x3C**. Sono indirizzi a 7 bit. Il bit di lettura/scrittura viene gestito dalla periferica: non passare 0xEE al posto di 0x77. Uno scanner verifica chi risponde con ACK a un indirizzo; non identifica il modello e non dimostra che il sensore produca dati corretti.
 
+![Segnali SDA e SCL di una transazione di prova all’indirizzo 0x77 con ACK](img/07-01-transazione-di-prova.svg)
+
+*Figura 2 – start, sette bit di indirizzo, bit di scrittura e ACK: è ciò che fa lo scanner per ogni indirizzo.*
+
 La periferica I²C genera i segnali e gestisce i byte, la CPU prepara le transazioni e interpreta i risultati. Due dispositivi con lo stesso indirizzo non sono distinguibili semplicemente cambiando una variabile nel programma: servono una configurazione hardware supportata, un altro bus o un multiplexer.
 
 Lo [scanner completo](esempi/01_01-Scanner-I2C/README.md) esplora gli indirizzi 0x08–0x77 all'avvio e circa ogni 3 s. Una scansione è una sequenza di transazioni sincrone, non un'operazione istantanea.
+
+![Tabella degli indirizzi I²C da 0x00 a 0x7F con 0x3C e 0x77 evidenziati](img/07-01-mappa-indirizzi.svg)
+
+*Figura 3 – gli indirizzi esplorati dallo scanner; rispondono 0x3C e 0x77.*
 
 ## Esempi commentati
 
