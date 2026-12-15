@@ -6,7 +6,16 @@ Trasforma la posizione di una manopola in un numero e usalo per prendere decisio
 
 ![Catena di acquisizione dalla manopola al programma](img/05-01-catena-di-acquisizione.svg)
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Capire la conversione analogico-digitale:** dal potenziometro come partitore di tensione al codice a 12 bit, con risoluzione e attenuazione.
+2. **Leggere un ingresso analogico** sull'ESP32 in C++ e in MicroPython, scegliendo pin ADC1 sicuri.
+3. **Valutare la qualità di una misura:** rumore, taratura con il multimetro, differenza fra risoluzione e accuratezza.
+4. **Stabilizzare il segnale** con un campionamento regolare e con i filtri: media a blocchi, media mobile, filtro esponenziale.
+5. **Trasformare una misura in decisioni affidabili:** soglie con isteresi, tempo di conferma, LED e lampeggi regolati dalla manopola.
+6. **Passare dalla simulazione alla realtà:** provare in Wokwi e verificare sulla scheda lo stesso circuito e lo stesso programma.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** esercitazioni 01–04: uscite e ingressi digitali, pull-up e debounce, monitor seriale, temporizzazioni con `millis()` / `ticks_ms()` e macchine a stati.
 

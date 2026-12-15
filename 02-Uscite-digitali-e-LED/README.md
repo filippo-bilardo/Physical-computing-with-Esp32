@@ -4,7 +4,15 @@
 
 Passa dal singolo lampeggio a circuiti con più uscite. Studia corrente e resistenza e organizza una sequenza luminosa con dati, funzioni e cicli.
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Dimensionare un circuito LED:** legge di Ohm, caduta del LED e scelta della resistenza in serie.
+2. **Comandare le uscite digitali:** configurare i GPIO come uscite e descriverne il comportamento con una tabella degli stati.
+3. **Pilotare più LED:** collegare più rami indipendenti, ciascuno con la propria resistenza.
+4. **Organizzare il codice:** usare array, cicli e funzioni per costruire e modificare sequenze luminose.
+5. **Conoscere i limiti elettrici dei GPIO:** distinguere drive strength, limitazione della corrente e PWM.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** Esercitazione 01: ambiente configurato, caricamento dei programmi e lampeggio compresi.
 

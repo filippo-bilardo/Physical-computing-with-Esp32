@@ -4,7 +4,15 @@
 
 Dal computer al circuito: riconosci i componenti della scheda, prepara gli ambienti e realizza il primo lampeggio nei due linguaggi.
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Conoscere la scheda:** CPU, memorie RAM e Flash, GPIO e periferiche dell’ESP32 e della DOIT ESP32 DEVKIT V1.
+2. **Preparare gli ambienti di lavoro:** Wokwi, Arduino IDE con il core ESP32, MicroPython con Thonny e il driver USB-seriale.
+3. **Scrivere ed eseguire il primo programma:** il lampeggio di un LED in C++ e in MicroPython, confrontando i due linguaggi.
+4. **Comunicare con la scheda:** leggere le stampe e inviare comandi con il monitor seriale.
+5. **Lavorare per prove:** prevedere l’effetto di una modifica, simularla e verificarla sulla scheda reale.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** Nozioni iniziali di variabili, condizioni, cicli e funzioni; capacità di gestire file e installare programmi. Non serve esperienza con ESP32.
 

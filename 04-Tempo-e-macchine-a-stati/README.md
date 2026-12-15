@@ -4,7 +4,15 @@
 
 Fai avanzare un programma senza fermarne a lungo il ciclo principale. Confronta un'attesa bloccante con la misura del tempo trascorso, gestisci due LED indipendenti e costruisci un semaforo con richiesta pedonale.
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Riconoscere i limiti delle attese bloccanti:** capire perché un `delay()` lungo fa perdere eventi.
+2. **Misurare il tempo trascorso:** usare `millis()` in C++ e `ticks_ms()` / `ticks_diff()` in MicroPython.
+3. **Gestire più attività insieme:** dare a ogni attività il proprio riferimento temporale.
+4. **Progettare una macchina a stati:** descrivere stati, eventi, transizioni e uscite, poi tradurli in codice.
+5. **Integrare ingressi e tempi:** unire un pulsante filtrato a una sequenza temporizzata, come il semaforo con richiesta pedonale.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** esercitazioni 01–03: uscite digitali, pulsante con pull-up, condizioni, funzioni, fronte di pressione e debounce temporale.
 

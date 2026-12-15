@@ -4,7 +4,15 @@
 
 Leggi un comando umano e trasformalo in un evento affidabile: confronta pull-up e pull-down, riconosci i fronti e filtra i rimbalzi prima di cambiare lo stato del LED.
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Leggere un ingresso in modo affidabile:** evitare ingressi flottanti con pull-up e pull-down, interni o esterni.
+2. **Interpretare la logica del pulsante:** riconoscere logica attiva alta e attiva bassa.
+3. **Distinguere livello ed evento:** separare pressione mantenuta, fronte di pressione e fronte di rilascio.
+4. **Ricordare uno stato:** usare il polling e una variabile in RAM per un comando a memoria.
+5. **Filtrare i rimbalzi:** applicare un debounce temporale a pressione e rilascio.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** Esercitazioni 01 e 02: ingressi/uscite concettualmente distinti, condizioni, funzioni, LED e collezioni di pin. La misura del tempo trascorso è introdotta nella guida 03.
 

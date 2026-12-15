@@ -4,7 +4,15 @@
 
 Passa dalla trasmissione di byte a un protocollo testuale: collega UART2, verifica il ritorno dei dati e comanda un LED richiedendo misure ADC al dispositivo.
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Capire la trasmissione seriale asincrona:** baud rate, formato 8N1, collegamento incrociato TX/RX e massa comune.
+2. **Scegliere la UART giusta:** distinguere UART0, usata per la programmazione, da UART2 per l’applicazione.
+3. **Verificare un collegamento:** eseguire eco e loopback con timeout.
+4. **Ricevere dati in modo robusto:** ricomporre righe frammentate in un buffer limitato e recuperare dopo un errore.
+5. **Progettare un protocollo testuale:** definire comandi e risposte per comandare un LED e chiedere misure ADC.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** esercitazioni 01–05: GPIO, temporizzazioni, stringhe e ADC. Non è necessario aver completato I²C, SPI o PWM.
 

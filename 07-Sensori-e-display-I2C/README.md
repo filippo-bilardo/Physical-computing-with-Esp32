@@ -4,7 +4,15 @@
 
 Collega due dispositivi sullo stesso bus, leggi una temperatura e visualizza misura e soglia su un OLED. Il percorso introduce indirizzi, registri, driver e gestione degli errori.
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Capire il bus I²C:** collegare SDA e SCL con i pull-up e trovare gli indirizzi a 7 bit con uno scanner.
+2. **Comunicare tramite registri:** leggere la temperatura compensata del BMP180 con un driver locale.
+3. **Usare un display grafico:** disegnare in un framebuffer e trasferirlo al display SSD1306.
+4. **Presentare i dati:** mostrare temperatura, soglia regolabile e stato dell’allarme.
+5. **Gestire gli errori:** distinguere un ACK da una misura valida e segnalare i guasti dei dispositivi.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** esercitazioni 01–05: ambiente, GPIO, temporizzazioni, ADC e isteresi. L’esercitazione 06 su output analogici e audio è disponibile, ma non è necessaria per questi esempi I²C.
 

@@ -4,7 +4,15 @@
 
 Genera livelli analogici, trasforma la lettura di un potenziometro in un comando DAC e riproduci suoni con un buzzer piezo passivo. Confronta il tono prodotto dal PWM hardware con l’audio ottenuto scrivendo campioni sul DAC.
 
-## Prerequisiti e obiettivi
+## Obiettivi didattici
+
+1. **Distinguere i tipi di uscita:** uscita digitale, PWM con il suo valore medio e livello analogico del DAC.
+2. **Usare il DAC a 8 bit:** generare tensioni sull’ESP32 classico e misurarle senza sovraccaricare l’uscita.
+3. **Collegare ingresso e uscita analogici:** riscalare i codici ADC in codici DAC, riconoscendo quantizzazione e saturazione.
+4. **Produrre suoni:** pilotare un piezo passivo con il PWM e riprodurre una melodia.
+5. **Generare forme d’onda:** scrivere campioni sul DAC e valutare i limiti della temporizzazione software.
+
+## Prerequisiti e risultati attesi
 
 **Prerequisiti:** esercitazioni 01–05: ambiente, GPIO, tensione e corrente, ADC, array e temporizzazioni.
 
