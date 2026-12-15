@@ -12,7 +12,7 @@ Un **editor** modifica il testo del programma. Un **compilatore** traduce il C++
 
 Wokwi simula un microcontrollore e dispositivi collegati. Un progetto comprende codice e `diagram.json`, il file che descrive componenti e connessioni. Il file JSON non viene caricato sulla scheda reale: rappresenta il montaggio da riprodurre.
 
-Per istruzioni più dettagliate consulta [Arduino IDE e DOIT ESP32 DEVKIT V1](04-Arduino-IDE-e-DOIT-DevKit-V1.md), [driver USB-seriale](05-Driver-USB-seriale.md) e [Wokwi e Tinkercad](06-Wokwi-e-Tinkercad.md).
+Per istruzioni più dettagliate consulta [Arduino IDE e DOIT ESP32 DEVKIT V1](04-Arduino-IDE-e-DOIT-DevKit-V1.md), [driver USB-seriale](05-Driver-USB-seriale.md) e [Wokwi e Tinkercad](06-Wokwi-e-Tinkercad.md). Il [monitor seriale](07-Monitor-seriale.md) è descritto in una guida dedicata.
 
 ### Wokwi: preparazione senza hardware
 

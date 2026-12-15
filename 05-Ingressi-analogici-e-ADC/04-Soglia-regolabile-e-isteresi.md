@@ -120,14 +120,14 @@ Questa tecnica, con tre stati, è il cuore dell'[esercizio 04](esercizi/04-Allar
 
 ## Esempi commentati
 
-L'[esempio 04_01](esempi/04_01-Soglia-con-isteresi/README.md) campiona i due potenziometri ogni 20 ms, aggiorna il LED e ogni 500 ms stampa:
+L'[esempio 04_01](esempi/04_01-Soglia-con-isteresi/README.md) campiona i due potenziometri ogni 20 ms, aggiorna il LED e, ogni 25 campioni (500 ms), stampa:
 
 ```text
 segnale,soglia,bassa,alta,allarme
 2200,2047,1947,2147,1
 ```
 
-Separare **calcolo** e **stampa** permette di aggiornare il LED con un ritmo rapido senza riempire il monitor seriale. Le colonne `bassa` e `alta` rendono visibile la banda: puoi verificare a colpo d'occhio se il segnale è dentro o fuori.
+Un contatore di campioni separa **calcolo** e **stampa**: il LED si aggiorna a ogni giro, mentre il monitor seriale riceve una riga ogni 25 giri e resta leggibile. Le colonne `bassa` e `alta` rendono visibile la banda: puoi verificare a colpo d'occhio se il segnale è dentro o fuori.
 
 In MicroPython la struttura è identica:
 

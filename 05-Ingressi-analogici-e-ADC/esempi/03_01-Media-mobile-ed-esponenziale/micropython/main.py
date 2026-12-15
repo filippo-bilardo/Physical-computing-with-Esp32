@@ -1,5 +1,5 @@
 from machine import ADC, Pin
-from time import sleep_ms, ticks_ms, ticks_diff
+from time import sleep_ms
 
 # Media mobile e filtro esponenziale applicati agli stessi campioni.
 SAMPLE_MS = 20
@@ -23,24 +23,19 @@ def test_noise():
     return (seed >> 16) % (2 * NOISE + 1) - NOISE
 
 
-last_sample = ticks_ms()
-
 while True:
-    now = ticks_ms()
-    if ticks_diff(now, last_sample) >= SAMPLE_MS:
-        last_sample = now
-        raw = pot.read_u16() >> 4
-        if TEST_NOISE:
-            raw = max(0, min(4095, raw + test_noise()))
-        if not started:          # Il primo campione riempie i filtri.
-            window = [raw] * N
-            total = raw * N
-            acc = raw << SHIFT
-            started = True
-        total += raw - window[slot]  # Entra il nuovo, esce il piu' vecchio.
-        window[slot] = raw
-        slot = (slot + 1) % N
-        acc += raw - (acc >> SHIFT)  # y = y + (x - y) / 8, con soli interi.
-        print('grezzo:%d,media_mobile:%d,esponenziale:%d'
-              % (raw, total // N, acc >> SHIFT))
-    sleep_ms(1)
+    raw = pot.read_u16() >> 4
+    if TEST_NOISE:
+        raw = max(0, min(4095, raw + test_noise()))
+    if not started:          # Il primo campione riempie i filtri.
+        window = [raw] * N
+        total = raw * N
+        acc = raw << SHIFT
+        started = True
+    total += raw - window[slot]  # Entra il nuovo, esce il piu' vecchio.
+    window[slot] = raw
+    slot = (slot + 1) % N
+    acc += raw - (acc >> SHIFT)  # y = y + (x - y) / 8, con soli interi.
+    print('grezzo:%d,media_mobile:%d,esponenziale:%d'
+          % (raw, total // N, acc >> SHIFT))
+    sleep_ms(SAMPLE_MS)

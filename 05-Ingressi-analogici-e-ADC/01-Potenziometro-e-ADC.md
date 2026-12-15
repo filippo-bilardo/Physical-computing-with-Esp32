@@ -139,23 +139,23 @@ In MicroPython l'attenuazione si indica nel costruttore. Scrivila sempre: il val
 L'[esempio 01_01](esempi/01_01-Lettura-del-potenziometro/README.md) stampa un codice ogni 200 ms. Il nucleo in C++:
 
 ```cpp
-if (now - lastSample >= SAMPLE_MS) {   // Sono passati 200 ms?
-  lastSample = now;
+void loop() {
   const int code = analogRead(POT_PIN);
   Serial.println(code);
+  delay(SAMPLE_MS);                 // Attende 200 ms prima del campione successivo.
 }
 ```
 
 E in MicroPython:
 
 ```python
-if ticks_diff(now, last_sample) >= SAMPLE_MS:
-    last_sample = now
+while True:
     code = pot.read_u16() >> 4
     print(code)
+    sleep_ms(SAMPLE_MS)
 ```
 
-La struttura è quella del capitolo 04: un riferimento temporale e un controllo del tempo trascorso, senza `delay(200)`. Così, quando aggiungeremo LED e pulsanti, il programma continuerà a reagire mentre aspetta il campione successivo.
+Il programma fa una cosa sola, leggere e stampare, quindi una semplice attesa basta. Il periodo reale è un po' più lungo di 200 ms, perché si aggiunge il tempo di lettura e di stampa: per una manopola non conta. Quando il programma dovrà fare più cose con ritmi diversi, come il lampeggio della [guida 05](05-Dal-potenziometro-alle-uscite.md), torneremo a `millis()`.
 
 ### In Wokwi
 

@@ -158,4 +158,4 @@ Consulta la [tabella delle periferiche supportate](https://docs.wokwi.com/guides
 - [📑 Indice generale](../README.md)
 - [📂 Indice dell’esercitazione](./README.md)
 - [⬅️ Guida precedente](05-Driver-USB-seriale.md)
-- [➡️ Guida successiva](../02-Uscite-digitali-e-LED/01-Circuiti-LED-e-resistenze.md)
+- [➡️ Guida successiva](07-Monitor-seriale.md)

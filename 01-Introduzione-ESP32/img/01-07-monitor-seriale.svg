@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" role="img" aria-label="Percorso dei dati del monitor seriale">
+<title>Percorso dei dati del monitor seriale</title>
+<defs><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f47230"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker></defs>
+<rect width="860" height="330" fill="#ffffff"/>
+<rect x="20" y="60" width="230" height="150" rx="10" fill="#eef6ff" stroke="#257de0" stroke-width="1.5"/>
+<text x="135.0" y="90" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">Computer</text>
+<text x="135.0" y="111" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">Monitor seriale di</text>
+<text x="135.0" y="132" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">Arduino IDE, Shell di</text>
+<text x="135.0" y="153" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">Thonny o console Wokwi</text>
+<text x="135.0" y="174" font-size="13" text-anchor="middle" fill="#191919" font-weight="bold">115200 baud</text>
+<rect x="315" y="60" width="230" height="150" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="430.0" y="90" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">Convertitore</text>
+<text x="430.0" y="111" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">USB-UART</text>
+<text x="430.0" y="132" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">CP2102 o CH340</text>
+<text x="430.0" y="153" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">sulla DEVKIT V1</text>
+<rect x="610" y="60" width="230" height="150" rx="10" fill="#eef6ff" stroke="#257de0" stroke-width="1.5"/>
+<text x="725.0" y="90" font-size="15" text-anchor="middle" fill="#191919" font-weight="bold">ESP32</text>
+<text x="725.0" y="111" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">UART0: pin TX0 e RX0</text>
+<text x="725.0" y="132" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" font-family="DejaVu Sans Mono, Consolas, monospace">Serial.begin(115200)</text>
+<text x="725.0" y="153" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" font-family="DejaVu Sans Mono, Consolas, monospace">Serial.println(...)</text>
+<text x="725.0" y="174" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" font-family="DejaVu Sans Mono, Consolas, monospace">print(...)</text>
+<line x1="608" y1="115" x2="548" y2="115" stroke="#257de0" stroke-width="2.5" marker-end="url(#a257de0)"/>
+<line x1="313" y1="115" x2="253" y2="115" stroke="#257de0" stroke-width="2.5" marker-end="url(#a257de0)"/>
+<line x1="252" y1="160" x2="312" y2="160" stroke="#f47230" stroke-width="2.5" marker-end="url(#af47230)"/>
+<line x1="547" y1="160" x2="607" y2="160" stroke="#f47230" stroke-width="2.5" marker-end="url(#af47230)"/>
+<text x="282" y="142" font-size="12" text-anchor="middle" fill="#191919" font-weight="bold">USB</text>
+<text x="577" y="142" font-size="12" text-anchor="middle" fill="#191919" font-weight="bold">UART</text>
+<text x="430" y="250" font-size="13" text-anchor="middle" fill="#257de0" font-weight="bold">dalla scheda al computer: stampe, misure, messaggi di debug</text>
+<text x="430" y="275" font-size="13" text-anchor="middle" fill="#f47230" font-weight="bold">dal computer alla scheda: comandi digitati nel monitor (Serial.read…, input())</text>
+<text x="430" y="310" font-size="12" text-anchor="middle" fill="#666666" font-weight="normal">Le due estremità devono usare la stessa velocità, altrimenti compaiono caratteri senza senso.</text>
+</svg>

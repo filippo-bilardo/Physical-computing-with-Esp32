@@ -32,7 +32,7 @@ Al termine saprai:
 
 **Simulazione:** ogni esempio ed esercizio ha un `diagram.json` per [Wokwi](https://wokwi.com) con la scheda `wokwi-esp32-devkit-v1`, gli stessi componenti e gli stessi pin del montaggio reale. Il programma che funziona in Wokwi si carica sulla scheda senza modifiche.
 
-**Scheda reale:** C++ con Arduino IDE e core Arduino-ESP32 (scheda *DOIT ESP32 DEVKIT V1*); MicroPython con Thonny e firmware ESP32. La [guida agli ambienti](../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md) spiega l'installazione.
+**Scheda reale:** C++ con Arduino IDE e core Arduino-ESP32 (scheda *DOIT ESP32 DEVKIT V1*); MicroPython con Thonny e firmware ESP32. La [guida agli ambienti](../01-Introduzione-ESP32/02-Ambienti-di-sviluppo.md) spiega l'installazione; la [guida al monitor seriale](../01-Introduzione-ESP32/07-Monitor-seriale.md) spiega come leggere le stampe e tracciarne il grafico.
 
 ### Pin usati nel capitolo
 

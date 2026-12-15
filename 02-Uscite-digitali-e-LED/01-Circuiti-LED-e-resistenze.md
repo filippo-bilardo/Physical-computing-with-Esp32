@@ -120,5 +120,5 @@ Le attività sul codice e sulla logica sono eseguibili in Wokwi; montaggio, misu
 
 - [📑 Indice generale](../README.md)
 - [📂 Indice dell’esercitazione](./README.md)
-- [⬅️ Guida precedente](../01-Introduzione-ESP32/06-Wokwi-e-Tinkercad.md)
+- [⬅️ Guida precedente](../01-Introduzione-ESP32/07-Monitor-seriale.md)
 - [➡️ Guida successiva](02-GPIO-e-uscite-digitali.md)

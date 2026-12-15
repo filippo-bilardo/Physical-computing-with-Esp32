@@ -32,7 +32,7 @@ In Wokwi usa il [diagramma fornito](diagram.json); il simulatore non ha un multi
 
 Scrivi un programma, in C++ o in MicroPython (meglio in entrambi), che rispetti questi requisiti:
 
-1. legge GPIO 34 ogni **10 ms** senza usare `delay()` o `sleep_ms()` lunghi;
+1. legge GPIO 34 ogni **10 ms** (basta `delay(10)` o `sleep_ms(10)`);
 2. ogni **16 campioni** calcola la media intera (media a blocchi);
 3. converte la media in millivolt con la retta per due punti `(C1, MV1)` e `(C2, MV2)`, dichiarati come costanti;
 4. legge anche i millivolt calibrati della piattaforma (`analogReadMilliVolts()` o `read_uv()`);
@@ -62,7 +62,7 @@ Scrivi un programma, in C++ o in MicroPython (meglio in entrambi), che rispetti 
 <details>
 <summary>Suggerimento 1: la media a blocchi</summary>
 
-Servono due variabili, la somma e il contatore. Ogni 10 ms aggiungi un campione e incrementi il contatore; quando arriva a 16 calcoli `somma / 16`, stampi e azzeri entrambe.
+Un ciclo `for` di 16 giri: in ciascuno aggiungi un campione alla somma e attendi 10 ms. Alla fine calcoli `somma / 16` e stampi. All'inizio del blocco successivo la somma riparte da zero.
 
 </details>
 
@@ -101,7 +101,7 @@ In Wokwi la tensione del cursore è esattamente `codice · 3300 / 4095` millivol
 
 | Criterio | Punti |
 | --- | --- |
-| Campionamento non bloccante e media a blocchi corretta | 3 |
+| Campionamento ogni 10 ms e media a blocchi corretta | 3 |
 | Conversione con la retta, solo interi, costanti con nomi chiari | 3 |
 | Tabella di verifica completa con errori calcolati | 2 |
 | Relazione: in quale intervallo ti fidi del voltmetro e perché | 2 |

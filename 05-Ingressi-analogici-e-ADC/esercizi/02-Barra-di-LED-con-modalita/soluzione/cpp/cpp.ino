@@ -7,15 +7,12 @@ const int LED_COUNT = 4;
 const int LED_PINS[LED_COUNT] = {18, 19, 21, 22};
 const int THRESHOLDS[LED_COUNT] = {819, 1638, 2457, 3276};
 const int H = 40;                         // Isteresi su ogni soglia.
-const unsigned long SAMPLE_MS = 20;
-const unsigned long DEBOUNCE_MS = 30;
+const unsigned long LOOP_MS = 20;         // Un giro ogni 20 ms.
 
-unsigned long lastSample;
-unsigned long lastButtonChange;
 int level = 0;
 bool dotMode = false;                     // false = barra, true = punto.
-int stableButton = HIGH;
-int lastButtonReading = HIGH;
+int stableButton = HIGH;                  // Livello accettato dopo il debounce.
+int lastReading = HIGH;                   // Lettura del giro precedente.
 
 void showLevel() {
   for (int i = 0; i < LED_COUNT; i++) {
@@ -33,20 +30,13 @@ void setup() {
     digitalWrite(LED_PINS[i], LOW);
   }
   Serial.println("evento,codice,livello,modalita");
-  lastSample = millis();
-  lastButtonChange = lastSample;
 }
 
 void loop() {
-  const unsigned long now = millis();
-
-  // Pulsante: debounce e fronte di pressione (HIGH -> LOW).
+  // Pulsante: il nuovo livello vale solo se due letture consecutive,
+  // a 20 ms di distanza, sono uguali (debounce). Premuto = HIGH -> LOW.
   const int reading = digitalRead(BUTTON_PIN);
-  if (reading != lastButtonReading) {
-    lastButtonReading = reading;
-    lastButtonChange = now;
-  }
-  if (now - lastButtonChange >= DEBOUNCE_MS && reading != stableButton) {
+  if (reading == lastReading && reading != stableButton) {
     stableButton = reading;
     if (stableButton == LOW) {
       dotMode = !dotMode;
@@ -56,25 +46,23 @@ void loop() {
       Serial.println(dotMode ? ",punto" : ",barra");
     }
   }
+  lastReading = reading;
 
-  if (now - lastSample >= SAMPLE_MS) {
-    lastSample = now;
-    const int code = analogRead(POT_PIN);
-    const int previous = level;
-    while (level < LED_COUNT && code >= THRESHOLDS[level] + H) {
-      level++;
-    }
-    while (level > 0 && code <= THRESHOLDS[level - 1] - H) {
-      level--;
-    }
-    if (level != previous) {
-      showLevel();
-      Serial.print("livello,");
-      Serial.print(code);
-      Serial.print(',');
-      Serial.print(level);
-      Serial.println(dotMode ? ",punto" : ",barra");
-    }
+  const int code = analogRead(POT_PIN);
+  const int previous = level;
+  while (level < LED_COUNT && code >= THRESHOLDS[level] + H) {
+    level++;
   }
-  delay(1);
+  while (level > 0 && code <= THRESHOLDS[level - 1] - H) {
+    level--;
+  }
+  if (level != previous) {
+    showLevel();
+    Serial.print("livello,");
+    Serial.print(code);
+    Serial.print(',');
+    Serial.print(level);
+    Serial.println(dotMode ? ",punto" : ",barra");
+  }
+  delay(LOOP_MS);
 }

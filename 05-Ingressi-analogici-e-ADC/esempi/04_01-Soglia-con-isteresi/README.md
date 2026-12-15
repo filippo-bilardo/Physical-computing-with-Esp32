@@ -44,7 +44,7 @@ L'ADC di Wokwi è ideale: niente rumore, niente zona morta. Verifica qui la logi
 ## Esecuzione su scheda reale
 
 1. Controlla collegamenti, resistenze e polarità dei LED prima di collegare l'USB.
-2. **C++:** apri `cpp/cpp.ino` in Arduino IDE, scegli la scheda **DOIT ESP32 DEVKIT V1** e la porta, poi carica. Apri il monitor seriale a **115200 baud**. Lascia il file nella cartella `cpp`: Arduino IDE richiede che lo sketch abbia il nome della sua cartella.
+2. **C++:** apri `cpp/cpp.ino` in Arduino IDE, scegli la scheda **DOIT ESP32 DEVKIT V1** e la porta, poi carica. Apri il monitor seriale a **115200 baud** (vedi la [guida al monitor seriale](../../../01-Introduzione-ESP32/07-Monitor-seriale.md)). Lascia il file nella cartella `cpp`: Arduino IDE richiede che lo sketch abbia il nome della sua cartella.
 3. **MicroPython:** in Thonny seleziona l'interprete *MicroPython (ESP32)* e la porta, salva il programma sulla scheda come `main.py` e premi Ctrl+D per riavviare. Ctrl+C interrompe il programma.
 4. Se il caricamento non parte, tieni premuto il pulsante **BOOT** della scheda finché non compare "Connecting…".
 
@@ -59,7 +59,7 @@ L'ADC di Wokwi è ideale: niente rumore, niente zona morta. Verifica qui la logi
 
 ## Come funziona
 
-La soglia è calcolata con `H + setting * (4095 - 2 * H) / 4095`, così i due limiti restano sempre fra 0 e 4095. Lo stato `alarmOn` cambia solo quando il segnale esce dalla banda, nel verso giusto. I campioni sono presi ogni 20 ms, mentre la stampa avviene ogni 500 ms: il LED reagisce rapidamente senza riempire il monitor seriale.
+La soglia è calcolata con `H + setting * (4095 - 2 * H) / 4095`, così i due limiti restano sempre fra 0 e 4095. Lo stato `alarmOn` cambia solo quando il segnale esce dalla banda, nel verso giusto. I campioni sono presi ogni 20 ms con `delay()`; un contatore fa stampare una riga ogni 25 campioni, cioè circa ogni 500 ms: il LED reagisce rapidamente senza riempire il monitor seriale.
 
 ## Modifica autonoma
 

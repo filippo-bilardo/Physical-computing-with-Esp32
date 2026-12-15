@@ -6,7 +6,7 @@
 
 Al termine di questa guida saprai:
 
-- campionare un segnale a intervalli regolari senza bloccare il programma;
+- campionare un segnale a intervalli regolari e capire quando basta `delay()` e quando serve `millis()`;
 - scegliere un periodo di campionamento adeguato;
 - riconoscere le cause del rumore nelle letture analogiche;
 - realizzare in C++ e MicroPython la media a blocchi, la media mobile e il filtro esponenziale;
@@ -38,12 +38,25 @@ Nella pratica:
 
 Campionare molto più del necessario non è gratis: consuma tempo di CPU e produce dati che qualcuno deve elaborare. Un buon compromesso è 5–10 volte la frequenza più alta che interessa.
 
-### Campionare senza bloccare
+### Campionare a intervalli regolari
 
-Il campionamento periodico si scrive con lo schema del capitolo 04:
+Se il programma deve solo leggere ed elaborare i campioni, il modo più semplice è un'attesa alla fine del ciclo:
 
 ```cpp
 const unsigned long SAMPLE_MS = 20;
+
+void loop() {
+  int raw = analogRead(POT_PIN);
+  // ... elabora e stampa il campione ...
+  delay(SAMPLE_MS);
+}
+```
+
+Il periodo reale è `SAMPLE_MS` più il tempo di lettura, calcolo e stampa: qualche frazione di millisecondo in più per ogni giro. Per una manopola non conta, ed è la soluzione usata negli esempi da 01_01 a 05_01.
+
+`delay()` diventa un problema quando il programma deve fare **più cose con ritmi diversi**, per esempio campionare ogni 20 ms e far lampeggiare un LED con un periodo che cambia. In quel caso si usa lo schema del capitolo 04, con `millis()`:
+
+```cpp
 if (now - lastSample >= SAMPLE_MS) {
   lastSample = now;
   int raw = analogRead(POT_PIN);
@@ -51,7 +64,7 @@ if (now - lastSample >= SAMPLE_MS) {
 }
 ```
 
-`lastSample = now` riparte dall'istante osservato: se un giro di `loop()` arriva in ritardo di 1 ms, il campione successivo sarà 20 ms dopo quello effettivo. Per una manopola va benissimo. Se servisse un ritmo medio esatto, per esempio per misurare una frequenza, si scriverebbe `lastSample += SAMPLE_MS`, che recupera i ritardi.
+Lo vedrai nell'esempio del lampeggio della [guida 05](05-Dal-potenziometro-alle-uscite.md).
 
 ### Da dove viene il rumore
 
@@ -180,7 +193,7 @@ In Arduino `constrain` è una **macro** che può valutare il primo argomento pi�
 
 ## Buone pratiche e debug
 
-- **Separa le attività:** la lettura dell'ADC ha il suo intervallo, la stampa può averne un altro più lungo.
+- **Stampa meno spesso di quanto campioni,** se serve: con un contatore puoi stampare un campione su 10.
 - **Non stampare a ogni campione** se non serve: a 115200 baud una riga di 50 caratteri richiede circa 4 ms.
 - **Inizializza i filtri** con il primo campione, non con zero.
 - **Controlla le dimensioni:** la somma di 8 campioni arriva a 8 × 4095 = 32 760; in C++ usa `long` per sicurezza.

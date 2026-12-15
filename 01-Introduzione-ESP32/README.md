@@ -29,8 +29,9 @@ Gli esempi usano ESP32 classico con modulo WROOM-32 e logica a 3,3 V. Wokwi cons
 4. [Installare Arduino IDE e DOIT ESP32 DEVKIT V1](04-Arduino-IDE-e-DOIT-DevKit-V1.md)
 5. [Driver USB-seriale: Windows, macOS e Linux](05-Driver-USB-seriale.md)
 6. [Wokwi e introduzione a Tinkercad](06-Wokwi-e-Tinkercad.md)
+7. [Il monitor seriale](07-Monitor-seriale.md)
 
-Le guide 04–06 approfondiscono la preparazione degli ambienti: consultale quando richiesto dalla guida 02, prima della prova pratica del primo programma.
+Le guide 04–07 approfondiscono la preparazione degli ambienti: consultale quando richiesto dalla guida 02, prima della prova pratica del primo programma.
 
 Ogni guida include esempi commentati, domande a scelta multipla, esercizi progressivi, soluzioni motivate e navigazione verso la guida successiva.
 

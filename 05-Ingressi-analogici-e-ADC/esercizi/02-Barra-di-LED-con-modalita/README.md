@@ -38,12 +38,12 @@ Il pulsante non ha una resistenza esterna: usa il **pull-up interno** del GPIO 2
 ## Consegna
 
 1. Quattro soglie equidistanti: **819, 1638, 2457, 3276**, con isteresi H = 40 su ciascuna.
-2. Il livello va da 0 a 4 e si aggiorna ogni 20 ms; un salto rapido della manopola deve poter cambiare più livelli in un solo campione.
+2. Il programma esegue un giro ogni 20 ms (`delay(20)`); il livello va da 0 a 4 e un salto rapido della manopola deve poter cambiare più livelli in un solo campione.
 3. All'avvio la modalità è **barra**.
-4. Ogni **pressione** del pulsante (non il rilascio, non la pressione mantenuta) cambia modalità; il pulsante va filtrato con un debounce di 30 ms.
+4. Ogni **pressione** del pulsante (non il rilascio, non la pressione mantenuta) cambia modalità; per filtrare i rimbalzi un nuovo livello del pulsante è valido solo se due letture consecutive, a 20 ms di distanza, sono uguali.
 5. Il cambio di modalità aggiorna subito i LED, anche se la manopola è ferma.
 6. Il programma stampa l'intestazione `evento,codice,livello,modalita` e poi una riga solo quando cambia qualcosa: per esempio `livello,1700,2,barra` quando cambia il livello, `modalita,-,2,punto` quando cambia la modalità.
-7. Nessun `delay()` lungo: il pulsante deve rispondere anche mentre giri la manopola.
+7. Nessuna attesa più lunga di 20 ms: il pulsante deve rispondere anche mentre giri la manopola.
 
 ![Accensione dei LED per i livelli da 0 a 4 nelle modalità barra e punto](img/modalita.svg)
 
@@ -53,7 +53,7 @@ Il pulsante non ha una resistenza esterna: usa il **pull-up interno** del GPIO 2
 
 1. **Barra a quattro LED.** Parti dall'esempio 05_01 e porta gli array a quattro elementi. Verifica in Wokwi le soglie in salita e in discesa.
 2. **Funzione di visualizzazione.** Sposta l'accensione dei LED in una funzione `showLevel()` che usa il livello e la modalità. Per ora la modalità è una costante.
-3. **Pulsante.** Aggiungi la lettura con debounce del capitolo 03 e fai cambiare la modalità sul fronte di pressione.
+3. **Pulsante.** Aggiungi la lettura del pulsante con il filtro delle due letture uguali e fai cambiare la modalità sul fronte di pressione.
 4. **Stampe.** Aggiungi le righe di evento e controlla che nessuna riga venga ripetuta senza motivo.
 5. **Scheda reale.** Monta il circuito e ripeti le prove. Fermati vicino a una soglia: i LED non devono tremolare.
 
@@ -67,7 +67,7 @@ Per il LED di indice `i` (da 0 a 3): in modalità barra è acceso se `i < level`
 <details>
 <summary>Suggerimento 2: il debounce</summary>
 
-Servono tre variabili: l'ultima lettura grezza, l'istante del suo ultimo cambiamento e lo stato stabile. Quando la lettura grezza resta uguale per 30 ms e differisce dallo stato stabile, aggiorni lo stato stabile; se il nuovo stato è "premuto", hai trovato un fronte di pressione.
+Servono due variabili: la lettura del giro precedente e lo stato stabile. Se la lettura attuale è uguale a quella del giro precedente (quindi è rimasta ferma per 20 ms) ma diversa dallo stato stabile, aggiorni lo stato stabile; se il nuovo stato è "premuto" (LOW), hai trovato un fronte di pressione. I rimbalzi durano pochi millisecondi e non superano questo controllo.
 
 </details>
 

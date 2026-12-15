@@ -1,5 +1,5 @@
 from machine import ADC, Pin
-from time import sleep_ms, ticks_ms, ticks_diff
+from time import sleep_ms
 
 # Voltmetro didattico: media di 16 campioni e taratura a due punti.
 SAMPLE_MS = 10
@@ -28,22 +28,14 @@ def platform_mv():
         return -1
 
 
-total = 0
-count = 0
 print('codice_medio,mV_taratura,mV_piattaforma,zona')
-last_sample = ticks_ms()
 
 while True:
-    now = ticks_ms()
-    if ticks_diff(now, last_sample) >= SAMPLE_MS:
-        last_sample = now
+    total = 0
+    for _ in range(SAMPLES):    # Un blocco: 16 campioni, uno ogni 10 ms.
         total += pot.read_u16() >> 4
-        count += 1
-        if count == SAMPLES:
-            average = total // SAMPLES
-            total = 0
-            count = 0
-            # La retta e' verificata solo fra i due punti di taratura.
-            zone = 'tarata' if C1 <= average <= C2 else 'fuori'
-            print(average, calibrated_mv(average), platform_mv(), zone, sep=',')
-    sleep_ms(1)
+        sleep_ms(SAMPLE_MS)
+    average = total // SAMPLES
+    # La retta e' verificata solo fra i due punti di taratura.
+    zone = 'tarata' if C1 <= average <= C2 else 'fuori'
+    print(average, calibrated_mv(average), platform_mv(), zone, sep=',')
