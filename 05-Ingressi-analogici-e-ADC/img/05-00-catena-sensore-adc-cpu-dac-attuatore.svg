@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 770" width="1400" height="770" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#15803d"/>
+    </marker>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="770" fill="#ffffff"/>
+
+  <!-- Titolo -->
+  <text x="700" y="46" text-anchor="middle" font-size="30" font-weight="700" fill="#111827">Dal mondo fisico al processore… e ritorno</text>
+  <text x="700" y="76" text-anchor="middle" font-size="16" fill="#4b5563">Come un sistema a microcontrollore misura, elabora e controlla le grandezze fisiche reali</text>
+
+  <!-- Domini -->
+  <rect x="420" y="100" width="560" height="425" rx="16" fill="#eef4ff" stroke="#2f6fde" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="700" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#2f6fde" letter-spacing="1">DOMINIO DIGITALE · numeri binari, tempo discreto</text>
+  <text x="150" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#c2410c" letter-spacing="1">DOMINIO ANALOGICO</text>
+  <text x="1250" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#c2410c" letter-spacing="1">DOMINIO ANALOGICO</text>
+
+  <!-- 1 SENSORE -->
+  <g filter="url(#sh)">
+    <rect x="50" y="150" width="200" height="220" rx="12" fill="#fff7ed" stroke="#ea7a2a" stroke-width="2"/>
+  </g>
+  <path d="M50,162 a12,12 0 0 1 12,-12 h176 a12,12 0 0 1 12,12 v32 h-200 z" fill="#ea7a2a"/>
+  <text x="150" y="179" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1 · SENSORE</text>
+  <g font-size="13" fill="#1f2937">
+    <text x="62" y="216">Converte la grandezza</text>
+    <text x="62" y="234">fisica in un segnale</text>
+    <text x="62" y="252">elettrico (tensione V)</text>
+    <text x="62" y="284" font-weight="700" fill="#c2410c">Esempi</text>
+    <text x="62" y="303">• NTC → temperatura</text>
+    <text x="62" y="321">• LDR → luce</text>
+    <text x="62" y="339">• microfono → suono</text>
+    <text x="62" y="357">• potenziometro → posizione</text>
+  </g>
+
+  <!-- 2 ADC -->
+  <g filter="url(#sh)">
+    <rect x="320" y="150" width="200" height="220" rx="12" fill="#ffffff" stroke="#2f6fde" stroke-width="2"/>
+  </g>
+  <path d="M320,162 a12,12 0 0 1 12,-12 h176 a12,12 0 0 1 12,12 v32 h-200 z" fill="#2f6fde"/>
+  <text x="420" y="179" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">2 · ADC</text>
+  <g font-size="13" fill="#1f2937">
+    <text x="332" y="214" font-style="italic" fill="#4b5563">Analog-to-Digital Converter</text>
+    <text x="332" y="238">Campiona il segnale nel</text>
+    <text x="332" y="256">tempo e lo quantizza</text>
+    <text x="332" y="274">in un numero intero</text>
+    <text x="332" y="303" font-weight="700" fill="#2f6fde">Risoluzione n bit</text>
+    <text x="332" y="321">10 bit → valori 0 … 1023</text>
+    <text x="332" y="339">Vref = 5 V</text>
+    <text x="332" y="357">Es.: 2,5 V → 512</text>
+  </g>
+
+  <!-- 3 PROCESSORE -->
+  <g filter="url(#sh)">
+    <rect x="590" y="150" width="220" height="220" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  </g>
+  <path d="M590,162 a12,12 0 0 1 12,-12 h196 a12,12 0 0 1 12,12 v32 h-220 z" fill="#7c3aed"/>
+  <text x="700" y="179" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">3 · PROCESSORE</text>
+  <g font-size="13" fill="#1f2937">
+    <text x="602" y="214" font-style="italic" fill="#4b5563">CPU / microcontrollore</text>
+    <text x="602" y="238">① legge i dati dall'ADC</text>
+    <text x="602" y="256">② elabora: calcoli, filtri</text>
+    <text x="602" y="274">③ decide con l'algoritmo</text>
+    <text x="602" y="292">④ scrive il valore d'uscita</text>
+  </g>
+  <rect x="602" y="306" width="196" height="54" rx="6" fill="#1e1b4b"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="12" fill="#e0e7ff">
+    <text x="611" y="326">t = leggiADC();</text>
+    <text x="611" y="346">if (t &gt; 25) uscita(512);</text>
+  </g>
+
+  <!-- 4 DAC -->
+  <g filter="url(#sh)">
+    <rect x="880" y="150" width="200" height="220" rx="12" fill="#ffffff" stroke="#2f6fde" stroke-width="2"/>
+  </g>
+  <path d="M880,162 a12,12 0 0 1 12,-12 h176 a12,12 0 0 1 12,12 v32 h-200 z" fill="#2f6fde"/>
+  <text x="980" y="179" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">4 · DAC</text>
+  <g font-size="13" fill="#1f2937">
+    <text x="892" y="214" font-style="italic" fill="#4b5563">Digital-to-Analog Converter</text>
+    <text x="892" y="238">Trasforma il numero</text>
+    <text x="892" y="256">calcolato in una</text>
+    <text x="892" y="274">tensione analogica</text>
+    <text x="892" y="303" font-weight="700" fill="#2f6fde">Come</text>
+    <text x="892" y="321">• rete R-2R / DAC integrato</text>
+    <text x="892" y="339">• PWM + filtro passa-basso</text>
+    <text x="892" y="357">Es.: 512 → 2,5 V</text>
+  </g>
+
+  <!-- 5 ATTUATORE -->
+  <g filter="url(#sh)">
+    <rect x="1150" y="150" width="200" height="220" rx="12" fill="#fff7ed" stroke="#ea7a2a" stroke-width="2"/>
+  </g>
+  <path d="M1150,162 a12,12 0 0 1 12,-12 h176 a12,12 0 0 1 12,12 v32 h-200 z" fill="#ea7a2a"/>
+  <text x="1250" y="179" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">5 · ATTUATORE</text>
+  <g font-size="13" fill="#1f2937">
+    <text x="1162" y="216">Converte il segnale</text>
+    <text x="1162" y="234">elettrico in un'azione</text>
+    <text x="1162" y="252">fisica sul mondo reale</text>
+    <text x="1162" y="284" font-weight="700" fill="#c2410c">Esempi</text>
+    <text x="1162" y="303">• motore → movimento</text>
+    <text x="1162" y="321">• LED / lampada → luce</text>
+    <text x="1162" y="339">• altoparlante → suono</text>
+    <text x="1162" y="357">• resistenza → calore</text>
+  </g>
+
+  <!-- Frecce principali -->
+  <g stroke="#374151" stroke-width="3" fill="none" marker-end="url(#arr)">
+    <line x1="252" y1="260" x2="316" y2="260"/>
+    <line x1="522" y1="260" x2="586" y2="260"/>
+    <line x1="812" y1="260" x2="876" y2="260"/>
+    <line x1="1082" y1="260" x2="1146" y2="260"/>
+  </g>
+
+  <!-- Forme dei segnali -->
+  <!-- analogico (sensore → ADC) -->
+  <line x1="225" y1="445" x2="345" y2="445" stroke="#d1d5db" stroke-width="1"/>
+  <polyline points="225,445 235,432.5 245,423.3 255,420 265,423.3 275,432.5 285,445 295,457.5 305,466.7 315,470 325,466.7 335,457.5 345,445" fill="none" stroke="#ea7a2a" stroke-width="3" stroke-linejoin="round"/>
+  <text x="285" y="500" text-anchor="middle" font-size="13" font-weight="600" fill="#c2410c">segnale analogico</text>
+  <text x="285" y="516" text-anchor="middle" font-size="12" fill="#6b7280">continuo (es. 0–5 V)</text>
+
+  <!-- campioni (ADC → CPU) -->
+  <line x1="495" y1="445" x2="615" y2="445" stroke="#9ca3af" stroke-width="1"/>
+  <g stroke="#2f6fde" stroke-width="2">
+    <line x1="505" y1="445" x2="505" y2="432.5"/>
+    <line x1="515" y1="445" x2="515" y2="423.3"/>
+    <line x1="525" y1="445" x2="525" y2="420"/>
+    <line x1="535" y1="445" x2="535" y2="423.3"/>
+    <line x1="545" y1="445" x2="545" y2="432.5"/>
+    <line x1="565" y1="445" x2="565" y2="457.5"/>
+    <line x1="575" y1="445" x2="575" y2="466.7"/>
+    <line x1="585" y1="445" x2="585" y2="470"/>
+    <line x1="595" y1="445" x2="595" y2="466.7"/>
+    <line x1="605" y1="445" x2="605" y2="457.5"/>
+  </g>
+  <g fill="#2f6fde">
+    <circle cx="495" cy="445" r="3.5"/><circle cx="505" cy="432.5" r="3.5"/><circle cx="515" cy="423.3" r="3.5"/>
+    <circle cx="525" cy="420" r="3.5"/><circle cx="535" cy="423.3" r="3.5"/><circle cx="545" cy="432.5" r="3.5"/>
+    <circle cx="555" cy="445" r="3.5"/><circle cx="565" cy="457.5" r="3.5"/><circle cx="575" cy="466.7" r="3.5"/>
+    <circle cx="585" cy="470" r="3.5"/><circle cx="595" cy="466.7" r="3.5"/><circle cx="605" cy="457.5" r="3.5"/>
+    <circle cx="615" cy="445" r="3.5"/>
+  </g>
+  <text x="555" y="500" text-anchor="middle" font-size="13" font-weight="600" fill="#2f6fde">campioni → numeri</text>
+  <text x="555" y="516" text-anchor="middle" font-size="12" fill="#6b7280">512, 640, 735, 768 …</text>
+
+  <!-- bit (CPU → DAC) -->
+  <g font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="775" y="420" width="140" height="22" rx="4" fill="#dbe7ff"/>
+    <text x="845" y="436" fill="#1e3a8a">10 0000 0000</text>
+    <rect x="775" y="448" width="140" height="22" rx="4" fill="#dbe7ff"/>
+    <text x="845" y="464" fill="#1e3a8a">11 0000 0000</text>
+  </g>
+  <text x="845" y="500" text-anchor="middle" font-size="13" font-weight="600" fill="#2f6fde">dati binari</text>
+  <text x="845" y="516" text-anchor="middle" font-size="12" fill="#6b7280">valori calcolati per l'uscita</text>
+
+  <!-- ricostruito (DAC → attuatore) -->
+  <line x1="1055" y1="445" x2="1175" y2="445" stroke="#d1d5db" stroke-width="1"/>
+  <polyline points="1055,445 1065,432.5 1075,423.3 1085,420 1095,423.3 1105,432.5 1115,445 1125,457.5 1135,466.7 1145,470 1155,466.7 1165,457.5 1175,445" fill="none" stroke="#fdba74" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M1055,445 H1065 V432.5 H1075 V423.3 H1085 V420 H1095 V423.3 H1105 V432.5 H1115 V445 H1125 V457.5 H1135 V466.7 H1145 V470 H1155 V466.7 H1165 V457.5 H1175 V445" fill="none" stroke="#ea7a2a" stroke-width="3" stroke-linejoin="round"/>
+  <text x="1115" y="500" text-anchor="middle" font-size="13" font-weight="600" fill="#c2410c">segnale ricostruito</text>
+  <text x="1115" y="516" text-anchor="middle" font-size="12" fill="#6b7280">di nuovo analogico</text>
+
+  <!-- MONDO REALE -->
+  <rect x="50" y="560" width="1300" height="130" rx="16" fill="#ecfdf3" stroke="#16a34a" stroke-width="2"/>
+  <text x="700" y="590" text-anchor="middle" font-size="18" font-weight="700" fill="#15803d" letter-spacing="1">MONDO REALE · grandezze fisiche continue</text>
+
+  <g font-size="13" font-weight="600" fill="#166534" text-anchor="middle">
+    <rect x="75" y="608" width="104" height="28" rx="14" fill="#bbf7d0"/><text x="127" y="627">Temperatura</text>
+    <rect x="187" y="608" width="70" height="28" rx="14" fill="#bbf7d0"/><text x="222" y="627">Luce</text>
+    <rect x="265" y="608" width="76" height="28" rx="14" fill="#bbf7d0"/><text x="303" y="627">Suono</text>
+    <rect x="349" y="608" width="92" height="28" rx="14" fill="#bbf7d0"/><text x="395" y="627">Pressione</text>
+    <rect x="449" y="608" width="90" height="28" rx="14" fill="#bbf7d0"/><text x="494" y="627">Posizione</text>
+
+    <rect x="895" y="608" width="102" height="28" rx="14" fill="#bbf7d0"/><text x="946" y="627">Movimento</text>
+    <rect x="1005" y="608" width="80" height="28" rx="14" fill="#bbf7d0"/><text x="1045" y="627">Calore</text>
+    <rect x="1093" y="608" width="70" height="28" rx="14" fill="#bbf7d0"/><text x="1128" y="627">Luce</text>
+    <rect x="1171" y="608" width="76" height="28" rx="14" fill="#bbf7d0"/><text x="1209" y="627">Suono</text>
+    <rect x="1255" y="608" width="78" height="28" rx="14" fill="#bbf7d0"/><text x="1294" y="627">Forza</text>
+  </g>
+  <text x="307" y="662" text-anchor="middle" font-size="12" fill="#166534">grandezze da misurare (ingressi)</text>
+  <text x="1114" y="662" text-anchor="middle" font-size="12" fill="#166534">grandezze da produrre (uscite)</text>
+
+  <!-- ciclo -->
+  <path d="M860,672 C820,690 580,690 540,672" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrG)"/>
+  <text x="700" y="640" text-anchor="middle" font-size="13" font-style="italic" fill="#15803d">l'azione cambia il mondo →</text>
+  <text x="700" y="658" text-anchor="middle" font-size="13" font-style="italic" fill="#15803d">→ nuova misura (retroazione)</text>
+
+  <!-- frecce mondo ↔ catena -->
+  <line x1="150" y1="558" x2="150" y2="376" stroke="#15803d" stroke-width="3" marker-end="url(#arrG)"/>
+  <rect x="104" y="452" width="92" height="24" rx="12" fill="#fff" stroke="#15803d"/>
+  <text x="150" y="469" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">MISURA</text>
+  <line x1="1250" y1="372" x2="1250" y2="554" stroke="#15803d" stroke-width="3" marker-end="url(#arrG)"/>
+  <rect x="1204" y="452" width="92" height="24" rx="12" fill="#fff" stroke="#15803d"/>
+  <text x="1250" y="469" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">AGISCE</text>
+
+  <!-- Esempio -->
+  <text x="700" y="730" text-anchor="middle" font-size="14" fill="#1f2937"><tspan font-weight="700">Esempio – ventilatore automatico:</tspan> l'NTC misura 27 °C → l'ADC fornisce il numero 553 → la CPU confronta con la soglia di 25 °C</text>
+  <text x="700" y="752" text-anchor="middle" font-size="14" fill="#1f2937">→ decide di raffreddare e scrive 512 → il DAC/PWM genera 2,5 V → il motore gira → la stanza si raffredda → nuova misura…</text>
+</svg>

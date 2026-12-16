@@ -73,6 +73,10 @@ Ogni 100 ms il programma stampa una riga `codice,duty,percentuale`. Puoi osserva
 
 ## Come funziona
 
+![Catena potenziometro, ADC1, CPU, PWM e LED, con i valori per tre posizioni della manopola e il codice essenziale](img/esp32-potenziometro-led.svg)
+
+*Il percorso del segnale: tensione del cursore su GPIO 34, codice a 12 bit, duty cycle a 8 bit, onda PWM su GPIO 18, luce percepita. Il codice nella figura usa `map(v, 0, 4095, 0, 255)`, che con l'aritmetica intera dà gli stessi valori del calcolo esplicito dell'esempio.*
+
 Il **PWM** (*Pulse Width Modulation*) accende e spegne il pin 5000 volte al secondo. Il *duty cycle* è la frazione di ogni periodo in cui il pin resta alto: con una frequenza così alta l'occhio non vede i singoli impulsi, ma solo la luce media. È lo stesso principio della persistenza della visione già incontrato con il lampeggio veloce, ma qui la commutazione è eseguita da una periferica hardware dell'ESP32 (LEDC in C++, `PWM` in MicroPython) e continua anche durante `delay()`.
 
 Il programma fa tre cose a ogni giro:

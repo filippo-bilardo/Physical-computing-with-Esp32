@@ -8,7 +8,7 @@ Trasforma la posizione di una manopola in un numero e usalo per prendere decisio
 
 ## Obiettivi didattici
 
-1. **Capire la conversione analogico-digitale:** dal potenziometro come partitore di tensione al codice a 12 bit, con risoluzione e attenuazione.
+1. **Capire la conversione analogico-digitale:** il ruolo di ADC e DAC fra il mondo fisico e il processore, dal potenziometro come partitore di tensione al codice a 12 bit, con risoluzione e attenuazione.
 2. **Leggere un ingresso analogico** sull'ESP32 in C++ e in MicroPython, scegliendo pin ADC1 sicuri.
 3. **Valutare la qualità di una misura:** rumore, taratura con il multimetro, differenza fra risoluzione e accuratezza.
 4. **Stabilizzare il segnale** con un campionamento regolare e con i filtri: media a blocchi, media mobile, filtro esponenziale.
@@ -59,6 +59,7 @@ Al termine saprai:
 
 ## Guide teoriche
 
+0. [ADC, DAC e mondo reale](00-ADC-DAC-e-mondo-reale.md): guida introduttiva; catena sensore → ADC → processore → DAC → attuatore, che cosa permettono ADC, DAC e PWM, risorse della DEVKIT V1, adattamento dei segnali.
 1. [Potenziometro e ADC](01-Potenziometro-e-ADC.md): segnali analogici, partitore, pin ADC1 e ADC2, conversione SAR, prima lettura.
 2. [Risoluzione, attenuazione e misura](02-Risoluzione-attenuazione-e-misura.md): LSB, attenuazione, caratteristica reale, millivolt ideali e calibrati, taratura a due punti.
 3. [Campionamento, rumore e filtri](03-Campionamento-rumore-e-filtri.md): periodo di campionamento, origini del rumore, media a blocchi, media mobile, filtro esponenziale.
@@ -94,7 +95,7 @@ Il [README degli esercizi](esercizi/README.md) spiega come lavorare e che cosa c
 
 ## Percorso pratico guidato
 
-1. Leggi la guida 01. In Wokwi esegui l'esempio 01_01: porta la manopola agli estremi e a metà e annota i valori.
+1. Leggi la guida introduttiva 00 e la guida 01. In Wokwi esegui l'esempio 01_01: porta la manopola agli estremi e a metà e annota i valori.
 2. Monta lo stesso circuito sulla scheda reale. Confronta i valori agli estremi con quelli di Wokwi e osserva il rumore a manopola ferma.
 3. Leggi la guida 02 ed esegui l'esempio 02_01 con il multimetro: confronta millivolt ideali, calibrati e misurati.
 4. Leggi la guida 03. Esegui l'esempio 03_01 in Wokwi con il rumore di prova e sulla scheda con il Serial Plotter.

@@ -16,6 +16,10 @@ Al termine di questa guida saprai:
 
 ## Teoria e collegamento con l'architettura
 
+### Dal sensore all'attuatore
+
+Finora il codice dell'ADC è servito solo a essere letto e stampato. In questa guida il programma chiude il giro descritto nella [guida 00](00-ADC-DAC-e-mondo-reale.md): il potenziometro fa da sensore, il programma trasforma il codice in una decisione e i LED fanno da attuatori. DAC e PWM saranno approfonditi nel [capitolo 06](../06-Output-analogici-e-DAC/01-Uscite-analogiche-PWM-e-DAC.md).
+
 ### Mappatura lineare
 
 Un codice da 0 a 4095 diventa utile quando lo si trasforma nella grandezza che interessa: un numero di LED, un tempo, una frequenza. La trasformazione più comune è la **mappatura lineare**, che fa corrispondere un intervallo d'ingresso a uno d'uscita:

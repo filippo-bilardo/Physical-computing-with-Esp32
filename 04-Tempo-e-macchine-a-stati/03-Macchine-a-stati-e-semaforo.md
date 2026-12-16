@@ -165,4 +165,4 @@ Un'altra pressione nel verde successivo avrà ancora il vincolo del nuovo interv
 - [📑 Indice generale](../README.md)
 - [📂 Indice dell'esercitazione](README.md)
 - [⬅️ Guida precedente](02-Temporizzazioni-indipendenti.md)
-- [➡️ Guida successiva](../05-Ingressi-analogici-e-ADC/01-Potenziometro-e-ADC.md)
+- [➡️ Guida successiva](../05-Ingressi-analogici-e-ADC/00-ADC-DAC-e-mondo-reale.md)

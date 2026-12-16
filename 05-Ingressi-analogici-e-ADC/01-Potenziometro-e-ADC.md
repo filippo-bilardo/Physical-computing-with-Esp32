@@ -1,6 +1,6 @@
 # Potenziometro e ADC
 
-> La guida apre il capitolo sugli ingressi analogici: dal segnale continuo al numero, passando per la catena di acquisizione e il potenziometro usato come partitore di tensione. Spiega quali pin dell’ESP32 possono convertire, come l’ADC ad approssimazioni successive arriva al codice e come leggerlo in C++ e in MicroPython, in Wokwi e sulla scheda reale.
+> La guida entra nel vivo degli ingressi analogici: dal segnale continuo al numero, passando per la catena di acquisizione e il potenziometro usato come partitore di tensione. Spiega quali pin dell’ESP32 possono convertire, come l’ADC ad approssimazioni successive arriva al codice e come leggerlo in C++ e in MicroPython, in Wokwi e sulla scheda reale.
 
 ## Obiettivi e prerequisiti
 
@@ -298,5 +298,5 @@ Scegli una risposta per domanda.
 
 - [📑 Indice generale](../README.md)
 - [📂 Indice dell'esercitazione](README.md)
-- [⬅️ Guida precedente](../04-Tempo-e-macchine-a-stati/03-Macchine-a-stati-e-semaforo.md)
+- [⬅️ Guida precedente](00-ADC-DAC-e-mondo-reale.md)
 - [➡️ Guida successiva](02-Risoluzione-attenuazione-e-misura.md)
